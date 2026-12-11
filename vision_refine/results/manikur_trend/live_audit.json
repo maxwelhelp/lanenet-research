@@ -1,0 +1,162 @@
+{
+  "protocol": "24 validation images sampled with Python random seed 19, input 320, CPU, identical weights in active and bypass evaluations",
+  "validation_sample": [
+    "00005.jpg",
+    "00011.jpg",
+    "00027.jpg",
+    "00030.jpg",
+    "00037.jpg",
+    "00051.jpg",
+    "00066.jpg",
+    "00068.jpg",
+    "00074.jpg",
+    "00079.jpg",
+    "00083.jpg",
+    "00088.jpg",
+    "00100.jpg",
+    "00105.jpg",
+    "00130.jpg",
+    "00133.jpg",
+    "00135.jpg",
+    "00145.jpg",
+    "00149.jpg",
+    "00152.jpg",
+    "00158.jpg",
+    "00161.jpg",
+    "00162.jpg",
+    "00173.jpg"
+  ],
+  "results": {
+    "base": {
+      "none": {
+        "ap": 0.2721317906237576,
+        "ap_box": 0.26815605687658545,
+        "f1": 0.6242279800299172
+      }
+    },
+    "add1": {
+      "none": {
+        "ap": 0.21727470613126482,
+        "ap_box": 0.21246069735050352,
+        "f1": 0.6153049006640354,
+        "proposals": {
+          "annotations": 107,
+          "candidates": 2304,
+          "matched_anchors": 682,
+          "distinct": 98
+        }
+      },
+      "bypass": {
+        "ap": 0.2154311643214498,
+        "ap_box": 0.21246069735050352,
+        "f1": 0.6130282302326131,
+        "vs_active": {
+          "all": {
+            "count": 107,
+            "mean_iou_delta": -0.001285987479664455,
+            "improved": 3,
+            "worsened": 7
+          },
+          "target": {
+            "count": 16,
+            "mean_iou_delta": 0.00020606815814971924,
+            "improved": 0,
+            "worsened": 0
+          },
+          "destination": {
+            "count": 3,
+            "mean_iou_delta": 0.005681753158569336,
+            "improved": 1,
+            "worsened": 0
+          },
+          "other": {
+            "count": 88,
+            "mean_iou_delta": -0.0017948069355704567,
+            "improved": 2,
+            "worsened": 7
+          },
+          "address_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_stable": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          }
+        }
+      }
+    },
+    "fixed2": {
+      "none": {
+        "ap": 0.2371081426432829,
+        "ap_box": 0.22370439936251993,
+        "f1": 0.6228535534622514,
+        "proposals": {
+          "annotations": 107,
+          "candidates": 2304,
+          "matched_anchors": 717,
+          "distinct": 97
+        }
+      },
+      "bypass": {
+        "ap": 0.2360407498645119,
+        "ap_box": 0.22370439936251993,
+        "f1": 0.6091340462738108,
+        "vs_active": {
+          "all": {
+            "count": 107,
+            "mean_iou_delta": -0.0037290971969889705,
+            "improved": 6,
+            "worsened": 22
+          },
+          "target": {
+            "count": 19,
+            "mean_iou_delta": -0.0024243373619882683,
+            "improved": 2,
+            "worsened": 5
+          },
+          "destination": {
+            "count": 3,
+            "mean_iou_delta": -0.005185723304748535,
+            "improved": 1,
+            "worsened": 1
+          },
+          "other": {
+            "count": 85,
+            "mean_iou_delta": -0.003969339062185848,
+            "improved": 3,
+            "worsened": 16
+          },
+          "address_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_stable": {
+            "count": 19,
+            "mean_iou_delta": -0.0024243373619882683,
+            "improved": 2,
+            "worsened": 5
+          }
+        }
+      }
+    }
+  }
+}

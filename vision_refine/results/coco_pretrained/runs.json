@@ -1,0 +1,522 @@
+{
+  "base": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 20.7895589689997,
+    "loss": [
+      6.279563903808594,
+      6.227569103240967
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.5918317396279029,
+      "metrics/recall(B)": 0.40743936712078116,
+      "metrics/mAP50(B)": 0.44400488789990006,
+      "metrics/mAP50-95(B)": 0.27639338253236534,
+      "metrics/precision(M)": 0.5379132470914979,
+      "metrics/recall(M)": 0.3483335619208078,
+      "metrics/mAP50(M)": 0.3754095716752225,
+      "metrics/mAP50-95(M)": 0.22256941666204302,
+      "fitness": 0.49896279919440834
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/base/weights/last.pt"
+  },
+  "dense1": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 17.03611636300002,
+    "loss": [
+      6.27439546585083,
+      6.174060821533203
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.5686669776959697,
+      "metrics/recall(B)": 0.40211027410536404,
+      "metrics/mAP50(B)": 0.43916448193545354,
+      "metrics/mAP50-95(B)": 0.2645126487362378,
+      "metrics/precision(M)": 0.5438172431121016,
+      "metrics/recall(M)": 0.34354782169683873,
+      "metrics/mAP50(M)": 0.3676224080517314,
+      "metrics/mAP50-95(M)": 0.21602889244706855,
+      "fitness": 0.4805415411833064
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/dense1/weights/last.pt"
+  },
+  "dense2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 19.451005088999864,
+    "loss": [
+      6.2753190994262695,
+      6.185845851898193
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.5778358218887483,
+      "metrics/recall(B)": 0.3984326669877095,
+      "metrics/mAP50(B)": 0.43782068508293265,
+      "metrics/mAP50-95(B)": 0.2778136518560884,
+      "metrics/precision(M)": 0.5436947255701897,
+      "metrics/recall(M)": 0.3367569935553077,
+      "metrics/mAP50(M)": 0.36869121612250133,
+      "metrics/mAP50-95(M)": 0.22155324831913023,
+      "fitness": 0.4993669001752187
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/dense2/weights/last.pt"
+  },
+  "moe1": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 19.685448259999703,
+    "loss": [
+      6.282434463500977,
+      6.205159664154053
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.6080823187431523,
+      "metrics/recall(B)": 0.3892879566440212,
+      "metrics/mAP50(B)": 0.4364334594371879,
+      "metrics/mAP50-95(B)": 0.2681847822734831,
+      "metrics/precision(M)": 0.559117041832556,
+      "metrics/recall(M)": 0.33437964131201486,
+      "metrics/mAP50(M)": 0.3662611628559637,
+      "metrics/mAP50-95(M)": 0.2134199744011367,
+      "fitness": 0.48160475667461977
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/moe1/weights/last.pt"
+  },
+  "moe2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 20.917075057000147,
+    "loss": [
+      6.294892311096191,
+      6.21391487121582
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.6022492628778082,
+      "metrics/recall(B)": 0.3791743050152983,
+      "metrics/mAP50(B)": 0.4355342556135474,
+      "metrics/mAP50-95(B)": 0.26870559069784,
+      "metrics/precision(M)": 0.5588663016617499,
+      "metrics/recall(M)": 0.33214455265135984,
+      "metrics/mAP50(M)": 0.3614394343435139,
+      "metrics/mAP50-95(M)": 0.2131071193320838,
+      "fitness": 0.48181271002992376
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/moe2/weights/last.pt"
+  },
+  "untied2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 20.902119330999994,
+    "loss": [
+      6.285265922546387,
+      6.18317174911499
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.5822403568549089,
+      "metrics/recall(B)": 0.40636724098610844,
+      "metrics/mAP50(B)": 0.43731486167249656,
+      "metrics/mAP50-95(B)": 0.2727714651203492,
+      "metrics/precision(M)": 0.5566286826292771,
+      "metrics/recall(M)": 0.3459367251987711,
+      "metrics/mAP50(M)": 0.36919447096941166,
+      "metrics/mAP50-95(M)": 0.21243632661161344,
+      "fitness": 0.48520779173196266
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/untied2/weights/last.pt"
+  },
+  "fixed2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 21.08180746900007,
+    "loss": [
+      6.293797492980957,
+      6.19596529006958
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.6167713149838184,
+      "metrics/recall(B)": 0.38893909754396283,
+      "metrics/mAP50(B)": 0.4371726614833912,
+      "metrics/mAP50-95(B)": 0.2736860442835765,
+      "metrics/precision(M)": 0.5651144416793386,
+      "metrics/recall(M)": 0.33890889113965855,
+      "metrics/mAP50(M)": 0.36831841355436346,
+      "metrics/mAP50-95(M)": 0.2175956839878702,
+      "fitness": 0.49128172827144667
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/fixed2/weights/last.pt"
+  },
+  "feedback2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 20.784583512000154,
+    "loss": [
+      6.283702373504639,
+      6.205931186676025
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.6775001184198659,
+      "metrics/recall(B)": 0.37012186415332915,
+      "metrics/mAP50(B)": 0.4435060350094188,
+      "metrics/mAP50-95(B)": 0.27597011159636226,
+      "metrics/precision(M)": 0.6434295730621293,
+      "metrics/recall(M)": 0.3189621587714366,
+      "metrics/mAP50(M)": 0.36712530514003217,
+      "metrics/mAP50-95(M)": 0.21453744788843765,
+      "fitness": 0.4905075594847999
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/feedback2/weights/last.pt"
+  },
+  "situ2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 21.46621935400026,
+    "loss": [
+      6.295362949371338,
+      6.197929382324219
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.6231575238292815,
+      "metrics/recall(B)": 0.38911886209243657,
+      "metrics/mAP50(B)": 0.4367333865719252,
+      "metrics/mAP50-95(B)": 0.271385239447279,
+      "metrics/precision(M)": 0.564007404507813,
+      "metrics/recall(M)": 0.3351156137368481,
+      "metrics/mAP50(M)": 0.35922841042138776,
+      "metrics/mAP50-95(M)": 0.2141207283048819,
+      "fitness": 0.4855059677521609
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/situ2/weights/last.pt"
+  },
+  "balanced2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 21.50029759400013,
+    "loss": [
+      6.291738510131836,
+      6.203095436096191
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.6064143014275307,
+      "metrics/recall(B)": 0.38621763396002035,
+      "metrics/mAP50(B)": 0.4358829516588538,
+      "metrics/mAP50-95(B)": 0.270705139599848,
+      "metrics/precision(M)": 0.5571608043898983,
+      "metrics/recall(M)": 0.33998584558667583,
+      "metrics/mAP50(M)": 0.36458486886914504,
+      "metrics/mAP50-95(M)": 0.21438357656452933,
+      "fitness": 0.4850887161643773
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/balanced2/weights/last.pt"
+  },
+  "no-norm2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 20.586773967000227,
+    "loss": [
+      6.2785139083862305,
+      6.153473854064941
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.5940863939690618,
+      "metrics/recall(B)": 0.406962994203515,
+      "metrics/mAP50(B)": 0.4410260696071424,
+      "metrics/mAP50-95(B)": 0.2833489904190075,
+      "metrics/precision(M)": 0.5645062292212308,
+      "metrics/recall(M)": 0.33689981888475096,
+      "metrics/mAP50(M)": 0.3712012019359189,
+      "metrics/mAP50-95(M)": 0.21774889321392207,
+      "fitness": 0.5010978836329296
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/no-norm2/weights/last.pt"
+  },
+  "latent-router2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 21.07336050999993,
+    "loss": [
+      6.2805585861206055,
+      6.20541524887085
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.5911368912473471,
+      "metrics/recall(B)": 0.39322280052164504,
+      "metrics/mAP50(B)": 0.4366667728988777,
+      "metrics/mAP50-95(B)": 0.26823930663356876,
+      "metrics/precision(M)": 0.5340024031737313,
+      "metrics/recall(M)": 0.34651360385716856,
+      "metrics/mAP50(M)": 0.3680634472271428,
+      "metrics/mAP50-95(M)": 0.2172661249138413,
+      "fitness": 0.4855054315474101
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/latent-router2/weights/last.pt"
+  },
+  "no-shared2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 20.812480553000114,
+    "loss": [
+      6.305996417999268,
+      6.204926013946533
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.6322009921570273,
+      "metrics/recall(B)": 0.38327681071133535,
+      "metrics/mAP50(B)": 0.4385465009299566,
+      "metrics/mAP50-95(B)": 0.2755048053555903,
+      "metrics/precision(M)": 0.595189629109423,
+      "metrics/recall(M)": 0.33467055615928143,
+      "metrics/mAP50(M)": 0.3629750935008531,
+      "metrics/mAP50-95(M)": 0.2111828492546298,
+      "fitness": 0.4866876546102201
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/no-shared2/weights/last.pt"
+  },
+  "lanes1": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 19.808452040000248,
+    "loss": [
+      6.275439262390137,
+      6.221222877502441
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.5812529085512482,
+      "metrics/recall(B)": 0.4063384859333878,
+      "metrics/mAP50(B)": 0.44064725309122976,
+      "metrics/mAP50-95(B)": 0.27198708930864574,
+      "metrics/precision(M)": 0.5405662257821096,
+      "metrics/recall(M)": 0.36543405669930157,
+      "metrics/mAP50(M)": 0.3837649738801801,
+      "metrics/mAP50-95(M)": 0.2215884201522947,
+      "fitness": 0.4935755094609404
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/lanes1/weights/last.pt"
+  },
+  "lanes2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 20.56313494199958,
+    "loss": [
+      6.272434234619141,
+      6.193784713745117
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.6166151288583248,
+      "metrics/recall(B)": 0.3875528122195666,
+      "metrics/mAP50(B)": 0.44496258950717194,
+      "metrics/mAP50-95(B)": 0.2724215374535429,
+      "metrics/precision(M)": 0.5946248218517121,
+      "metrics/recall(M)": 0.3413402143617755,
+      "metrics/mAP50(M)": 0.3763207820612966,
+      "metrics/mAP50-95(M)": 0.22031554671964212,
+      "fitness": 0.49273708417318507
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/lanes2/weights/last.pt"
+  },
+  "mixed2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 24.766626306000035,
+    "loss": [
+      6.272229194641113,
+      6.183095455169678
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.5913706200653733,
+      "metrics/recall(B)": 0.3994005677062054,
+      "metrics/mAP50(B)": 0.4413117246334086,
+      "metrics/mAP50-95(B)": 0.274913185400441,
+      "metrics/precision(M)": 0.5573559670006183,
+      "metrics/recall(M)": 0.3429499230885022,
+      "metrics/mAP50(M)": 0.3617716679942543,
+      "metrics/mAP50-95(M)": 0.21615656793881252,
+      "fitness": 0.4910697533392535
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/mixed2/weights/last.pt"
+  },
+  "history2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 23.20560777799983,
+    "loss": [
+      6.289669036865234,
+      6.159627914428711
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.6277090866593049,
+      "metrics/recall(B)": 0.3783812449872967,
+      "metrics/mAP50(B)": 0.4336980238729355,
+      "metrics/mAP50-95(B)": 0.2718895852697569,
+      "metrics/precision(M)": 0.5656939385082858,
+      "metrics/recall(M)": 0.333683659865241,
+      "metrics/mAP50(M)": 0.3639610483943146,
+      "metrics/mAP50-95(M)": 0.21293681819312124,
+      "fitness": 0.4848264034628781
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/history2/weights/last.pt"
+  },
+  "write2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 24.35052394000013,
+    "loss": [
+      6.286462306976318,
+      6.187698841094971
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.5826621497085471,
+      "metrics/recall(B)": 0.39906048386780396,
+      "metrics/mAP50(B)": 0.43677132589516765,
+      "metrics/mAP50-95(B)": 0.271330570423551,
+      "metrics/precision(M)": 0.5363279834042307,
+      "metrics/recall(M)": 0.34303920448674907,
+      "metrics/mAP50(M)": 0.3645180720119027,
+      "metrics/mAP50-95(M)": 0.21582623552276886,
+      "fitness": 0.4871568059463199
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/write2/weights/last.pt"
+  },
+  "spatial2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 26.620919660000254,
+    "loss": [
+      6.285022258758545,
+      6.188653469085693
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.6036150779992304,
+      "metrics/recall(B)": 0.3937453844766608,
+      "metrics/mAP50(B)": 0.4404969112842779,
+      "metrics/mAP50-95(B)": 0.27848623529262273,
+      "metrics/precision(M)": 0.5712032002610326,
+      "metrics/recall(M)": 0.3319637670723271,
+      "metrics/mAP50(M)": 0.3667003519106521,
+      "metrics/mAP50-95(M)": 0.21607696395419018,
+      "fitness": 0.4945631992468129
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/spatial2/weights/last.pt"
+  },
+  "spatial-fixed2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "segment",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 28.60938332800015,
+    "loss": [
+      6.286317825317383,
+      6.181422710418701
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.627388159762731,
+      "metrics/recall(B)": 0.38715609003158147,
+      "metrics/mAP50(B)": 0.43975662899553725,
+      "metrics/mAP50-95(B)": 0.2711149516899743,
+      "metrics/precision(M)": 0.5680867316936512,
+      "metrics/recall(M)": 0.3419331081922523,
+      "metrics/mAP50(M)": 0.3695670385060572,
+      "metrics/mAP50-95(M)": 0.21769959925443716,
+      "fitness": 0.48881455094441145
+    },
+    "checkpoint": "vision_refine/results/coco_pretrained/spatial-fixed2/weights/last.pt"
+  }
+}

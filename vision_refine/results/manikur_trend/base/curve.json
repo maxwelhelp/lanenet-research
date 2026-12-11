@@ -1,0 +1,47 @@
+[
+  {
+    "step": 100,
+    "seconds": 8.781966305999958,
+    "loss": 16.92539960861206,
+    "metrics/precision(B)": 0.0,
+    "metrics/recall(B)": 0.0,
+    "metrics/mAP50(B)": 0.0,
+    "metrics/mAP50-95(B)": 0.0,
+    "metrics/precision(M)": 0.0,
+    "metrics/recall(M)": 0.0,
+    "metrics/mAP50(M)": 0.0,
+    "metrics/mAP50-95(M)": 0.0,
+    "fitness": 0.0,
+    "mask_AP75": 0.0
+  },
+  {
+    "step": 300,
+    "seconds": 35.163015808999944,
+    "loss": 11.783770670890808,
+    "metrics/precision(B)": 0.3776661619892558,
+    "metrics/recall(B)": 0.33498145859085293,
+    "metrics/mAP50(B)": 0.29665962890918784,
+    "metrics/mAP50-95(B)": 0.10951982478839144,
+    "metrics/precision(M)": 0.40312184550539376,
+    "metrics/recall(M)": 0.3473423980222497,
+    "metrics/mAP50(M)": 0.31558874641916623,
+    "metrics/mAP50-95(M)": 0.11977298633158184,
+    "fitness": 0.2292928111199733,
+    "mask_AP75": 0.056399155279407184
+  },
+  {
+    "step": 600,
+    "seconds": 52.89388786199993,
+    "loss": 9.150900910695395,
+    "metrics/precision(B)": 0.6072526064960212,
+    "metrics/recall(B)": 0.5370493837986932,
+    "metrics/mAP50(B)": 0.5732189241714711,
+    "metrics/mAP50-95(B)": 0.2747401887499445,
+    "metrics/precision(M)": 0.6080690233935476,
+    "metrics/recall(M)": 0.5580692340507909,
+    "metrics/mAP50(M)": 0.584993479447783,
+    "metrics/mAP50-95(M)": 0.2822923264527648,
+    "fitness": 0.5570325152027094,
+    "mask_AP75": 0.2416805878727227
+  }
+]

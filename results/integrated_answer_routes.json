@@ -1,0 +1,410 @@
+{
+  "seed": 0,
+  "steps": 360,
+  "writes": [
+    12,
+    64
+  ],
+  "rows": {
+    "answer-only": [
+      {
+        "step": 60,
+        "writes": {
+          "12": {
+            "soft": {
+              "pair": 0.4166666567325592,
+              "protected": 0.3242506682872772,
+              "write": 0.5240885615348816,
+              "read": 0.5390625
+            },
+            "hard": {
+              "pair": 0.4947916567325592,
+              "protected": 0.4005449712276459,
+              "write": 0.5240885615348816,
+              "read": 0.5390625
+            }
+          },
+          "64": {
+            "soft": {
+              "pair": 0.3411458432674408,
+              "protected": 0.14987079799175262,
+              "write": 0.5311279296875,
+              "read": 0.5611979365348816
+            },
+            "hard": {
+              "pair": 0.4908854067325592,
+              "protected": 0.3850129246711731,
+              "write": 0.5311279296875,
+              "read": 0.5611979365348816
+            }
+          }
+        }
+      },
+      {
+        "step": 120,
+        "writes": {
+          "12": {
+            "soft": {
+              "pair": 0.8098958134651184,
+              "protected": 0.7602179646492004,
+              "write": 0.8766276240348816,
+              "read": 0.875
+            },
+            "hard": {
+              "pair": 0.8346354365348816,
+              "protected": 0.8256130814552307,
+              "write": 0.8766276240348816,
+              "read": 0.875
+            }
+          },
+          "64": {
+            "soft": {
+              "pair": 0.77734375,
+              "protected": 0.6666666865348816,
+              "write": 0.8718668818473816,
+              "read": 0.8723958134651184
+            },
+            "hard": {
+              "pair": 0.8450520634651184,
+              "protected": 0.8217054009437561,
+              "write": 0.8718668818473816,
+              "read": 0.8723958134651184
+            }
+          }
+        }
+      },
+      {
+        "step": 180,
+        "writes": {
+          "12": {
+            "soft": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          },
+          "64": {
+            "soft": {
+              "pair": 0.9817708134651184,
+              "protected": 0.9638242721557617,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          }
+        }
+      },
+      {
+        "step": 240,
+        "writes": {
+          "12": {
+            "soft": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          },
+          "64": {
+            "soft": {
+              "pair": 0.99609375,
+              "protected": 0.9922480583190918,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          }
+        }
+      },
+      {
+        "step": 300,
+        "writes": {
+          "12": {
+            "soft": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          },
+          "64": {
+            "soft": {
+              "pair": 0.9973958134651184,
+              "protected": 0.9948320388793945,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          }
+        }
+      },
+      {
+        "step": 360,
+        "writes": {
+          "12": {
+            "soft": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          },
+          "64": {
+            "soft": {
+              "pair": 0.9973958134651184,
+              "protected": 0.9948320388793945,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          }
+        }
+      }
+    ],
+    "address-labels": [
+      {
+        "step": 60,
+        "writes": {
+          "12": {
+            "soft": {
+              "pair": 0.9635416865348816,
+              "protected": 0.9482288956642151,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          },
+          "64": {
+            "soft": {
+              "pair": 0.7578125,
+              "protected": 0.5581395626068115,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          }
+        }
+      },
+      {
+        "step": 120,
+        "writes": {
+          "12": {
+            "soft": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          },
+          "64": {
+            "soft": {
+              "pair": 0.9973958134651184,
+              "protected": 0.9948320388793945,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          }
+        }
+      },
+      {
+        "step": 180,
+        "writes": {
+          "12": {
+            "soft": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          },
+          "64": {
+            "soft": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          }
+        }
+      },
+      {
+        "step": 240,
+        "writes": {
+          "12": {
+            "soft": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          },
+          "64": {
+            "soft": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          }
+        }
+      },
+      {
+        "step": 300,
+        "writes": {
+          "12": {
+            "soft": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          },
+          "64": {
+            "soft": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          }
+        }
+      },
+      {
+        "step": 360,
+        "writes": {
+          "12": {
+            "soft": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          },
+          "64": {
+            "soft": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            },
+            "hard": {
+              "pair": 1.0,
+              "protected": 1.0,
+              "write": 1.0,
+              "read": 1.0
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "history2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "delta",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 2,
+    "parameters": 3069791,
+    "curve": [
+      {
+        "step": 2,
+        "seconds": 1.1592419739999968,
+        "loss": 22.684843063354492,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_probes_smoke_20261211_232152/history2/last.pt",
+    "image_order_sha256": "4f904dfa7d0777edd77c5c2c0cbfdcd3676c367678cb9c01e734bbb589fd1b5d",
+    "augmentation_sha256": "e32767e5f7d252e94f5927c0f14cab8518f778ebeb92b91a707de72f78d4cd88",
+    "max_refiner_grad": 0.00026147221797145903,
+    "max_refiner_weight_change": 9.37730073928833e-05
+  },
+  "scatter1": {
+    "config": {
+      "steps": 1,
+      "address": "fresh",
+      "write": "add",
+      "history": "scatter",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 2,
+    "parameters": 3071967,
+    "curve": [
+      {
+        "step": 2,
+        "seconds": 0.6106943790000514,
+        "loss": 22.683587074279785,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_probes_smoke_20261211_232152/scatter1/last.pt",
+    "image_order_sha256": "4f904dfa7d0777edd77c5c2c0cbfdcd3676c367678cb9c01e734bbb589fd1b5d",
+    "augmentation_sha256": "e32767e5f7d252e94f5927c0f14cab8518f778ebeb92b91a707de72f78d4cd88",
+    "max_refiner_grad": 0.0001296751870540902,
+    "max_refiner_weight_change": 9.365566074848175e-05
+  },
+  "lanes2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "lanes",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 2,
+    "parameters": 3068607,
+    "curve": [
+      {
+        "step": 2,
+        "seconds": 0.6132956609999383,
+        "loss": 22.688257217407227,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_probes_smoke_20261211_232152/lanes2/last.pt",
+    "image_order_sha256": "4f904dfa7d0777edd77c5c2c0cbfdcd3676c367678cb9c01e734bbb589fd1b5d",
+    "augmentation_sha256": "e32767e5f7d252e94f5927c0f14cab8518f778ebeb92b91a707de72f78d4cd88",
+    "max_refiner_grad": 0.0006879568099975586,
+    "max_refiner_weight_change": 9.381771087646484e-05
+  }
+}

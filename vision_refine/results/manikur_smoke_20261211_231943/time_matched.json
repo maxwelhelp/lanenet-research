@@ -1,0 +1,42 @@
+{
+  "limit_seconds": 0.21655707400009305,
+  "last_observed_at_or_below_limit": {
+    "base": {
+      "step": 5,
+      "seconds": 0.21655707400009305,
+      "loss": 25.839083099365233,
+      "metrics/precision(B)": 0.0,
+      "metrics/recall(B)": 0.0,
+      "metrics/mAP50(B)": 0.0,
+      "metrics/mAP50-95(B)": 0.0,
+      "metrics/precision(M)": 0.0,
+      "metrics/recall(M)": 0.0,
+      "metrics/mAP50(M)": 0.0,
+      "metrics/mAP50-95(M)": 0.0,
+      "fitness": 0.0,
+      "mask_AP75": 0.0
+    },
+    "add1": null,
+    "fixed2": null,
+    "address2": null,
+    "untied2": null,
+    "replace2": null,
+    "history2": null,
+    "state2": null,
+    "scatter1": null,
+    "scatter2": null,
+    "gate2": null,
+    "global2": null,
+    "sparse2": null,
+    "reuse2": null,
+    "dense-budget2": null,
+    "moe2": null,
+    "moe-latent-router": null,
+    "moe-no-norm": null,
+    "moe-no-shared": null,
+    "moe-situ": null,
+    "moe-balance": null,
+    "lanes2": null,
+    "mixed2": null
+  }
+}

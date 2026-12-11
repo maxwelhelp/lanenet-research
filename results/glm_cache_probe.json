@@ -1,0 +1,30 @@
+{
+  "seed": 0,
+  "count": 510,
+  "rows": {
+    "reuse-hybrid": {
+      "coverage": 0.23137256503105164,
+      "missing": 392,
+      "all": 0.23333334922790527,
+      "missing_original": 0.0178571417927742,
+      "missing_forced": 0.9821428656578064,
+      "missing_sham": 0.012755101546645164
+    },
+    "refresh-hybrid": {
+      "coverage": 1.0,
+      "missing": 0,
+      "all": 0.8725490570068359,
+      "missing_original": null,
+      "missing_forced": null,
+      "missing_sham": null
+    },
+    "guard-hybrid": {
+      "coverage": 1.0,
+      "missing": 0,
+      "all": 0.8725490570068359,
+      "missing_original": null,
+      "missing_forced": null,
+      "missing_sham": null
+    }
+  }
+}

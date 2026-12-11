@@ -1,0 +1,52 @@
+{
+  "scatter2": {
+    "options": {
+      "epochs": 1,
+      "seed": 0,
+      "batch": 2,
+      "imgsz": 160,
+      "task": "segment",
+      "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/data/coco8-seg/dataset.yaml",
+      "cudnn": true,
+      "cudnn_version": 92000,
+      "lr": 0.003,
+      "warm": null,
+      "nominal_batch": 2
+    },
+    "ultralytics": "8.4.114",
+    "refinement": {
+      "kind": "dense",
+      "steps": 2,
+      "latent": 32,
+      "hidden": 64,
+      "experts": 4,
+      "topk": 2,
+      "shared_hidden": 32,
+      "dispatch": "dense",
+      "route": "fresh",
+      "activation": "swiglu",
+      "untied": false,
+      "balancing": false,
+      "history": "none",
+      "bank": "scatter",
+      "spatial": "none",
+      "aggregate_norm": true,
+      "router_input": "full",
+      "use_shared": true
+    },
+    "metrics": {
+      "metrics/precision(B)": 0.0,
+      "metrics/recall(B)": 0.0,
+      "metrics/mAP50(B)": 0.0,
+      "metrics/mAP50-95(B)": 0.0,
+      "metrics/precision(M)": 0.0,
+      "metrics/recall(M)": 0.0,
+      "metrics/mAP50(M)": 0.0,
+      "metrics/mAP50-95(M)": 0.0
+    },
+    "seconds": 9.311180811999748,
+    "params": 3211784,
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/e2e_smoke/scatter2/weights/best.pt",
+    "last_checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/e2e_smoke/scatter2/weights/last.pt"
+  }
+}

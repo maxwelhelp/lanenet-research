@@ -1,0 +1,1045 @@
+{
+  "base": {
+    "config": null,
+    "steps": 5,
+    "parameters": 3053055,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.21655707400009305,
+        "loss": 25.839083099365233,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/base/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.0,
+    "max_refiner_weight_change": 0.0
+  },
+  "add1": {
+    "config": {
+      "steps": 1,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3068607,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.35927204999984497,
+        "loss": 26.042168426513673,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/add1/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.00011709845421137288,
+    "max_refiner_weight_change": 0.0005807932466268539
+  },
+  "fixed2": {
+    "config": {
+      "steps": 2,
+      "address": "fixed",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3068607,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.24490094799989492,
+        "loss": 25.914774322509764,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/fixed2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.00023274174600373954,
+    "max_refiner_weight_change": 0.0005785655230283737
+  },
+  "address2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3068607,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.2496898350000265,
+        "loss": 25.776826858520508,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/address2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.00025778135750442743,
+    "max_refiner_weight_change": 0.0005831439048051834
+  },
+  "untied2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": true,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3072767,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.2610538260000794,
+        "loss": 25.93853187561035,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/untied2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.0001170664545497857,
+    "max_refiner_weight_change": 0.0005855709314346313
+  },
+  "replace2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "replace",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3068607,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.23576241500018114,
+        "loss": 23.831902694702148,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/replace2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.002063596388325095,
+    "max_refiner_weight_change": 0.000582084059715271
+  },
+  "history2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "delta",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3069791,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.2592411360001279,
+        "loss": 25.784286880493163,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/history2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.0002614722470752895,
+    "max_refiner_weight_change": 0.0005831010639667511
+  },
+  "state2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "state",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3069791,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.2700578429999041,
+        "loss": 26.505989456176756,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/state2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.0003682581300381571,
+    "max_refiner_weight_change": 0.000582575798034668
+  },
+  "scatter1": {
+    "config": {
+      "steps": 1,
+      "address": "fresh",
+      "write": "add",
+      "history": "scatter",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3071967,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.23832730899994203,
+        "loss": 26.111897659301757,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/scatter1/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.00012967520160600543,
+    "max_refiner_weight_change": 0.0005803145468235016
+  },
+  "scatter2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "scatter",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3071967,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.2777172529999916,
+        "loss": 25.76779975891113,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/scatter2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.00028370204381644726,
+    "max_refiner_weight_change": 0.0005825627595186234
+  },
+  "gate2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": true,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3069663,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.2411801620000915,
+        "loss": 25.776858520507812,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/gate2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.00025778135750442743,
+    "max_refiner_weight_change": 0.0005831103771924973
+  },
+  "global2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "dense",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3073727,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.24191539399998874,
+        "loss": 25.937622833251954,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/global2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.00028909186949022114,
+    "max_refiner_weight_change": 0.0005733133293688297
+  },
+  "sparse2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "sparse",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3073727,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.24787085799994202,
+        "loss": 26.082389450073244,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/sparse2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.0002953888906631619,
+    "max_refiner_weight_change": 0.0005815792828798294
+  },
+  "reuse2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "reuse",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3073727,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.24890564300017104,
+        "loss": 26.122248077392577,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/reuse2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.00029319891473278403,
+    "max_refiner_weight_change": 0.0005817711353302002
+  },
+  "dense-budget2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense-budget",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3071295,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.23627100800013068,
+        "loss": 26.439575958251954,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/dense-budget2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.00032434987952001393,
+    "max_refiner_weight_change": 0.0005775690078735352
+  },
+  "moe2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "moe",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3074383,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.2572404990000905,
+        "loss": 26.391818237304687,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/moe2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.0017559179104864597,
+    "max_refiner_weight_change": 0.0005848836153745651
+  },
+  "moe-latent-router": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "moe",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "latent",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3074319,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.25206664200004525,
+        "loss": 25.941086959838866,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/moe-latent-router/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.0013389867963269353,
+    "max_refiner_weight_change": 0.0005846917629241943
+  },
+  "moe-no-norm": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "moe",
+      "situ": false,
+      "balance": false,
+      "norm": false,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3074367,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.24990690399999949,
+        "loss": 25.99446258544922,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/moe-no-norm/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.0003217638877686113,
+    "max_refiner_weight_change": 0.000578450970351696
+  },
+  "moe-no-shared": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "moe",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": false,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3072847,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.25250979200018264,
+        "loss": 25.99240608215332,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/moe-no-shared/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.0020702690817415714,
+    "max_refiner_weight_change": 0.000579100102186203
+  },
+  "moe-situ": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "moe",
+      "situ": true,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3074383,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.2594489870000416,
+        "loss": 26.45162239074707,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/moe-situ/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.0017126707825809717,
+    "max_refiner_weight_change": 0.0005844272673130035
+  },
+  "moe-balance": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "moe",
+      "situ": false,
+      "balance": true,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3074383,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.25306503999991037,
+        "loss": 26.39047508239746,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/moe-balance/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.0016993774333968759,
+    "max_refiner_weight_change": 0.0005787909030914307
+  },
+  "lanes2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "lanes",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3068607,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.2413982110001598,
+        "loss": 25.74733657836914,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/lanes2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.0006879568682052195,
+    "max_refiner_weight_change": 0.0005711466073989868
+  },
+  "mixed2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "mixed",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 5,
+    "parameters": 3064479,
+    "curve": [
+      {
+        "step": 5,
+        "seconds": 0.24791381099998944,
+        "loss": 26.14289207458496,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_smoke_20261211_231943/mixed2/last.pt",
+    "image_order_sha256": "ab3b06d1f562921dcefbbb61a08c817a01f4a8ac7c50fc484532a36a2ec032ef",
+    "augmentation_sha256": "2026b213d3f6d7ada76eab2f4c789fe3569fd4cb7661f3683edfc4f99c592e24",
+    "max_refiner_grad": 0.0009672557353042066,
+    "max_refiner_weight_change": 0.0005746930837631226
+  }
+}

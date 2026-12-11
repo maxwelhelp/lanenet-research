@@ -1,0 +1,1225 @@
+{
+  "config": {
+    "mode": [
+      "replace",
+      "add",
+      "correct",
+      "context-add",
+      "learned-replace",
+      "learned-add",
+      "learned-correct",
+      "learned-context-add"
+    ],
+    "width": [
+      48
+    ],
+    "steps": 240,
+    "eval_every": 60,
+    "eval_n": 1024,
+    "batch": 128,
+    "seed": 0,
+    "lr": 0.01,
+    "shuffle": false,
+    "benchmark": false,
+    "device": "cuda",
+    "out": "results/slot_width48.json"
+  },
+  "fact_steps": 20,
+  "facts_correct": 128,
+  "oracle": {
+    "3": {
+      "retained": {
+        "all": 0.603515625,
+        "edited": 0.9999999403953552,
+        "protected": 0.24253730475902557
+      },
+      "fifo_expected": {
+        "all": 0.6282958984375,
+        "edited": 0.9999999441206455,
+        "protected": 0.2898787232115865
+      },
+      "keyed_replace": 1.0
+    },
+    "7": {
+      "retained": {
+        "all": 0.490234375,
+        "edited": 0.9653846025466919,
+        "protected": 0.0
+      },
+      "fifo_expected": {
+        "all": 0.5220947265625,
+        "edited": 0.9675480648875237,
+        "protected": 0.0625
+      },
+      "keyed_replace": 1.0
+    },
+    "12": {
+      "retained": {
+        "all": 0.478515625,
+        "edited": 0.942307710647583,
+        "protected": 0.0
+      },
+      "fifo_expected": {
+        "all": 0.5111083984375,
+        "edited": 0.9459134787321091,
+        "protected": 0.0625
+      },
+      "keyed_replace": 1.0
+    }
+  },
+  "rows": [
+    {
+      "mode": "replace",
+      "width": 48,
+      "params": 1648,
+      "seed": 0,
+      "wall_seconds": 1.3711731240000518,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 8.604599861428142e-05,
+          "scores": {
+            "3": {
+              "all": 0.103515625,
+              "edited": 0.10655736923217773,
+              "protected": 0.1007462665438652
+            },
+            "7": {
+              "all": 0.1240234375,
+              "edited": 0.13461539149284363,
+              "protected": 0.1130952462553978
+            },
+            "12": {
+              "all": 0.1103515625,
+              "edited": 0.12115384638309479,
+              "protected": 0.0992063581943512
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.31455934200130287,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 0.5626521530030004,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 0.7954243120002502,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 1.03044951999982,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              }
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "add",
+      "width": 48,
+      "params": 4000,
+      "seed": 0,
+      "wall_seconds": 1.3334553759996197,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 4.4559998059412464e-05,
+          "scores": {
+            "3": {
+              "all": 0.0869140625,
+              "edited": 0.07172130793333054,
+              "protected": 0.1007462665438652
+            },
+            "7": {
+              "all": 0.0859375,
+              "edited": 0.05961538478732109,
+              "protected": 0.1130952462553978
+            },
+            "12": {
+              "all": 0.0751953125,
+              "edited": 0.051923077553510666,
+              "protected": 0.0992063581943512
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.28620887199940626,
+          "scores": {
+            "3": {
+              "all": 0.798828125,
+              "edited": 0.5778688192367554,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 0.669921875,
+              "edited": 0.3499999940395355,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.646484375,
+              "edited": 0.303846150636673,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 0.5774179079999158,
+          "scores": {
+            "3": {
+              "all": 0.884765625,
+              "edited": 0.7581966519355774,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 0.6943359375,
+              "edited": 0.3980769217014313,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.65234375,
+              "edited": 0.3153846263885498,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 0.8581154370003787,
+          "scores": {
+            "3": {
+              "all": 0.896484375,
+              "edited": 0.7827868461608887,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 0.6943359375,
+              "edited": 0.3980769217014313,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.6494140625,
+              "edited": 0.3096153736114502,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 1.1439287910034182,
+          "scores": {
+            "3": {
+              "all": 0.8876953125,
+              "edited": 0.7643442153930664,
+              "protected": 1.0,
+              "paired": {
+                "all": 0.8466796875,
+                "edited": 0.6782786250114441,
+                "protected": 1.0
+              }
+            },
+            "7": {
+              "all": 0.7001953125,
+              "edited": 0.4096153974533081,
+              "protected": 1.0,
+              "paired": {
+                "all": 0.6005859375,
+                "edited": 0.21346153318881989,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 0.658203125,
+              "edited": 0.32692307233810425,
+              "protected": 1.0,
+              "paired": {
+                "all": 0.5556640625,
+                "edited": 0.125,
+                "protected": 1.0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "correct",
+      "width": 48,
+      "params": 4000,
+      "seed": 0,
+      "wall_seconds": 1.524893202000385,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 4.302299930714071e-05,
+          "scores": {
+            "3": {
+              "all": 0.078125,
+              "edited": 0.05327868461608887,
+              "protected": 0.1007462665438652
+            },
+            "7": {
+              "all": 0.0966796875,
+              "edited": 0.08076923340559006,
+              "protected": 0.1130952462553978
+            },
+            "12": {
+              "all": 0.0751953125,
+              "edited": 0.051923077553510666,
+              "protected": 0.0992063581943512
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.36212607199922786,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 0.6912664340015908,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 1.0128313990026072,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 1.344223554002383,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              }
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "context-add",
+      "width": 48,
+      "params": 4048,
+      "seed": 0,
+      "wall_seconds": 1.6151828719994228,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 4.56769994343631e-05,
+          "scores": {
+            "3": {
+              "all": 0.0869140625,
+              "edited": 0.07172130793333054,
+              "protected": 0.1007462665438652
+            },
+            "7": {
+              "all": 0.0859375,
+              "edited": 0.05961538478732109,
+              "protected": 0.1130952462553978
+            },
+            "12": {
+              "all": 0.0751953125,
+              "edited": 0.051923077553510666,
+              "protected": 0.0992063581943512
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.3566018780002196,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 0.9990234375,
+              "edited": 0.9980769157409668,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.9970703125,
+              "edited": 0.9942307472229004,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 0.7104725649987813,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 1.0831830589995661,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 1.4284640949990717,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              }
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "learned-replace",
+      "width": 48,
+      "params": 2322,
+      "seed": 0,
+      "wall_seconds": 3.2279257970003528,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 5.608300125459209e-05,
+          "scores": {
+            "3": {
+              "all": 0.0517578125,
+              "edited": 0.05532786622643471,
+              "protected": 0.048507463186979294
+            },
+            "7": {
+              "all": 0.056640625,
+              "edited": 0.06538461893796921,
+              "protected": 0.0476190522313118
+            },
+            "12": {
+              "all": 0.041015625,
+              "edited": 0.03846153989434242,
+              "protected": 0.0436507947742939
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.7224986070032173,
+          "scores": {
+            "3": {
+              "all": 0.99609375,
+              "edited": 0.9938523769378662,
+              "protected": 0.9981343150138855
+            },
+            "7": {
+              "all": 0.931640625,
+              "edited": 0.9884615540504456,
+              "protected": 0.8730159401893616
+            },
+            "12": {
+              "all": 0.720703125,
+              "edited": 0.9884615540504456,
+              "protected": 0.444444477558136
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 1.4228771830021287,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 0.9990234375,
+              "edited": 1.0,
+              "protected": 0.9980159401893616
+            },
+            "12": {
+              "all": 0.93359375,
+              "edited": 1.0,
+              "protected": 0.865079402923584
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 2.1483903320004174,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.984375,
+              "edited": 1.0,
+              "protected": 0.968254029750824
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 2.844424145998346,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              }
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 0.9951171875,
+              "edited": 1.0,
+              "protected": 0.990079402923584,
+              "paired": {
+                "all": 0.98828125,
+                "edited": 1.0,
+                "protected": 0.9761905074119568
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "learned-add",
+      "width": 48,
+      "params": 4674,
+      "seed": 0,
+      "wall_seconds": 3.110837555999751,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 4.5327000407269225e-05,
+          "scores": {
+            "3": {
+              "all": 0.0537109375,
+              "edited": 0.07377048581838608,
+              "protected": 0.03544776141643524
+            },
+            "7": {
+              "all": 0.05078125,
+              "edited": 0.06538461893796921,
+              "protected": 0.0357142873108387
+            },
+            "12": {
+              "all": 0.044921875,
+              "edited": 0.05961538478732109,
+              "protected": 0.0297619067132473
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.6815395370031183,
+          "scores": {
+            "3": {
+              "all": 0.6005859375,
+              "edited": 0.16393440961837769,
+              "protected": 0.9981343150138855
+            },
+            "7": {
+              "all": 0.59375,
+              "edited": 0.23269230127334595,
+              "protected": 0.9662699103355408
+            },
+            "12": {
+              "all": 0.5830078125,
+              "edited": 0.25961539149284363,
+              "protected": 0.9166667461395264
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 1.4011954840025282,
+          "scores": {
+            "3": {
+              "all": 0.796875,
+              "edited": 0.5737704634666443,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 0.671875,
+              "edited": 0.35384616255760193,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.6376953125,
+              "edited": 0.2865384519100189,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 2.0569690030024503,
+          "scores": {
+            "3": {
+              "all": 0.9033203125,
+              "edited": 0.7971311211585999,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 0.689453125,
+              "edited": 0.38846153020858765,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.6552734375,
+              "edited": 0.321153849363327,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 2.7124157979997108,
+          "scores": {
+            "3": {
+              "all": 0.896484375,
+              "edited": 0.7827868461608887,
+              "protected": 1.0,
+              "paired": {
+                "all": 0.8544921875,
+                "edited": 0.6946721076965332,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 0.8994140625,
+                "edited": 0.7889344096183777,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 0.9013671875,
+                "edited": 0.7930327653884888,
+                "protected": 1.0
+              }
+            },
+            "7": {
+              "all": 0.69921875,
+              "edited": 0.4076923131942749,
+              "protected": 1.0,
+              "paired": {
+                "all": 0.609375,
+                "edited": 0.23076923191547394,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 0.697265625,
+                "edited": 0.4038461446762085,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 0.6943359375,
+                "edited": 0.3980769217014313,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 0.6513671875,
+              "edited": 0.3134615421295166,
+              "protected": 1.0,
+              "paired": {
+                "all": 0.5546875,
+                "edited": 0.1230769231915474,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 0.6552734375,
+                "edited": 0.321153849363327,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 0.654296875,
+                "edited": 0.3192307651042938,
+                "protected": 1.0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "learned-correct",
+      "width": 48,
+      "params": 4674,
+      "seed": 0,
+      "wall_seconds": 3.3175902369985124,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 4.5257998863235116e-05,
+          "scores": {
+            "3": {
+              "all": 0.0498046875,
+              "edited": 0.06352458894252777,
+              "protected": 0.03731343150138855
+            },
+            "7": {
+              "all": 0.046875,
+              "edited": 0.057692307978868484,
+              "protected": 0.0357142873108387
+            },
+            "12": {
+              "all": 0.0302734375,
+              "edited": 0.028846153989434242,
+              "protected": 0.0317460335791111
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.7424345229992468,
+          "scores": {
+            "3": {
+              "all": 0.9912109375,
+              "edited": 0.9836065173149109,
+              "protected": 0.9981343150138855
+            },
+            "7": {
+              "all": 0.96875,
+              "edited": 0.9846153855323792,
+              "protected": 0.9523810148239136
+            },
+            "12": {
+              "all": 0.8173828125,
+              "edited": 0.992307722568512,
+              "protected": 0.636904776096344
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 1.4590321359974041,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.984375,
+              "edited": 1.0,
+              "protected": 0.968254029750824
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 2.196579148996534,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.9970703125,
+              "edited": 1.0,
+              "protected": 0.9940477013587952
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 2.9198003459969186,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              }
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 0.998046875,
+                "edited": 1.0,
+                "protected": 0.9960318207740784
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "learned-context-add",
+      "width": 48,
+      "params": 4722,
+      "seed": 0,
+      "wall_seconds": 3.3696697000013955,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 5.259099998511374e-05,
+          "scores": {
+            "3": {
+              "all": 0.0537109375,
+              "edited": 0.07377048581838608,
+              "protected": 0.03544776141643524
+            },
+            "7": {
+              "all": 0.05078125,
+              "edited": 0.06538461893796921,
+              "protected": 0.0357142873108387
+            },
+            "12": {
+              "all": 0.044921875,
+              "edited": 0.05961538478732109,
+              "protected": 0.0297619067132473
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.7631808190017182,
+          "scores": {
+            "3": {
+              "all": 0.830078125,
+              "edited": 0.6454917788505554,
+              "protected": 0.9981343150138855
+            },
+            "7": {
+              "all": 0.8291015625,
+              "edited": 0.6903846263885498,
+              "protected": 0.9722222685813904
+            },
+            "12": {
+              "all": 0.79296875,
+              "edited": 0.6730769276618958,
+              "protected": 0.9166667461395264
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 1.481142667002132,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 2.2149713350008824,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 2.9731899840007827,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              }
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "speed": []
+}

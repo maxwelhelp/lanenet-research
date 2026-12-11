@@ -1,0 +1,5 @@
+B3 seed=0 params=899920 hidden=382
+[B3 s0] 1 ema 4.2224 mean 0.082 l 0.124 r 0.060 q 0.063
+[B3 s0] 25 ema 3.7236 mean 0.118 l 0.124 r 0.163 q 0.066
+[B3 s0] 50 ema 3.2087 mean 0.119 l 0.128 r 0.163 q 0.066
+saved /home/maxwelhelp/qwen_experements/composition_experiments/lane_stream/results/gate0_B3_brutal_brutal_s0.json final={'local': 0.1228, 'register': 0.1548, 'recall': 0.0638}

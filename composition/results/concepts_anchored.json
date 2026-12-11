@@ -1,0 +1,536 @@
+{
+  "config": {
+    "cases": [
+      "free:snapshot",
+      "swi:snapshot",
+      "roles_split:snapshot",
+      "swi:carry",
+      "swi:append",
+      "swi:scatter"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "colors": 4,
+    "shapes": 4,
+    "width": 48,
+    "batch": 48,
+    "steps": 900,
+    "warmup": 300,
+    "report_every": 900,
+    "eval_batches": 6,
+    "lr": 0.002,
+    "fact_routing": "anchored",
+    "device": "cuda",
+    "output": "composition_experiments/results/concepts_anchored.json",
+    "regime": "prompt"
+  },
+  "rows": [
+    {
+      "case": "free:snapshot",
+      "seed": 0,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5208333333333334
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 266,
+          "compare_positive": 0.45112781954887216
+        }
+      },
+      "parameters": 45506
+    },
+    {
+      "case": "swi:snapshot",
+      "seed": 0,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5208333333333334
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 266,
+          "compare_positive": 0.45112781954887216
+        }
+      },
+      "parameters": 45506
+    },
+    {
+      "case": "roles_split:snapshot",
+      "seed": 0,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5208333333333334
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 266,
+          "compare_positive": 0.45112781954887216
+        }
+      },
+      "parameters": 43202
+    },
+    {
+      "case": "swi:carry",
+      "seed": 0,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5208333333333334
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 0.9924812030075187,
+          "examples": 288,
+          "compare_examples": 266,
+          "compare_positive": 0.45112781954887216
+        }
+      },
+      "parameters": 45506
+    },
+    {
+      "case": "swi:append",
+      "seed": 0,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5208333333333334
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 266,
+          "compare_positive": 0.45112781954887216
+        }
+      },
+      "parameters": 45842
+    },
+    {
+      "case": "swi:scatter",
+      "seed": 0,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5208333333333334
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 266,
+          "compare_positive": 0.45112781954887216
+        }
+      },
+      "parameters": 48194
+    },
+    {
+      "case": "free:snapshot",
+      "seed": 1,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5520833333333334
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 257,
+          "compare_positive": 0.4591439688715953
+        }
+      },
+      "parameters": 45506
+    },
+    {
+      "case": "swi:snapshot",
+      "seed": 1,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5520833333333334
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 257,
+          "compare_positive": 0.4591439688715953
+        }
+      },
+      "parameters": 45506
+    },
+    {
+      "case": "roles_split:snapshot",
+      "seed": 1,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5520833333333334
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 257,
+          "compare_positive": 0.4591439688715953
+        }
+      },
+      "parameters": 43202
+    },
+    {
+      "case": "swi:carry",
+      "seed": 1,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 0.9965277777777778,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5520833333333334
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 0.980544747081712,
+          "examples": 288,
+          "compare_examples": 257,
+          "compare_positive": 0.4591439688715953
+        }
+      },
+      "parameters": 45506
+    },
+    {
+      "case": "swi:append",
+      "seed": 1,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5520833333333334
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 257,
+          "compare_positive": 0.4591439688715953
+        }
+      },
+      "parameters": 45842
+    },
+    {
+      "case": "swi:scatter",
+      "seed": 1,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5520833333333334
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 257,
+          "compare_positive": 0.4591439688715953
+        }
+      },
+      "parameters": 48194
+    },
+    {
+      "case": "free:snapshot",
+      "seed": 2,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5138888888888888
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 254,
+          "compare_positive": 0.468503937007874
+        }
+      },
+      "parameters": 45506
+    },
+    {
+      "case": "swi:snapshot",
+      "seed": 2,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5138888888888888
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 254,
+          "compare_positive": 0.468503937007874
+        }
+      },
+      "parameters": 45506
+    },
+    {
+      "case": "roles_split:snapshot",
+      "seed": 2,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5138888888888888
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 254,
+          "compare_positive": 0.468503937007874
+        }
+      },
+      "parameters": 43202
+    },
+    {
+      "case": "swi:carry",
+      "seed": 2,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 0.9027777777777778,
+          "reuse": 0.9027777777777778,
+          "reverse": 0.9027777777777778,
+          "reuse_with_oracle": 1.0,
+          "compare": 0.9131944444444444,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5138888888888888
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 0.9094488188976378,
+          "examples": 288,
+          "compare_examples": 254,
+          "compare_positive": 0.468503937007874
+        }
+      },
+      "parameters": 45506
+    },
+    {
+      "case": "swi:append",
+      "seed": 2,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5138888888888888
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 254,
+          "compare_positive": 0.468503937007874
+        }
+      },
+      "parameters": 45842
+    },
+    {
+      "case": "swi:scatter",
+      "seed": 2,
+      "step": 900,
+      "metrics": {
+        "seen": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 288,
+          "compare_positive": 0.5138888888888888
+        },
+        "held": {
+          "select": 1.0,
+          "reuse": 1.0,
+          "reverse": 1.0,
+          "reuse_with_oracle": 1.0,
+          "compare": 1.0,
+          "examples": 288,
+          "compare_examples": 254,
+          "compare_positive": 0.468503937007874
+        }
+      },
+      "parameters": 48194
+    }
+  ]
+}

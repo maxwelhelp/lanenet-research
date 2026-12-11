@@ -1,0 +1,21 @@
+{
+  "limit_seconds": 0.8844818229999873,
+  "last_observed_at_or_below_limit": {
+    "address2": null,
+    "untied2": {
+      "step": 3,
+      "seconds": 0.8844818229999873,
+      "loss": 26.43694305419922,
+      "metrics/precision(B)": 0.0,
+      "metrics/recall(B)": 0.0,
+      "metrics/mAP50(B)": 0.0,
+      "metrics/mAP50-95(B)": 0.0,
+      "metrics/precision(M)": 0.0,
+      "metrics/recall(M)": 0.0,
+      "metrics/mAP50(M)": 0.0,
+      "metrics/mAP50-95(M)": 0.0,
+      "fitness": 0.0,
+      "mask_AP75": 0.0
+    }
+  }
+}

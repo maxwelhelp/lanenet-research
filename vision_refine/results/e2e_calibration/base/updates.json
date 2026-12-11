@@ -1,0 +1,42 @@
+{
+  "1": {
+    "optimizer_steps": 96,
+    "groups": {
+      "backbone": {
+        "trainable": 1365472,
+        "changed": 1365465,
+        "max_abs_change": 0.0022577736526727676
+      },
+      "neck": {
+        "trainable": 897152,
+        "changed": 897152,
+        "max_abs_change": 0.002912655472755432
+      },
+      "head": {
+        "trainable": 863656,
+        "changed": 863652,
+        "max_abs_change": 0.005372200161218643
+      }
+    }
+  },
+  "2": {
+    "optimizer_steps": 96,
+    "groups": {
+      "backbone": {
+        "trainable": 1365472,
+        "changed": 1365465,
+        "max_abs_change": 0.0022577736526727676
+      },
+      "neck": {
+        "trainable": 897152,
+        "changed": 897152,
+        "max_abs_change": 0.002912655472755432
+      },
+      "head": {
+        "trainable": 863656,
+        "changed": 863652,
+        "max_abs_change": 0.005372200161218643
+      }
+    }
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "config": {
+    "variant": [
+      "four-current",
+      "four-delta"
+    ],
+    "steps": 240,
+    "eval_every": 60,
+    "eval_n": 768,
+    "batch": 64,
+    "lr": 0.002,
+    "params": 440000,
+    "seed": 0,
+    "out": "results/depth_revision_age.json",
+    "shuffle": false,
+    "time_bank": false,
+    "tag_access": true,
+    "relative_age": 0.45,
+    "device": "cuda"
+  },
+  "fact_steps": 20,
+  "facts_correct": 128,
+  "common_macs": 80498442240.0,
+  "results": [
+    {
+      "variant": "four-current",
+      "steps": 240,
+      "seed": 0,
+      "batch": 64,
+      "params": 439932,
+      "hidden": 523,
+      "macs_per_token": 436732.0,
+      "budget_step": 240,
+      "peak_mib": 63.583984375,
+      "wall_seconds": 12.002872041997762,
+      "shuffle": false,
+      "rollback": null,
+      "address_probe": null,
+      "curve": {
+        "0": {
+          "train_seconds": 6.369699985953048e-05,
+          "seen": {
+            "all": 0.07421875,
+            "edited": 0.07672633975744247,
+            "protected": 0.07161803543567657
+          },
+          "held": {
+            "all": 0.07421875,
+            "edited": 0.07672633975744247,
+            "protected": 0.07161803543567657
+          },
+          "stress": {
+            "all": 0.0625,
+            "edited": 0.07438016682863235,
+            "protected": 0.05185185372829437
+          }
+        },
+        "60": {
+          "train_seconds": 2.6910815319970425,
+          "seen": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "held": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "stress": {
+            "all": 0.8971354365348816,
+            "edited": 0.8512396812438965,
+            "protected": 0.9382716417312622
+          }
+        },
+        "120": {
+          "train_seconds": 5.364027687995986,
+          "seen": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "held": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "stress": {
+            "all": 0.9153646230697632,
+            "edited": 0.8209366798400879,
+            "protected": 1.0
+          }
+        },
+        "180": {
+          "train_seconds": 8.078843378993042,
+          "seen": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "held": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "stress": {
+            "all": 0.9166666865348816,
+            "edited": 0.8236914873123169,
+            "protected": 1.0
+          }
+        },
+        "240": {
+          "train_seconds": 10.7798150279923,
+          "seen": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0,
+            "edited_pair": 1.0,
+            "protected_pair": 1.0
+          },
+          "held": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0,
+            "edited_pair": 1.0,
+            "protected_pair": 1.0
+          },
+          "stress": {
+            "all": 0.9166666865348816,
+            "edited": 0.8236914873123169,
+            "protected": 1.0,
+            "edited_pair": 0.7933884263038635,
+            "protected_pair": 1.0
+          }
+        }
+      }
+    },
+    {
+      "variant": "four-delta",
+      "steps": 240,
+      "seed": 0,
+      "batch": 64,
+      "params": 440028,
+      "hidden": 522,
+      "macs_per_token": 438556.0,
+      "budget_step": 239,
+      "peak_mib": 70.7431640625,
+      "wall_seconds": 14.823662984999828,
+      "shuffle": false,
+      "rollback": null,
+      "address_probe": null,
+      "curve": {
+        "0": {
+          "train_seconds": 5.315000089467503e-05,
+          "seen": {
+            "all": 0.0729166716337204,
+            "edited": 0.08439897745847702,
+            "protected": 0.06100795790553093
+          },
+          "held": {
+            "all": 0.0729166716337204,
+            "edited": 0.08439897745847702,
+            "protected": 0.06100795790553093
+          },
+          "stress": {
+            "all": 0.0716145858168602,
+            "edited": 0.07988981157541275,
+            "protected": 0.06419753283262253
+          }
+        },
+        "60": {
+          "train_seconds": 3.348706234002748,
+          "seen": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "held": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "stress": {
+            "all": 0.8515625,
+            "edited": 0.6859503984451294,
+            "protected": 1.0
+          }
+        },
+        "120": {
+          "train_seconds": 6.755124870000145,
+          "seen": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "held": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "stress": {
+            "all": 0.85546875,
+            "edited": 0.6942148804664612,
+            "protected": 1.0
+          }
+        },
+        "180": {
+          "train_seconds": 10.163002376000804,
+          "seen": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "held": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "stress": {
+            "all": 0.85546875,
+            "edited": 0.6942148804664612,
+            "protected": 1.0
+          }
+        },
+        "239": {
+          "train_seconds": 13.544193896999786,
+          "seen": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "held": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0
+          },
+          "stress": {
+            "all": 0.8541666865348816,
+            "edited": 0.6914600729942322,
+            "protected": 1.0
+          }
+        },
+        "240": {
+          "train_seconds": 13.599744184000883,
+          "seen": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0,
+            "edited_pair": 1.0,
+            "protected_pair": 1.0
+          },
+          "held": {
+            "all": 1.0,
+            "edited": 1.0,
+            "protected": 1.0,
+            "edited_pair": 1.0,
+            "protected_pair": 1.0
+          },
+          "stress": {
+            "all": 0.8541666865348816,
+            "edited": 0.6914600729942322,
+            "protected": 1.0,
+            "edited_pair": 0.6170799136161804,
+            "protected_pair": 1.0
+          }
+        }
+      }
+    }
+  ]
+}

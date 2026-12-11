@@ -1,0 +1,774 @@
+{
+  "config": {
+    "length": [
+      256,
+      2048,
+      8192
+    ],
+    "batch": 24,
+    "k": 32,
+    "window": 24,
+    "seed": 0,
+    "repetitions": 18,
+    "device": "cuda",
+    "out": "results/glm_decode_refined.json"
+  },
+  "rows": [
+    {
+      "length": 256,
+      "shift_fraction": 0.0,
+      "method": "dense-fresh",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 131072
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.0,
+      "method": "dense-shared",
+      "accuracy": 0.6666666865348816,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.0,
+      "method": "local",
+      "accuracy": 0.4583333432674408,
+      "address_coverage": 0.3333333432674408,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.0,
+      "method": "reuse-old",
+      "accuracy": 0.6666666865348816,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.0,
+      "method": "refresh-old",
+      "accuracy": 0.6666666865348816,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.0,
+      "method": "reuse-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.0,
+      "method": "refresh-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.0,
+      "method": "guard-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.0,
+      "method": "preplanned-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.25,
+      "method": "dense-fresh",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 131072,
+      "ms": 0.09831500008456512
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.25,
+      "method": "dense-shared",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0,
+      "ms": 0.09781833331443421
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.25,
+      "method": "local",
+      "accuracy": 0.4166666865348816,
+      "address_coverage": 0.25,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.0976825000786145
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.25,
+      "method": "reuse-old",
+      "accuracy": 0.625,
+      "address_coverage": 0.7916666865348816,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0,
+      "ms": 0.20505372231127694
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.25,
+      "method": "refresh-old",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 0,
+      "ms": 0.32586188899585977
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.25,
+      "method": "reuse-hybrid",
+      "accuracy": 0.9166666865348816,
+      "address_coverage": 0.875,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.2841619999445457
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.25,
+      "method": "refresh-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.4214762777539565
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.25,
+      "method": "guard-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.25,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.7794618334931632
+    },
+    {
+      "length": 256,
+      "shift_fraction": 0.25,
+      "method": "preplanned-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.25,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.5535290555498149
+    },
+    {
+      "length": 256,
+      "shift_fraction": 1.0,
+      "method": "dense-fresh",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 131072
+    },
+    {
+      "length": 256,
+      "shift_fraction": 1.0,
+      "method": "dense-shared",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 256,
+      "shift_fraction": 1.0,
+      "method": "local",
+      "accuracy": 0.5,
+      "address_coverage": 0.25,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 256,
+      "shift_fraction": 1.0,
+      "method": "reuse-old",
+      "accuracy": 0.375,
+      "address_coverage": 0.2083333432674408,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 256,
+      "shift_fraction": 1.0,
+      "method": "refresh-old",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 256,
+      "shift_fraction": 1.0,
+      "method": "reuse-hybrid",
+      "accuracy": 0.5416666865348816,
+      "address_coverage": 0.4166666865348816,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 256,
+      "shift_fraction": 1.0,
+      "method": "refresh-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 256,
+      "shift_fraction": 1.0,
+      "method": "guard-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 256,
+      "shift_fraction": 1.0,
+      "method": "preplanned-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.0,
+      "method": "dense-fresh",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 1048576
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.0,
+      "method": "dense-shared",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.0,
+      "method": "local",
+      "accuracy": 0.5,
+      "address_coverage": 0.25,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.0,
+      "method": "reuse-old",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.0,
+      "method": "refresh-old",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.0,
+      "method": "reuse-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.0,
+      "method": "refresh-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.0,
+      "method": "guard-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.0,
+      "method": "preplanned-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.25,
+      "method": "dense-fresh",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 1048576,
+      "ms": 0.5116274444137363
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.25,
+      "method": "dense-shared",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0,
+      "ms": 0.510071500078387
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.25,
+      "method": "local",
+      "accuracy": 0.5,
+      "address_coverage": 0.25,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.09786877793279321
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.25,
+      "method": "reuse-old",
+      "accuracy": 0.625,
+      "address_coverage": 0.75,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0,
+      "ms": 0.20476661100272192
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.25,
+      "method": "refresh-old",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 0,
+      "ms": 0.3412466109390759
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.25,
+      "method": "reuse-hybrid",
+      "accuracy": 0.875,
+      "address_coverage": 0.8333333730697632,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.2875493889102169
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.25,
+      "method": "refresh-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.4027662220727911
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.25,
+      "method": "guard-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.25,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.7855497222206194
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 0.25,
+      "method": "preplanned-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.25,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.5476506667037029
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 1.0,
+      "method": "dense-fresh",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 1048576
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 1.0,
+      "method": "dense-shared",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 1.0,
+      "method": "local",
+      "accuracy": 0.375,
+      "address_coverage": 0.25,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 1.0,
+      "method": "reuse-old",
+      "accuracy": 0.25,
+      "address_coverage": 0.0416666679084301,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 1.0,
+      "method": "refresh-old",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 1.0,
+      "method": "reuse-hybrid",
+      "accuracy": 0.4166666865348816,
+      "address_coverage": 0.2916666865348816,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 1.0,
+      "method": "refresh-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 1.0,
+      "method": "guard-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 2048,
+      "shift_fraction": 1.0,
+      "method": "preplanned-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.0,
+      "method": "dense-fresh",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 4194304
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.0,
+      "method": "dense-shared",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.0,
+      "method": "local",
+      "accuracy": 0.375,
+      "address_coverage": 0.25,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.0,
+      "method": "reuse-old",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.0,
+      "method": "refresh-old",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.0,
+      "method": "reuse-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.0,
+      "method": "refresh-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.0,
+      "method": "guard-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.0,
+      "method": "preplanned-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.25,
+      "method": "dense-fresh",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 4194304,
+      "ms": 1.8273245556580757
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.25,
+      "method": "dense-shared",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0,
+      "ms": 1.748685722405854
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.25,
+      "method": "local",
+      "accuracy": 0.4166666865348816,
+      "address_coverage": 0.25,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.09859049997531757
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.25,
+      "method": "reuse-old",
+      "accuracy": 0.5833333730697632,
+      "address_coverage": 0.75,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0,
+      "ms": 0.20559700007854392
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.25,
+      "method": "refresh-old",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 0,
+      "ms": 0.3290862777147494
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.25,
+      "method": "reuse-hybrid",
+      "accuracy": 0.8333333730697632,
+      "address_coverage": 0.8333333730697632,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.2817485555068642
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.25,
+      "method": "refresh-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.40529605555800824
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.25,
+      "method": "guard-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.25,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.7846845001040492
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 0.25,
+      "method": "preplanned-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.25,
+      "extra_kv_bytes_per_example": 12288,
+      "ms": 0.5498817776646724
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 1.0,
+      "method": "dense-fresh",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 4194304
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 1.0,
+      "method": "dense-shared",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 1.0,
+      "method": "local",
+      "accuracy": 0.375,
+      "address_coverage": 0.25,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 1.0,
+      "method": "reuse-old",
+      "accuracy": 0.3333333432674408,
+      "address_coverage": 0.0416666679084301,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 1.0,
+      "method": "refresh-old",
+      "accuracy": 0.75,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 0
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 1.0,
+      "method": "reuse-hybrid",
+      "accuracy": 0.3333333432674408,
+      "address_coverage": 0.25,
+      "scan_fraction": 0.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 1.0,
+      "method": "refresh-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 1.0,
+      "method": "guard-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288
+    },
+    {
+      "length": 8192,
+      "shift_fraction": 1.0,
+      "method": "preplanned-hybrid",
+      "accuracy": 1.0,
+      "address_coverage": 1.0,
+      "scan_fraction": 1.0,
+      "extra_kv_bytes_per_example": 12288
+    }
+  ]
+}

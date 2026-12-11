@@ -1,0 +1,43 @@
+{
+  "moe2": {
+    "options": {
+      "epochs": 2,
+      "seed": 0,
+      "batch": 2,
+      "imgsz": 160,
+      "task": "segment",
+      "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/data/coco8-seg/dataset.yaml",
+      "cudnn": false
+    },
+    "ultralytics": "8.4.114",
+    "refinement": {
+      "kind": "moe",
+      "steps": 2,
+      "latent": 32,
+      "hidden": 64,
+      "experts": 4,
+      "topk": 2,
+      "shared_hidden": 32,
+      "dispatch": "dense",
+      "route": "fresh",
+      "activation": "swiglu",
+      "untied": false,
+      "balancing": false,
+      "history": "none",
+      "spatial": "none"
+    },
+    "metrics": {
+      "metrics/precision(B)": 0.0,
+      "metrics/recall(B)": 0.0,
+      "metrics/mAP50(B)": 0.0,
+      "metrics/mAP50-95(B)": 0.0,
+      "metrics/precision(M)": 0.0,
+      "metrics/recall(M)": 0.0,
+      "metrics/mAP50(M)": 0.0,
+      "metrics/mAP50-95(M)": 0.0
+    },
+    "seconds": 10.851379662999989,
+    "params": 3173288,
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/smoke/moe2/weights/best.pt"
+  }
+}

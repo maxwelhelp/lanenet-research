@@ -1,0 +1,47 @@
+{
+  "hypothesis": "Dense Delta refinement before the head improves generation and localization of boxes.",
+  "mechanism": "Paired random-initialized detectors differ only by the sister Delta attachment; the stock E2E loss trains all weights.",
+  "comparison": "Same selected images, batch order, augmentations, steps, optimizer schedule, and stock E2ELoss for every variant.",
+  "strong_support": "A non-base row improves box AP50-95 with nonzero adapter and backbone updates and the applicable causal mode removes the gain.",
+  "falsifier": "No paired improvement, zero adapter update, or an intervention with no effect on the relevant checkpoint.",
+  "source": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_trend/data",
+  "dataset": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/data/dataset.yaml",
+  "split": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/data/split.json",
+  "selected": {
+    "train": 640,
+    "valid": 80
+  },
+  "initial_sha256": "0d6e2c0f5a36f52066d2c757d2d343d59e62dcd4469916b7648e70bfc7010502",
+  "pretrained": false,
+  "task": "detect",
+  "fp32": true,
+  "end2end": true,
+  "criterion": "E2ELoss",
+  "gpu": "Tesla P40",
+  "cudnn": true,
+  "args": {
+    "seed": 0,
+    "device": "cuda:0",
+    "train_count": 640,
+    "val_count": 80,
+    "imgsz": 320,
+    "steps": 300,
+    "batch": 8,
+    "workers": 0,
+    "lr": 0.0015,
+    "variants": [
+      "base",
+      "single",
+      "fixed2",
+      "stale2",
+      "hybrid2",
+      "read2",
+      "scatter2",
+      "untied2",
+      "moe2",
+      "p4scatter2"
+    ],
+    "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_trend/data",
+    "out": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0"
+  }
+}

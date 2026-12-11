@@ -1,0 +1,17 @@
+[
+  {
+    "step": 2,
+    "seconds": 1.1592419739999968,
+    "loss": 22.684843063354492,
+    "metrics/precision(B)": 0.0,
+    "metrics/recall(B)": 0.0,
+    "metrics/mAP50(B)": 0.0,
+    "metrics/mAP50-95(B)": 0.0,
+    "metrics/precision(M)": 0.0,
+    "metrics/recall(M)": 0.0,
+    "metrics/mAP50(M)": 0.0,
+    "metrics/mAP50-95(M)": 0.0,
+    "fitness": 0.0,
+    "mask_AP75": 0.0
+  }
+]

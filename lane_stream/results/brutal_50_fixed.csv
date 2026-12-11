@@ -1,0 +1,6 @@
+model,preset,steps,local,register,recall,mean,ms_per_step
+B0,brutal,50,0.1229,0.1861,0.0649,0.125,36
+H_alt,brutal,50,0.1231,0.1988,0.0631,0.128,131
+B3,brutal,50,0.1228,0.1548,0.0638,0.114,79
+L1,brutal,50,0.1228,0.1788,0.0632,0.122,319
+L1_noE,brutal,50,0.1226,0.1811,0.0629,0.126,287

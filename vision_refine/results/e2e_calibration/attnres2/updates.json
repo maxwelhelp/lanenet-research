@@ -1,0 +1,52 @@
+{
+  "1": {
+    "optimizer_steps": 96,
+    "groups": {
+      "backbone": {
+        "trainable": 1365472,
+        "changed": 1365468,
+        "max_abs_change": 0.0021943277679383755
+      },
+      "neck": {
+        "trainable": 897152,
+        "changed": 897151,
+        "max_abs_change": 0.002751268446445465
+      },
+      "head": {
+        "trainable": 863656,
+        "changed": 863653,
+        "max_abs_change": 0.005376510322093964
+      },
+      "refinement": {
+        "trainable": 52224,
+        "changed": 52096,
+        "max_abs_change": 0.002065598964691162
+      }
+    }
+  },
+  "2": {
+    "optimizer_steps": 96,
+    "groups": {
+      "backbone": {
+        "trainable": 1365472,
+        "changed": 1365468,
+        "max_abs_change": 0.0021943277679383755
+      },
+      "neck": {
+        "trainable": 897152,
+        "changed": 897151,
+        "max_abs_change": 0.002751268446445465
+      },
+      "head": {
+        "trainable": 863656,
+        "changed": 863653,
+        "max_abs_change": 0.005376510322093964
+      },
+      "refinement": {
+        "trainable": 52224,
+        "changed": 52096,
+        "max_abs_change": 0.002065598964691162
+      }
+    }
+  }
+}

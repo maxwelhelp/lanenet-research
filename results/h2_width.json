@@ -1,0 +1,284 @@
+[
+  {
+    "variant": "base",
+    "seed": 0,
+    "params": 129518,
+    "hidden": 300,
+    "batch": 24,
+    "length": 72,
+    "steps": 220,
+    "eval_n": 512,
+    "lr": 0.002,
+    "shuffle": false,
+    "device": "cuda",
+    "macs_per_token": 131192.88888888888,
+    "budget_step": 220,
+    "interventions": {
+      "pair_both_correct": 0.0,
+      "pair_ignores_unselected": 1.0,
+      "rc_consistent": 0.923828125,
+      "rc_both_correct": 0.673828125
+    },
+    "diagnostics": {
+      "accuracy_by_exit": [
+        [
+          0.818359375,
+          0.509765625,
+          0.7109375,
+          0.98828125
+        ]
+      ],
+      "overshoot_fraction_all": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lane_similarity": 0.08405577414669096,
+      "active_lanes": 5
+    },
+    "wall_seconds": 28.236,
+    "control_pass": null,
+    "curve": [
+      {
+        "step": 0,
+        "train_seconds": 0.0,
+        "forward_macs": 0,
+        "local": 0.525390625,
+        "pair": 0.525390625,
+        "rc": 0.50390625,
+        "count": 0.53515625
+      },
+      {
+        "step": 55,
+        "train_seconds": 6.19,
+        "forward_macs": 12468572160,
+        "local": 0.763671875,
+        "pair": 0.509765625,
+        "rc": 0.57421875,
+        "count": 0.921875
+      },
+      {
+        "step": 110,
+        "train_seconds": 12.297,
+        "forward_macs": 24937144320,
+        "local": 0.818359375,
+        "pair": 0.490234375,
+        "rc": 0.623046875,
+        "count": 0.98828125
+      },
+      {
+        "step": 165,
+        "train_seconds": 18.311,
+        "forward_macs": 37405716480,
+        "local": 0.818359375,
+        "pair": 0.509765625,
+        "rc": 0.7421875,
+        "count": 1.0
+      },
+      {
+        "step": 220,
+        "train_seconds": 24.365,
+        "forward_macs": 49874288640,
+        "local": 0.818359375,
+        "pair": 0.509765625,
+        "rc": 0.7109375,
+        "count": 0.98828125
+      }
+    ]
+  },
+  {
+    "variant": "loop",
+    "seed": 0,
+    "params": 129548,
+    "hidden": 300,
+    "batch": 24,
+    "length": 72,
+    "steps": 220,
+    "eval_n": 512,
+    "lr": 0.002,
+    "shuffle": false,
+    "device": "cuda",
+    "macs_per_token": 262385.77777777775,
+    "budget_step": 110,
+    "interventions": {
+      "pair_both_correct": 0.421875,
+      "pair_ignores_unselected": 0.599609375,
+      "rc_consistent": 1.0,
+      "rc_both_correct": 0.822265625
+    },
+    "diagnostics": {
+      "accuracy_by_exit": [
+        [
+          0.818359375,
+          0.708984375,
+          0.822265625,
+          1.0
+        ],
+        [
+          0.818359375,
+          0.703125,
+          0.822265625,
+          1.0
+        ]
+      ],
+      "overshoot_fraction_all": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.072265625,
+          0.0,
+          0.0
+        ]
+      ],
+      "lane_similarity": 0.09896397357806563,
+      "active_lanes": 5
+    },
+    "wall_seconds": 54.974,
+    "control_pass": null,
+    "curve": [
+      {
+        "step": 0,
+        "train_seconds": 0.0,
+        "forward_macs": 0,
+        "local": 0.509765625,
+        "pair": 0.525390625,
+        "rc": 0.52734375,
+        "count": 0.560546875
+      },
+      {
+        "step": 55,
+        "train_seconds": 12.012,
+        "forward_macs": 24937144320,
+        "local": 0.806640625,
+        "pair": 0.484375,
+        "rc": 0.541015625,
+        "count": 0.865234375
+      },
+      {
+        "step": 110,
+        "train_seconds": 24.093,
+        "forward_macs": 49874288640,
+        "local": 0.818359375,
+        "pair": 0.48046875,
+        "rc": 0.8125,
+        "count": 0.984375
+      },
+      {
+        "step": 165,
+        "train_seconds": 35.952,
+        "forward_macs": 74811432960,
+        "local": 0.818359375,
+        "pair": 0.51171875,
+        "rc": 0.7265625,
+        "count": 1.0
+      },
+      {
+        "step": 220,
+        "train_seconds": 47.878,
+        "forward_macs": 99748577280,
+        "local": 0.818359375,
+        "pair": 0.703125,
+        "rc": 0.822265625,
+        "count": 1.0
+      }
+    ]
+  },
+  {
+    "variant": "stack4",
+    "seed": 0,
+    "params": 249916,
+    "hidden": 300,
+    "batch": 24,
+    "length": 72,
+    "steps": 220,
+    "eval_n": 512,
+    "lr": 0.002,
+    "shuffle": false,
+    "device": "cuda",
+    "macs_per_token": 261329.77777777778,
+    "budget_step": 110,
+    "interventions": {
+      "pair_both_correct": 0.0,
+      "pair_ignores_unselected": 1.0,
+      "rc_consistent": 1.0,
+      "rc_both_correct": 0.822265625
+    },
+    "diagnostics": {
+      "accuracy_by_exit": [
+        [
+          0.99609375,
+          0.509765625,
+          0.822265625,
+          0.998046875
+        ]
+      ],
+      "overshoot_fraction_all": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lane_similarity": 0.16883291979320347,
+      "active_lanes": 5
+    },
+    "wall_seconds": 54.863,
+    "control_pass": null,
+    "curve": [
+      {
+        "step": 0,
+        "train_seconds": 0.0,
+        "forward_macs": 0,
+        "local": 0.54296875,
+        "pair": 0.48046875,
+        "rc": 0.49609375,
+        "count": 0.490234375
+      },
+      {
+        "step": 55,
+        "train_seconds": 11.894,
+        "forward_macs": 24836782080,
+        "local": 0.6484375,
+        "pair": 0.509765625,
+        "rc": 0.505859375,
+        "count": 0.869140625
+      },
+      {
+        "step": 110,
+        "train_seconds": 23.882,
+        "forward_macs": 49673564160,
+        "local": 0.91796875,
+        "pair": 0.509765625,
+        "rc": 0.50390625,
+        "count": 0.935546875
+      },
+      {
+        "step": 165,
+        "train_seconds": 35.842,
+        "forward_macs": 74510346240,
+        "local": 0.986328125,
+        "pair": 0.505859375,
+        "rc": 0.765625,
+        "count": 0.94921875
+      },
+      {
+        "step": 220,
+        "train_seconds": 47.95,
+        "forward_macs": 99347128320,
+        "local": 0.99609375,
+        "pair": 0.509765625,
+        "rc": 0.822265625,
+        "count": 0.998046875
+      }
+    ]
+  }
+]

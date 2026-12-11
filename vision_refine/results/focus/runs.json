@@ -1,0 +1,31 @@
+{
+  "base": {
+    "options": {
+      "epochs": 5,
+      "seed": 0,
+      "batch": 16,
+      "imgsz": 192,
+      "task": "segment",
+      "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/data/coco-768-256-person-car-dog/dataset.yaml",
+      "cudnn": true,
+      "cudnn_version": 90100,
+      "lr": 0.001,
+      "warm": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/focus_anchor/base/weights/last.pt"
+    },
+    "ultralytics": "8.4.114",
+    "refinement": null,
+    "metrics": {
+      "metrics/precision(B)": 0.7298189653660829,
+      "metrics/recall(B)": 0.034090909090909095,
+      "metrics/mAP50(B)": 0.037115768595480554,
+      "metrics/mAP50-95(B)": 0.01111100830036263,
+      "metrics/precision(M)": 0.7077657816932709,
+      "metrics/recall(M)": 0.022186147186147184,
+      "metrics/mAP50(M)": 0.026184753912760927,
+      "metrics/mAP50-95(M)": 0.005245303889367792
+    },
+    "seconds": 122.30559275200017,
+    "params": 3053965,
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/focus/base/weights/best.pt"
+  }
+}

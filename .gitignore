@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+.env
+.env.*
+vision_refine/data/
+**/data/images/
+**/data/labels/
+*.cache

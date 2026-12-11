@@ -1,0 +1,3 @@
+L1 seed=0 params=899696 hidden=351
+[L1 s0] 1 ema 4.1252 mean 0.151 l 0.335 r 0.045 q 0.073
+[L1 s0] 20 ema 3.3730 mean 1.000 l 1.000 r 1.000 q 1.000

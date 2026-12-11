@@ -1,0 +1,693 @@
+[
+  {
+    "variant": "base",
+    "seed": 0,
+    "params": 132142,
+    "hidden": 314,
+    "peak_mib": 47.4228515625,
+    "batch": 24,
+    "length": 48,
+    "steps": 180,
+    "eval_n": 512,
+    "lr": 0.002,
+    "shuffle": false,
+    "device": "cuda",
+    "macs_per_token": 134784.0,
+    "budget_step": 179,
+    "interventions": {
+      "pair_both_correct": 0.857421875,
+      "pair_ignores_unselected": 0.9609375,
+      "rc_consistent": 0.982421875,
+      "rc_both_correct": 0.826171875
+    },
+    "diagnostics": {
+      "accuracy_by_exit": [
+        [
+          0.85546875,
+          0.9375,
+          0.83203125,
+          1.0
+        ]
+      ],
+      "overshoot_fraction_all": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lane_similarity": -0.005410495866613019,
+      "active_lanes": 5
+    },
+    "wall_seconds": 19.616,
+    "control_pass": null,
+    "curve": [
+      {
+        "step": 0,
+        "train_seconds": 0.0,
+        "forward_macs": 0,
+        "local": 0.560546875,
+        "pair": 0.478515625,
+        "rc": 0.51953125,
+        "count": 0.482421875
+      },
+      {
+        "step": 45,
+        "train_seconds": 3.977,
+        "forward_macs": 6987202560,
+        "local": 0.6796875,
+        "pair": 0.609375,
+        "rc": 0.51953125,
+        "count": 0.970703125
+      },
+      {
+        "step": 90,
+        "train_seconds": 7.935,
+        "forward_macs": 13974405120,
+        "local": 0.767578125,
+        "pair": 0.66796875,
+        "rc": 0.72265625,
+        "count": 0.939453125
+      },
+      {
+        "step": 135,
+        "train_seconds": 11.985,
+        "forward_macs": 20961607680,
+        "local": 0.830078125,
+        "pair": 0.8046875,
+        "rc": 0.826171875,
+        "count": 1.0
+      },
+      {
+        "step": 179,
+        "train_seconds": 15.856,
+        "forward_macs": 27793539072,
+        "local": 0.85546875,
+        "pair": 0.9375,
+        "rc": 0.833984375,
+        "count": 1.0
+      },
+      {
+        "step": 180,
+        "train_seconds": 15.941,
+        "forward_macs": 27948810240,
+        "local": 0.85546875,
+        "pair": 0.9375,
+        "rc": 0.83203125,
+        "count": 1.0
+      }
+    ]
+  },
+  {
+    "variant": "mix-static",
+    "seed": 0,
+    "params": 131850,
+    "hidden": 313,
+    "peak_mib": 48.2490234375,
+    "batch": 24,
+    "length": 48,
+    "steps": 180,
+    "eval_n": 512,
+    "lr": 0.002,
+    "shuffle": false,
+    "device": "cuda",
+    "macs_per_token": 135392.0,
+    "budget_step": 179,
+    "interventions": {
+      "pair_both_correct": 0.5,
+      "pair_ignores_unselected": 0.849609375,
+      "rc_consistent": 0.98828125,
+      "rc_both_correct": 0.8203125
+    },
+    "diagnostics": {
+      "accuracy_by_exit": [
+        [
+          1.0,
+          0.74609375,
+          0.826171875,
+          1.0
+        ]
+      ],
+      "overshoot_fraction_all": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lane_similarity": 0.03305328678106889,
+      "active_lanes": 5
+    },
+    "wall_seconds": 19.648,
+    "control_pass": null,
+    "curve": [
+      {
+        "step": 0,
+        "train_seconds": 0.0,
+        "forward_macs": 0,
+        "local": 0.4765625,
+        "pair": 0.52734375,
+        "rc": 0.5,
+        "count": 0.486328125
+      },
+      {
+        "step": 45,
+        "train_seconds": 4.067,
+        "forward_macs": 7018721280,
+        "local": 0.70703125,
+        "pair": 0.53515625,
+        "rc": 0.607421875,
+        "count": 0.9453125
+      },
+      {
+        "step": 90,
+        "train_seconds": 8.066,
+        "forward_macs": 14037442560,
+        "local": 0.84375,
+        "pair": 0.525390625,
+        "rc": 0.68359375,
+        "count": 0.966796875
+      },
+      {
+        "step": 135,
+        "train_seconds": 12.16,
+        "forward_macs": 21056163840,
+        "local": 0.9453125,
+        "pair": 0.58984375,
+        "rc": 0.7734375,
+        "count": 0.9921875
+      },
+      {
+        "step": 179,
+        "train_seconds": 16.146,
+        "forward_macs": 27918913536,
+        "local": 0.998046875,
+        "pair": 0.740234375,
+        "rc": 0.82421875,
+        "count": 1.0
+      },
+      {
+        "step": 180,
+        "train_seconds": 16.238,
+        "forward_macs": 28074885120,
+        "local": 1.0,
+        "pair": 0.74609375,
+        "rc": 0.826171875,
+        "count": 1.0
+      }
+    ]
+  },
+  {
+    "variant": "mix-keyed",
+    "seed": 0,
+    "params": 132010,
+    "hidden": 313,
+    "peak_mib": 49.412109375,
+    "batch": 24,
+    "length": 48,
+    "steps": 180,
+    "eval_n": 512,
+    "lr": 0.002,
+    "shuffle": false,
+    "device": "cuda",
+    "macs_per_token": 136352.0,
+    "budget_step": 177,
+    "interventions": {
+      "pair_both_correct": 0.619140625,
+      "pair_ignores_unselected": 0.65625,
+      "rc_consistent": 0.880859375,
+      "rc_both_correct": 0.54296875
+    },
+    "diagnostics": {
+      "accuracy_by_exit": [
+        [
+          0.83203125,
+          0.814453125,
+          0.587890625,
+          0.990234375
+        ]
+      ],
+      "overshoot_fraction_all": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lane_similarity": 0.13008966099005193,
+      "active_lanes": 5
+    },
+    "wall_seconds": 20.227,
+    "control_pass": null,
+    "curve": [
+      {
+        "step": 0,
+        "train_seconds": 0.0,
+        "forward_macs": 0,
+        "local": 0.46484375,
+        "pair": 0.47265625,
+        "rc": 0.509765625,
+        "count": 0.525390625
+      },
+      {
+        "step": 45,
+        "train_seconds": 4.12,
+        "forward_macs": 7068487680,
+        "local": 0.494140625,
+        "pair": 0.537109375,
+        "rc": 0.4921875,
+        "count": 0.951171875
+      },
+      {
+        "step": 90,
+        "train_seconds": 8.247,
+        "forward_macs": 14136975360,
+        "local": 0.830078125,
+        "pair": 0.662109375,
+        "rc": 0.50390625,
+        "count": 0.955078125
+      },
+      {
+        "step": 135,
+        "train_seconds": 12.503,
+        "forward_macs": 21205463040,
+        "local": 0.83203125,
+        "pair": 0.734375,
+        "rc": 0.498046875,
+        "count": 0.994140625
+      },
+      {
+        "step": 177,
+        "train_seconds": 16.423,
+        "forward_macs": 27802718208,
+        "local": 0.83203125,
+        "pair": 0.798828125,
+        "rc": 0.521484375,
+        "count": 0.9921875
+      },
+      {
+        "step": 180,
+        "train_seconds": 16.698,
+        "forward_macs": 28273950720,
+        "local": 0.83203125,
+        "pair": 0.814453125,
+        "rc": 0.587890625,
+        "count": 0.990234375
+      }
+    ]
+  },
+  {
+    "variant": "mix-sinkhorn",
+    "seed": 0,
+    "params": 131840,
+    "hidden": 313,
+    "peak_mib": 48.1474609375,
+    "batch": 24,
+    "length": 48,
+    "steps": 180,
+    "eval_n": 512,
+    "lr": 0.002,
+    "shuffle": false,
+    "device": "cuda",
+    "macs_per_token": 135232.0,
+    "budget_step": 179,
+    "interventions": {
+      "pair_both_correct": 0.953125,
+      "pair_ignores_unselected": 0.970703125,
+      "rc_consistent": 1.0,
+      "rc_both_correct": 0.826171875
+    },
+    "diagnostics": {
+      "accuracy_by_exit": [
+        [
+          0.83203125,
+          0.97265625,
+          0.826171875,
+          1.0
+        ]
+      ],
+      "overshoot_fraction_all": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lane_similarity": 0.04052011953899637,
+      "active_lanes": 5
+    },
+    "wall_seconds": 24.501,
+    "control_pass": null,
+    "curve": [
+      {
+        "step": 0,
+        "train_seconds": 0.0,
+        "forward_macs": 0,
+        "local": 0.484375,
+        "pair": 0.5234375,
+        "rc": 0.49609375,
+        "count": 0.490234375
+      },
+      {
+        "step": 45,
+        "train_seconds": 4.861,
+        "forward_macs": 7010426880,
+        "local": 0.83203125,
+        "pair": 0.498046875,
+        "rc": 0.529296875,
+        "count": 0.9765625
+      },
+      {
+        "step": 90,
+        "train_seconds": 9.807,
+        "forward_macs": 14020853760,
+        "local": 0.83203125,
+        "pair": 0.646484375,
+        "rc": 0.783203125,
+        "count": 0.98046875
+      },
+      {
+        "step": 135,
+        "train_seconds": 14.669,
+        "forward_macs": 21031280640,
+        "local": 0.83203125,
+        "pair": 0.845703125,
+        "rc": 0.8203125,
+        "count": 1.0
+      },
+      {
+        "step": 179,
+        "train_seconds": 19.406,
+        "forward_macs": 27885920256,
+        "local": 0.83203125,
+        "pair": 0.9609375,
+        "rc": 0.826171875,
+        "count": 0.998046875
+      },
+      {
+        "step": 180,
+        "train_seconds": 19.518,
+        "forward_macs": 28041707520,
+        "local": 0.83203125,
+        "pair": 0.97265625,
+        "rc": 0.826171875,
+        "count": 1.0
+      }
+    ]
+  },
+  {
+    "variant": "ffn-grouped",
+    "seed": 0,
+    "params": 131854,
+    "hidden": 345,
+    "peak_mib": 77.7646484375,
+    "batch": 24,
+    "length": 48,
+    "steps": 180,
+    "eval_n": 512,
+    "lr": 0.002,
+    "shuffle": false,
+    "device": "cuda",
+    "macs_per_token": 134656.0,
+    "budget_step": 180,
+    "interventions": {
+      "pair_both_correct": 0.46484375,
+      "pair_ignores_unselected": 0.662109375,
+      "rc_consistent": 0.970703125,
+      "rc_both_correct": 0.826171875
+    },
+    "diagnostics": {
+      "accuracy_by_exit": [
+        [
+          1.0,
+          0.736328125,
+          0.84375,
+          1.0
+        ]
+      ],
+      "overshoot_fraction_all": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lane_similarity": 0.0032229578287115146,
+      "active_lanes": 5
+    },
+    "wall_seconds": 18.585,
+    "control_pass": null,
+    "curve": [
+      {
+        "step": 0,
+        "train_seconds": 0.0,
+        "forward_macs": 0,
+        "local": 0.498046875,
+        "pair": 0.4921875,
+        "rc": 0.54296875,
+        "count": 0.4921875
+      },
+      {
+        "step": 45,
+        "train_seconds": 3.917,
+        "forward_macs": 6980567040,
+        "local": 0.84375,
+        "pair": 0.51171875,
+        "rc": 0.5078125,
+        "count": 0.923828125
+      },
+      {
+        "step": 90,
+        "train_seconds": 7.851,
+        "forward_macs": 13961134080,
+        "local": 0.92578125,
+        "pair": 0.546875,
+        "rc": 0.7734375,
+        "count": 0.98046875
+      },
+      {
+        "step": 135,
+        "train_seconds": 11.772,
+        "forward_macs": 20941701120,
+        "local": 0.966796875,
+        "pair": 0.638671875,
+        "rc": 0.814453125,
+        "count": 0.96875
+      },
+      {
+        "step": 180,
+        "train_seconds": 15.696,
+        "forward_macs": 27922268160,
+        "local": 1.0,
+        "pair": 0.736328125,
+        "rc": 0.84375,
+        "count": 1.0
+      }
+    ]
+  },
+  {
+    "variant": "ffn-grouped-mix",
+    "seed": 0,
+    "params": 131914,
+    "hidden": 345,
+    "peak_mib": 78.6142578125,
+    "batch": 24,
+    "length": 48,
+    "steps": 180,
+    "eval_n": 512,
+    "lr": 0.002,
+    "shuffle": false,
+    "device": "cuda",
+    "macs_per_token": 135616.0,
+    "budget_step": 178,
+    "interventions": {
+      "pair_both_correct": 0.466796875,
+      "pair_ignores_unselected": 0.5703125,
+      "rc_consistent": 0.96875,
+      "rc_both_correct": 0.80859375
+    },
+    "diagnostics": {
+      "accuracy_by_exit": [
+        [
+          0.89453125,
+          0.732421875,
+          0.82421875,
+          0.998046875
+        ]
+      ],
+      "overshoot_fraction_all": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lane_similarity": 0.08066644461359829,
+      "active_lanes": 5
+    },
+    "wall_seconds": 19.762,
+    "control_pass": null,
+    "curve": [
+      {
+        "step": 0,
+        "train_seconds": 0.0,
+        "forward_macs": 0,
+        "local": 0.4921875,
+        "pair": 0.5,
+        "rc": 0.546875,
+        "count": 0.490234375
+      },
+      {
+        "step": 45,
+        "train_seconds": 4.032,
+        "forward_macs": 7030333440,
+        "local": 0.53515625,
+        "pair": 0.505859375,
+        "rc": 0.537109375,
+        "count": 0.98046875
+      },
+      {
+        "step": 90,
+        "train_seconds": 8.095,
+        "forward_macs": 14060666880,
+        "local": 0.841796875,
+        "pair": 0.51953125,
+        "rc": 0.650390625,
+        "count": 0.984375
+      },
+      {
+        "step": 135,
+        "train_seconds": 12.21,
+        "forward_macs": 21091000320,
+        "local": 0.900390625,
+        "pair": 0.66796875,
+        "rc": 0.810546875,
+        "count": 1.0
+      },
+      {
+        "step": 178,
+        "train_seconds": 16.103,
+        "forward_macs": 27808874496,
+        "local": 0.904296875,
+        "pair": 0.685546875,
+        "rc": 0.828125,
+        "count": 1.0
+      },
+      {
+        "step": 180,
+        "train_seconds": 16.3,
+        "forward_macs": 28121333760,
+        "local": 0.89453125,
+        "pair": 0.732421875,
+        "rc": 0.82421875,
+        "count": 0.998046875
+      }
+    ]
+  },
+  {
+    "variant": "ffn-lowrank",
+    "seed": 0,
+    "params": 132110,
+    "hidden": 341,
+    "peak_mib": 48.4609375,
+    "batch": 24,
+    "length": 48,
+    "steps": 180,
+    "eval_n": 512,
+    "lr": 0.002,
+    "shuffle": false,
+    "device": "cuda",
+    "macs_per_token": 134752.0,
+    "budget_step": 179,
+    "interventions": {
+      "pair_both_correct": 1.0,
+      "pair_ignores_unselected": 0.998046875,
+      "rc_consistent": 0.990234375,
+      "rc_both_correct": 0.81640625
+    },
+    "diagnostics": {
+      "accuracy_by_exit": [
+        [
+          0.982421875,
+          1.0,
+          0.822265625,
+          0.99609375
+        ]
+      ],
+      "overshoot_fraction_all": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lane_similarity": -0.023530294885858893,
+      "active_lanes": 5
+    },
+    "wall_seconds": 19.354,
+    "control_pass": null,
+    "curve": [
+      {
+        "step": 0,
+        "train_seconds": 0.0,
+        "forward_macs": 0,
+        "local": 0.537109375,
+        "pair": 0.478515625,
+        "rc": 0.53125,
+        "count": 0.529296875
+      },
+      {
+        "step": 45,
+        "train_seconds": 3.982,
+        "forward_macs": 6985543680,
+        "local": 0.822265625,
+        "pair": 0.552734375,
+        "rc": 0.509765625,
+        "count": 0.974609375
+      },
+      {
+        "step": 90,
+        "train_seconds": 8.038,
+        "forward_macs": 13971087360,
+        "local": 0.83203125,
+        "pair": 0.837890625,
+        "rc": 0.685546875,
+        "count": 0.962890625
+      },
+      {
+        "step": 135,
+        "train_seconds": 12.037,
+        "forward_macs": 20956631040,
+        "local": 0.83203125,
+        "pair": 0.98828125,
+        "rc": 0.8125,
+        "count": 0.98828125
+      },
+      {
+        "step": 179,
+        "train_seconds": 15.922,
+        "forward_macs": 27786940416,
+        "local": 0.982421875,
+        "pair": 1.0,
+        "rc": 0.822265625,
+        "count": 0.99609375
+      },
+      {
+        "step": 180,
+        "train_seconds": 16.011,
+        "forward_macs": 27942174720,
+        "local": 0.982421875,
+        "pair": 1.0,
+        "rc": 0.822265625,
+        "count": 0.99609375
+      }
+    ]
+  }
+]

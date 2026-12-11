@@ -1,0 +1,212 @@
+{
+  "checkpoint": "vision_refine/results/manikur_trend/base/last.pt",
+  "images": [
+    "00005.jpg",
+    "00011.jpg",
+    "00027.jpg",
+    "00030.jpg",
+    "00037.jpg",
+    "00051.jpg",
+    "00066.jpg",
+    "00068.jpg",
+    "00074.jpg",
+    "00079.jpg",
+    "00083.jpg",
+    "00088.jpg",
+    "00100.jpg",
+    "00105.jpg",
+    "00130.jpg",
+    "00133.jpg",
+    "00135.jpg",
+    "00145.jpg",
+    "00149.jpg",
+    "00152.jpg",
+    "00158.jpg",
+    "00161.jpg",
+    "00162.jpg",
+    "00173.jpg"
+  ],
+  "small_definition": "GT short side <=16 px at letterboxed 320",
+  "metrics": {
+    "320": {
+      "one2one/all/iou0.5": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 102,
+        "covered_small": 10
+      },
+      "one2one/all/iou0.75": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 63,
+        "covered_small": 5
+      },
+      "one2one/top100/iou0.5": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 95,
+        "covered_small": 10,
+        "greedy_unique": 95,
+        "greedy_small": 10
+      },
+      "one2one/top100/iou0.75": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 59,
+        "covered_small": 5,
+        "greedy_unique": 59,
+        "greedy_small": 5
+      },
+      "one2one/top100_conf01/iou0.5": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 91,
+        "covered_small": 9,
+        "greedy_unique": 91,
+        "greedy_small": 9
+      },
+      "one2one/top100_conf01/iou0.75": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 54,
+        "covered_small": 4,
+        "greedy_unique": 54,
+        "greedy_small": 4
+      },
+      "one2many/all/iou0.5": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 101,
+        "covered_small": 11
+      },
+      "one2many/all/iou0.75": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 75,
+        "covered_small": 4
+      },
+      "one2many/top100/iou0.5": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 93,
+        "covered_small": 9,
+        "greedy_unique": 93,
+        "greedy_small": 9
+      },
+      "one2many/top100/iou0.75": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 72,
+        "covered_small": 4,
+        "greedy_unique": 72,
+        "greedy_small": 4
+      },
+      "one2many/top100_conf01/iou0.5": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 93,
+        "covered_small": 9,
+        "greedy_unique": 93,
+        "greedy_small": 9
+      },
+      "one2many/top100_conf01/iou0.75": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 72,
+        "covered_small": 4,
+        "greedy_unique": 72,
+        "greedy_small": 4
+      }
+    },
+    "640": {
+      "one2one/all/iou0.5": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 77,
+        "covered_small": 12
+      },
+      "one2one/all/iou0.75": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 11,
+        "covered_small": 2
+      },
+      "one2one/top100/iou0.5": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 46,
+        "covered_small": 12,
+        "greedy_unique": 46,
+        "greedy_small": 12
+      },
+      "one2one/top100/iou0.75": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 11,
+        "covered_small": 2,
+        "greedy_unique": 11,
+        "greedy_small": 2
+      },
+      "one2one/top100_conf01/iou0.5": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 44,
+        "covered_small": 12,
+        "greedy_unique": 44,
+        "greedy_small": 12
+      },
+      "one2one/top100_conf01/iou0.75": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 8,
+        "covered_small": 2,
+        "greedy_unique": 8,
+        "greedy_small": 2
+      },
+      "one2many/all/iou0.5": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 75,
+        "covered_small": 12
+      },
+      "one2many/all/iou0.75": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 21,
+        "covered_small": 9
+      },
+      "one2many/top100/iou0.5": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 43,
+        "covered_small": 12,
+        "greedy_unique": 43,
+        "greedy_small": 12
+      },
+      "one2many/top100/iou0.75": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 16,
+        "covered_small": 6,
+        "greedy_unique": 16,
+        "greedy_small": 6
+      },
+      "one2many/top100_conf01/iou0.5": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 43,
+        "covered_small": 12,
+        "greedy_unique": 43,
+        "greedy_small": 12
+      },
+      "one2many/top100_conf01/iou0.75": {
+        "gt": 107,
+        "small_gt": 15,
+        "covered": 16,
+        "covered_small": 6,
+        "greedy_unique": 16,
+        "greedy_small": 6
+      }
+    }
+  }
+}

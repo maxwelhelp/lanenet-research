@@ -1,0 +1,565 @@
+{
+  "hybrid2": {
+    "variant": "hybrid2",
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/hybrid2/last.pt",
+    "modes": [
+      "fixed-address",
+      "no-state",
+      "one-pass"
+    ],
+    "rows": {
+      "none": {
+        "metrics": {
+          "metrics/precision(B)": 0.3785484513523427,
+          "metrics/recall(B)": 0.3648134545901212,
+          "metrics/mAP50(B)": 0.3120900012875011,
+          "metrics/mAP50-95(B)": 0.10814217641825101,
+          "fitness": 0.10814217641825101,
+          "metrics/mAP75(B)": 0.040226200537711365
+        },
+        "validation_seconds": 2.4800326109998423,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": null
+          }
+        }
+      },
+      "fixed-address": {
+        "metrics": {
+          "metrics/precision(B)": 0.37377001619700845,
+          "metrics/recall(B)": 0.37362637362637363,
+          "metrics/mAP50(B)": 0.30303063983276135,
+          "metrics/mAP50-95(B)": 0.10147314188351804,
+          "fitness": 0.10147314188351804,
+          "metrics/mAP75(B)": 0.0344246272162332
+        },
+        "validation_seconds": 2.2951549680001335,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": null
+          }
+        },
+        "delta_mAP50-95": -0.0066690345347329705
+      },
+      "no-state": {
+        "metrics": {
+          "metrics/precision(B)": 0.3595625873991018,
+          "metrics/recall(B)": 0.37637362637362637,
+          "metrics/mAP50(B)": 0.29474109085058936,
+          "metrics/mAP50-95(B)": 0.09982885535236954,
+          "fitness": 0.09982885535236954,
+          "metrics/mAP75(B)": 0.03128757026848841
+        },
+        "validation_seconds": 2.2273067230007655,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": null
+          }
+        },
+        "delta_mAP50-95": -0.008313321065881465
+      },
+      "one-pass": {
+        "metrics": {
+          "metrics/precision(B)": 0.39781559538720257,
+          "metrics/recall(B)": 0.2994572945791827,
+          "metrics/mAP50(B)": 0.2935732198823858,
+          "metrics/mAP50-95(B)": 0.11124251668948763,
+          "fitness": 0.11124251668948763,
+          "metrics/mAP75(B)": 0.054095143948398886
+        },
+        "validation_seconds": 2.1675468030007323,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": null
+          }
+        },
+        "delta_mAP50-95": 0.0031003402712366235
+      }
+    },
+    "status": "ok"
+  },
+  "scatter2": {
+    "variant": "scatter2",
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/scatter2/last.pt",
+    "modes": [
+      "no-write",
+      "fixed-address",
+      "one-pass",
+      "bypass"
+    ],
+    "rows": {
+      "none": {
+        "metrics": {
+          "metrics/precision(B)": 0.3799876418964054,
+          "metrics/recall(B)": 0.341795519396428,
+          "metrics/mAP50(B)": 0.2976887234503328,
+          "metrics/mAP50-95(B)": 0.09283858891364691,
+          "fitness": 0.09283858891364691,
+          "metrics/mAP75(B)": 0.020944234818937802
+        },
+        "validation_seconds": 2.6696522819993334,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": null
+          }
+        }
+      },
+      "no-write": {
+        "metrics": {
+          "metrics/precision(B)": 0.3809302187549066,
+          "metrics/recall(B)": 0.34065934065934067,
+          "metrics/mAP50(B)": 0.29996033152360246,
+          "metrics/mAP50-95(B)": 0.093387272807814,
+          "fitness": 0.093387272807814,
+          "metrics/mAP75(B)": 0.021157263287792688
+        },
+        "validation_seconds": 2.458178463999502,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": null
+          }
+        },
+        "delta_mAP50-95": 0.0005486838941670957
+      },
+      "fixed-address": {
+        "metrics": {
+          "metrics/precision(B)": 0.3807055907605778,
+          "metrics/recall(B)": 0.3434065934065934,
+          "metrics/mAP50(B)": 0.29009828307133523,
+          "metrics/mAP50-95(B)": 0.08904423203644637,
+          "fitness": 0.08904423203644637,
+          "metrics/mAP75(B)": 0.02033719159666655
+        },
+        "validation_seconds": 2.4002016929998717,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": null
+          }
+        },
+        "delta_mAP50-95": -0.003794356877200533
+      },
+      "one-pass": {
+        "metrics": {
+          "metrics/precision(B)": 0.4126955829557815,
+          "metrics/recall(B)": 0.30694823078434125,
+          "metrics/mAP50(B)": 0.2928386899094358,
+          "metrics/mAP50-95(B)": 0.0982965310477119,
+          "fitness": 0.0982965310477119,
+          "metrics/mAP75(B)": 0.029643505978510978
+        },
+        "validation_seconds": 2.2758352680002645,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": null
+          }
+        },
+        "delta_mAP50-95": 0.005457942134064989
+      },
+      "bypass": {
+        "metrics": {
+          "metrics/precision(B)": 0.2140221402214022,
+          "metrics/recall(B)": 0.47802197802197804,
+          "metrics/mAP50(B)": 0.20262145866524692,
+          "metrics/mAP50-95(B)": 0.05804848265324418,
+          "fitness": 0.05804848265324418,
+          "metrics/mAP75(B)": 0.011884474301324586
+        },
+        "validation_seconds": 2.0956684350003343,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": null
+          }
+        },
+        "delta_mAP50-95": -0.03479010626040273
+      }
+    },
+    "status": "ok"
+  },
+  "moe2": {
+    "variant": "moe2",
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/moe2/last.pt",
+    "modes": [
+      "shuffle",
+      "off0",
+      "off1",
+      "off2",
+      "off3",
+      "off4",
+      "off5",
+      "off6",
+      "off7"
+    ],
+    "rows": {
+      "none": {
+        "metrics": {
+          "metrics/precision(B)": 0.335092936953052,
+          "metrics/recall(B)": 0.3159340659340659,
+          "metrics/mAP50(B)": 0.24599799358326924,
+          "metrics/mAP50-95(B)": 0.07526880794100288,
+          "fitness": 0.07526880794100288,
+          "metrics/mAP75(B)": 0.011266419505753758
+        },
+        "validation_seconds": 2.844926505999865,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": {
+              "shape": [
+                8,
+                1600,
+                2,
+                2
+              ],
+              "mean": 3.5350000858306885,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "last_batch_expert_load": [
+              4935,
+              7600,
+              3352,
+              9256,
+              9674,
+              5827,
+              2803,
+              7753
+            ]
+          }
+        }
+      },
+      "shuffle": {
+        "metrics": {
+          "metrics/precision(B)": 0.3551341077974925,
+          "metrics/recall(B)": 0.31043956043956045,
+          "metrics/mAP50(B)": 0.2450601148737267,
+          "metrics/mAP50-95(B)": 0.07605188547827095,
+          "fitness": 0.07605188547827095,
+          "metrics/mAP75(B)": 0.013631607549014692
+        },
+        "validation_seconds": 2.848399006999898,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": {
+              "shape": [
+                8,
+                1600,
+                2,
+                2
+              ],
+              "mean": 3.4862890243530273,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "last_batch_expert_load": [
+              4983,
+              7742,
+              3504,
+              9736,
+              9448,
+              5614,
+              2533,
+              7640
+            ]
+          }
+        },
+        "delta_mAP50-95": 0.0007830775372680704
+      },
+      "off0": {
+        "metrics": {
+          "metrics/precision(B)": 0.331618724947573,
+          "metrics/recall(B)": 0.3131868131868132,
+          "metrics/mAP50(B)": 0.2443270916247987,
+          "metrics/mAP50-95(B)": 0.07422401326625457,
+          "fitness": 0.07422401326625457,
+          "metrics/mAP75(B)": 0.01062602592039218
+        },
+        "validation_seconds": 2.6649615179994726,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": {
+              "shape": [
+                8,
+                1600,
+                2,
+                2
+              ],
+              "mean": 3.4892969131469727,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "last_batch_expert_load": [
+              5158,
+              7658,
+              3538,
+              9206,
+              9778,
+              5459,
+              2928,
+              7475
+            ]
+          }
+        },
+        "delta_mAP50-95": -0.0010447946747483144
+      },
+      "off1": {
+        "metrics": {
+          "metrics/precision(B)": 0.3373451482272154,
+          "metrics/recall(B)": 0.3146813404721471,
+          "metrics/mAP50(B)": 0.23935660267556363,
+          "metrics/mAP50-95(B)": 0.07413861987367121,
+          "fitness": 0.07413861987367121,
+          "metrics/mAP75(B)": 0.011777628456084268
+        },
+        "validation_seconds": 2.737507929000458,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": {
+              "shape": [
+                8,
+                1600,
+                2,
+                2
+              ],
+              "mean": 3.5235352516174316,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "last_batch_expert_load": [
+              4929,
+              8276,
+              3356,
+              8379,
+              9554,
+              5950,
+              2978,
+              7778
+            ]
+          }
+        },
+        "delta_mAP50-95": -0.0011301880673316722
+      },
+      "off2": {
+        "metrics": {
+          "metrics/precision(B)": 0.33505325581756434,
+          "metrics/recall(B)": 0.3241758241758242,
+          "metrics/mAP50(B)": 0.25165984491185217,
+          "metrics/mAP50-95(B)": 0.07677780016493355,
+          "fitness": 0.07677780016493355,
+          "metrics/mAP75(B)": 0.012365911338010885
+        },
+        "validation_seconds": 2.65652000099999,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": {
+              "shape": [
+                8,
+                1600,
+                2,
+                2
+              ],
+              "mean": 3.530019521713257,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "last_batch_expert_load": [
+              4913,
+              7627,
+              3417,
+              9256,
+              9606,
+              5875,
+              2833,
+              7673
+            ]
+          }
+        },
+        "delta_mAP50-95": 0.0015089922239306663
+      },
+      "off3": {
+        "metrics": {
+          "metrics/precision(B)": 0.3533286849200328,
+          "metrics/recall(B)": 0.33791208791208793,
+          "metrics/mAP50(B)": 0.24878837829435296,
+          "metrics/mAP50-95(B)": 0.07581948731121671,
+          "fitness": 0.07581948731121671,
+          "metrics/mAP75(B)": 0.01042311159391688
+        },
+        "validation_seconds": 2.7515206449998004,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": {
+              "shape": [
+                8,
+                1600,
+                2,
+                2
+              ],
+              "mean": 3.478769540786743,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "last_batch_expert_load": [
+              4928,
+              7319,
+              3358,
+              11317,
+              8720,
+              5711,
+              2237,
+              7610
+            ]
+          }
+        },
+        "delta_mAP50-95": 0.0005506793702138302
+      },
+      "off4": {
+        "metrics": {
+          "metrics/precision(B)": 0.3488367866919064,
+          "metrics/recall(B)": 0.3324175824175824,
+          "metrics/mAP50(B)": 0.24866304611152568,
+          "metrics/mAP50-95(B)": 0.0792683400181172,
+          "fitness": 0.0792683400181172,
+          "metrics/mAP75(B)": 0.0114111586253084
+        },
+        "validation_seconds": 2.6747320679996847,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": {
+              "shape": [
+                8,
+                1600,
+                2,
+                2
+              ],
+              "mean": 3.4339258670806885,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "last_batch_expert_load": [
+              4946,
+              8162,
+              3365,
+              9682,
+              9821,
+              5528,
+              2917,
+              6779
+            ]
+          }
+        },
+        "delta_mAP50-95": 0.003999532077114315
+      },
+      "off5": {
+        "metrics": {
+          "metrics/precision(B)": 0.35505865380577056,
+          "metrics/recall(B)": 0.3241758241758242,
+          "metrics/mAP50(B)": 0.2572288765842786,
+          "metrics/mAP50-95(B)": 0.07983901295047738,
+          "fitness": 0.07983901295047738,
+          "metrics/mAP75(B)": 0.009838337258610429
+        },
+        "validation_seconds": 2.731139409000207,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": {
+              "shape": [
+                8,
+                1600,
+                2,
+                2
+              ],
+              "mean": 3.534609317779541,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "last_batch_expert_load": [
+              4941,
+              7667,
+              3296,
+              8888,
+              10066,
+              5895,
+              2819,
+              7628
+            ]
+          }
+        },
+        "delta_mAP50-95": 0.004570205009474498
+      },
+      "off6": {
+        "metrics": {
+          "metrics/precision(B)": 0.33749489555766665,
+          "metrics/recall(B)": 0.31043956043956045,
+          "metrics/mAP50(B)": 0.24607707139018303,
+          "metrics/mAP50-95(B)": 0.07640815067598598,
+          "fitness": 0.07640815067598598,
+          "metrics/mAP75(B)": 0.011964961167405714
+        },
+        "validation_seconds": 2.669859154999358,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": {
+              "shape": [
+                8,
+                1600,
+                2,
+                2
+              ],
+              "mean": 3.5419726371765137,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "last_batch_expert_load": [
+              4723,
+              7716,
+              3394,
+              9285,
+              9653,
+              5843,
+              2939,
+              7647
+            ]
+          }
+        },
+        "delta_mAP50-95": 0.0011393427349831037
+      },
+      "off7": {
+        "metrics": {
+          "metrics/precision(B)": 0.33566199140032177,
+          "metrics/recall(B)": 0.3159340659340659,
+          "metrics/mAP50(B)": 0.24611549146514322,
+          "metrics/mAP50-95(B)": 0.07645608637372442,
+          "fitness": 0.07645608637372442,
+          "metrics/mAP75(B)": 0.011798607569162626
+        },
+        "validation_seconds": 2.7512600630007,
+        "gate_load": {
+          "DetectDelta[0]": {
+            "last_expert_ids": {
+              "shape": [
+                8,
+                1600,
+                2,
+                2
+              ],
+              "mean": 3.5629687309265137,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "last_batch_expert_load": [
+              4932,
+              7336,
+              3336,
+              9269,
+              9743,
+              5821,
+              2809,
+              7954
+            ]
+          }
+        },
+        "delta_mAP50-95": 0.001187278432721539
+      }
+    },
+    "status": "ok"
+  }
+}

@@ -1,0 +1,876 @@
+{
+  "config": {
+    "mode": [
+      "replace-whole",
+      "correct-whole",
+      "replace-field",
+      "add-field",
+      "correct-field",
+      "context-add-field"
+    ],
+    "width": [
+      32
+    ],
+    "steps": 240,
+    "eval_every": 60,
+    "eval_n": 1024,
+    "eval_writes": [
+      3,
+      7,
+      12
+    ],
+    "batch": 128,
+    "seed": 0,
+    "lr": 0.01,
+    "shuffle": false,
+    "packed": true,
+    "benchmark": true,
+    "device": "cuda",
+    "out": "results/slot_packed32.json"
+  },
+  "fact_steps": 20,
+  "facts_correct": 128,
+  "oracle": {
+    "3": {
+      "retained": {
+        "all": 0.5751953125,
+        "edited": 1.0,
+        "protected": 0.12121212482452393
+      },
+      "fifo_expected": {
+        "all": 0.60174560546875,
+        "edited": 1.0,
+        "protected": 0.17613636702299118
+      },
+      "keyed_replace": 1.0
+    },
+    "7": {
+      "retained": {
+        "all": 0.4921875,
+        "edited": 0.9636711478233337,
+        "protected": 0.0
+      },
+      "fifo_expected": {
+        "all": 0.52392578125,
+        "edited": 0.9659417010843754,
+        "protected": 0.0625
+      },
+      "keyed_replace": 1.0
+    },
+    "12": {
+      "retained": {
+        "all": 0.4580078125,
+        "edited": 0.9398797750473022,
+        "protected": 0.0
+      },
+      "fifo_expected": {
+        "all": 0.49188232421875,
+        "edited": 0.9436372891068459,
+        "protected": 0.0625
+      },
+      "keyed_replace": 1.0
+    }
+  },
+  "rows": [
+    {
+      "mode": "replace-whole",
+      "width": 32,
+      "params": 560,
+      "seed": 0,
+      "wall_seconds": 1.9081612990012218,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 8.35310020192992e-05,
+          "scores": {
+            "3": {
+              "all": 0.02734375,
+              "edited": 0.0,
+              "protected": 0.05656565725803375
+            },
+            "7": {
+              "all": 0.03125,
+              "edited": 0.0,
+              "protected": 0.06387225538492203
+            },
+            "12": {
+              "all": 0.029296875,
+              "edited": 0.0,
+              "protected": 0.05714285746216774
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.44002805500349496,
+          "scores": {
+            "3": {
+              "all": 0.548828125,
+              "edited": 1.0,
+              "protected": 0.06666667014360428
+            },
+            "7": {
+              "all": 0.5361328125,
+              "edited": 1.0,
+              "protected": 0.05189620703458786
+            },
+            "12": {
+              "all": 0.5185546875,
+              "edited": 1.0,
+              "protected": 0.060952380299568176
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 0.7808188460039673,
+          "scores": {
+            "3": {
+              "all": 0.5498046875,
+              "edited": 1.0,
+              "protected": 0.06868687272071838
+            },
+            "7": {
+              "all": 0.5322265625,
+              "edited": 1.0,
+              "protected": 0.04391217604279518
+            },
+            "12": {
+              "all": 0.5283203125,
+              "edited": 1.0,
+              "protected": 0.07999999821186066
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 1.1231417730050453,
+          "scores": {
+            "3": {
+              "all": 0.5595703125,
+              "edited": 1.0,
+              "protected": 0.08888889104127884
+            },
+            "7": {
+              "all": 0.5341796875,
+              "edited": 1.0,
+              "protected": 0.04790419340133667
+            },
+            "12": {
+              "all": 0.5302734375,
+              "edited": 1.0,
+              "protected": 0.08380952477455139
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 1.4798796350041812,
+          "scores": {
+            "3": {
+              "all": 0.5478515625,
+              "edited": 1.0,
+              "protected": 0.06464646756649017,
+              "paired": {
+                "all": 0.5478515625,
+                "edited": 1.0,
+                "protected": 0.06464646756649017
+              }
+            },
+            "7": {
+              "all": 0.5400390625,
+              "edited": 1.0,
+              "protected": 0.05988023802638054,
+              "paired": {
+                "all": 0.5400390625,
+                "edited": 1.0,
+                "protected": 0.05988023802638054
+              }
+            },
+            "12": {
+              "all": 0.515625,
+              "edited": 1.0,
+              "protected": 0.05523809418082237,
+              "paired": {
+                "all": 0.515625,
+                "edited": 1.0,
+                "protected": 0.05523809418082237
+              }
+            }
+          }
+        }
+      ],
+      "calibration": {}
+    },
+    {
+      "mode": "correct-whole",
+      "width": 32,
+      "params": 832,
+      "seed": 0,
+      "wall_seconds": 2.1193183889990905,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 4.462899960344657e-05,
+          "scores": {
+            "3": {
+              "all": 0.0361328125,
+              "edited": 0.06994329392910004,
+              "protected": 0.0
+            },
+            "7": {
+              "all": 0.0263671875,
+              "edited": 0.05162523686885834,
+              "protected": 0.0
+            },
+            "12": {
+              "all": 0.03125,
+              "edited": 0.05410821735858917,
+              "protected": 0.00952380895614624
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.47687535699878936,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.9091796875,
+              "edited": 1.0,
+              "protected": 0.822857141494751
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 0.9244104349963891,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 0.9912109375,
+              "edited": 1.0,
+              "protected": 0.9820359349250793
+            },
+            "12": {
+              "all": 0.8076171875,
+              "edited": 1.0,
+              "protected": 0.6247618794441223
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 1.367910431996279,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 0.9853515625,
+              "edited": 1.0,
+              "protected": 0.970059871673584
+            },
+            "12": {
+              "all": 0.7529296875,
+              "edited": 1.0,
+              "protected": 0.5180952548980713
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 1.847552249997534,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "7": {
+              "all": 0.9775390625,
+              "edited": 1.0,
+              "protected": 0.9540917873382568,
+              "paired": {
+                "all": 0.974609375,
+                "edited": 1.0,
+                "protected": 0.9481037855148315
+              }
+            },
+            "12": {
+              "all": 0.7333984375,
+              "edited": 1.0,
+              "protected": 0.47999998927116394,
+              "paired": {
+                "all": 0.7275390625,
+                "edited": 1.0,
+                "protected": 0.46857142448425293
+              }
+            }
+          }
+        }
+      ],
+      "calibration": {}
+    },
+    {
+      "mode": "replace-field",
+      "width": 32,
+      "params": 560,
+      "seed": 0,
+      "wall_seconds": 1.6218144179983938,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 4.916899706586264e-05,
+          "scores": {
+            "3": {
+              "all": 0.0,
+              "edited": 0.0,
+              "protected": 0.0
+            },
+            "7": {
+              "all": 0.0,
+              "edited": 0.0,
+              "protected": 0.0
+            },
+            "12": {
+              "all": 0.0,
+              "edited": 0.0,
+              "protected": 0.0
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.3602953589979734,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 0.7010976049969031,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 1.0367969479993917,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 1.3739578150016314,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            }
+          }
+        }
+      ],
+      "calibration": {}
+    },
+    {
+      "mode": "add-field",
+      "width": 32,
+      "params": 832,
+      "seed": 0,
+      "wall_seconds": 1.7861708819982596,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 4.323199755162932e-05,
+          "scores": {
+            "3": {
+              "all": 0.0419921875,
+              "edited": 0.08128544688224792,
+              "protected": 0.0
+            },
+            "7": {
+              "all": 0.02734375,
+              "edited": 0.0535372830927372,
+              "protected": 0.0
+            },
+            "12": {
+              "all": 0.033203125,
+              "edited": 0.06813627481460571,
+              "protected": 0.0
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.377343287000258,
+          "scores": {
+            "3": {
+              "all": 0.6083984375,
+              "edited": 0.24196597933769226,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 0.619140625,
+              "edited": 0.25430211424827576,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.63671875,
+              "edited": 0.2545090317726135,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 0.760330059001717,
+          "scores": {
+            "3": {
+              "all": 0.7109375,
+              "edited": 0.4404537081718445,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 0.646484375,
+              "edited": 0.30783939361572266,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.638671875,
+              "edited": 0.2585170269012451,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 1.1425355720020889,
+          "scores": {
+            "3": {
+              "all": 0.7451171875,
+              "edited": 0.5066162943840027,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 0.6552734375,
+              "edited": 0.3250477910041809,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.6416015625,
+              "edited": 0.2645290493965149,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 1.5322726220001641,
+          "scores": {
+            "3": {
+              "all": 0.7587890625,
+              "edited": 0.5330812931060791,
+              "protected": 1.0,
+              "paired": {
+                "all": 0.677734375,
+                "edited": 0.3761814832687378,
+                "protected": 1.0
+              }
+            },
+            "7": {
+              "all": 0.650390625,
+              "edited": 0.3154875636100769,
+              "protected": 1.0,
+              "paired": {
+                "all": 0.568359375,
+                "edited": 0.154875710606575,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 0.64453125,
+              "edited": 0.27054107189178467,
+              "protected": 1.0,
+              "paired": {
+                "all": 0.564453125,
+                "edited": 0.10621242970228195,
+                "protected": 1.0
+              }
+            }
+          }
+        }
+      ],
+      "calibration": {}
+    },
+    {
+      "mode": "correct-field",
+      "width": 32,
+      "params": 832,
+      "seed": 0,
+      "wall_seconds": 2.056471446001524,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 4.3582000216702e-05,
+          "scores": {
+            "3": {
+              "all": 0.0361328125,
+              "edited": 0.06994329392910004,
+              "protected": 0.0
+            },
+            "7": {
+              "all": 0.0263671875,
+              "edited": 0.05162523686885834,
+              "protected": 0.0
+            },
+            "12": {
+              "all": 0.0263671875,
+              "edited": 0.05410821735858917,
+              "protected": 0.0
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.45021877600083826,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 0.8872160160026397,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 1.3617008030014404,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 1.8026652370026568,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            }
+          }
+        }
+      ],
+      "calibration": {}
+    },
+    {
+      "mode": "context-add-field",
+      "width": 32,
+      "params": 848,
+      "seed": 0,
+      "wall_seconds": 2.125764224001614,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 4.7911998990457505e-05,
+          "scores": {
+            "3": {
+              "all": 0.0419921875,
+              "edited": 0.08128544688224792,
+              "protected": 0.0
+            },
+            "7": {
+              "all": 0.02734375,
+              "edited": 0.0535372830927372,
+              "protected": 0.0
+            },
+            "12": {
+              "all": 0.033203125,
+              "edited": 0.06813627481460571,
+              "protected": 0.0
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.46122469900001306,
+          "scores": {
+            "3": {
+              "all": 0.9736328125,
+              "edited": 0.9489603042602539,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 0.962890625,
+              "edited": 0.9273422360420227,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.9599609375,
+              "edited": 0.9178357124328613,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 0.9395315479996498,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 1.3998010799987242,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 1.8596813099975407,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "7": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            }
+          }
+        }
+      ],
+      "calibration": {}
+    }
+  ],
+  "speed": [
+    {
+      "mode": "replace-field",
+      "streaming_ms": 16.62545040016994,
+      "vectorized_ms": 1.9362577993888408,
+      "max_logit_difference": 0.0,
+      "batch": 128,
+      "records": 20,
+      "width": 32
+    },
+    {
+      "mode": "correct-field",
+      "streaming_ms": 17.70562060046359,
+      "vectorized_ms": 2.1045363995654043,
+      "max_logit_difference": 1.9073486328125e-06,
+      "batch": 128,
+      "records": 20,
+      "width": 32
+    }
+  ]
+}

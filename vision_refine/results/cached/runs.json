@@ -1,0 +1,52 @@
+{
+  "base": {
+    "shape": 192,
+    "epochs": 3,
+    "seed": 0,
+    "frozen_backbone": true,
+    "batches_per_epoch": 28,
+    "train_seconds": 40.578976108999996,
+    "loss": [
+      12.249174118041992,
+      11.872312545776367,
+      11.797018051147461
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.7440249049365377,
+      "metrics/recall(B)": 0.036255411255411256,
+      "metrics/mAP50(B)": 0.0439289070278065,
+      "metrics/mAP50-95(B)": 0.012708782767579727,
+      "metrics/precision(M)": 0.7262350995380092,
+      "metrics/recall(M)": 0.026515151515151516,
+      "metrics/mAP50(M)": 0.025265434059192623,
+      "metrics/mAP50-95(M)": 0.004620011166405707,
+      "fitness": 0.017328793933985433
+    },
+    "checkpoint": "vision_refine/results/cached/base/weights/last.pt"
+  },
+  "dense1": {
+    "shape": 192,
+    "epochs": 3,
+    "seed": 0,
+    "frozen_backbone": true,
+    "batches_per_epoch": 28,
+    "train_seconds": 38.94514452800013,
+    "loss": [
+      12.249730110168457,
+      11.87020492553711,
+      11.799406051635742
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.7407161478094643,
+      "metrics/recall(B)": 0.03354978354978355,
+      "metrics/mAP50(B)": 0.0414722852135978,
+      "metrics/mAP50-95(B)": 0.011353151462399246,
+      "metrics/precision(M)": 0.7201723887248456,
+      "metrics/recall(M)": 0.022727272727272724,
+      "metrics/mAP50(M)": 0.02365994851472118,
+      "metrics/mAP50-95(M)": 0.004212886094611256,
+      "fitness": 0.015566037557010502
+    },
+    "checkpoint": "vision_refine/results/cached/dense1/weights/last.pt"
+  }
+}

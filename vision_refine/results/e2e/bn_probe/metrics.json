@@ -1,0 +1,25 @@
+{
+  "checkpoint_epoch": 3,
+  "trained": {
+    "metrics/precision(B)": 0.4821903398507429,
+    "metrics/recall(B)": 0.2910822932407607,
+    "metrics/mAP50(B)": 0.3010472823490461,
+    "metrics/mAP50-95(B)": 0.18738168106937889,
+    "metrics/precision(M)": 0.5094021621264772,
+    "metrics/recall(M)": 0.27579870626954417,
+    "metrics/mAP50(M)": 0.2870762125047269,
+    "metrics/mAP50-95(M)": 0.1600333190786764,
+    "fitness": 0.34741500014805526
+  },
+  "restored_running_stats": {
+    "metrics/precision(B)": 0.3701143474832895,
+    "metrics/recall(B)": 0.16219333131325145,
+    "metrics/mAP50(B)": 0.1391644329829514,
+    "metrics/mAP50-95(B)": 0.06706745169155899,
+    "metrics/precision(M)": 0.486588211837179,
+    "metrics/recall(M)": 0.12761390412023682,
+    "metrics/mAP50(M)": 0.1266599232295902,
+    "metrics/mAP50-95(M)": 0.05858300630165668,
+    "fitness": 0.12565045799321567
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "base": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "detect",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 5.151189915000032,
+    "loss": [
+      3.148566246032715,
+      3.2444610595703125
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.621428613416977,
+      "metrics/recall(B)": 0.3776325391446018,
+      "metrics/mAP50(B)": 0.4476230740768468,
+      "metrics/mAP50-95(B)": 0.29060919950864966,
+      "fitness": 0.29060919950864966
+    },
+    "checkpoint": "vision_refine/results/coco_detect/base/weights/last.pt"
+  },
+  "dense2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "detect",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 3.1931460029995833,
+    "loss": [
+      3.149684429168701,
+      3.2473926544189453
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.6101701593716314,
+      "metrics/recall(B)": 0.3783927817522757,
+      "metrics/mAP50(B)": 0.4484211809211491,
+      "metrics/mAP50-95(B)": 0.2810323412463786,
+      "fitness": 0.2810323412463786
+    },
+    "checkpoint": "vision_refine/results/coco_detect/dense2/weights/last.pt"
+  },
+  "moe2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "detect",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 3.514887503999944,
+    "loss": [
+      3.1452503204345703,
+      3.2413840293884277
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.5956508658903665,
+      "metrics/recall(B)": 0.38781359333864757,
+      "metrics/mAP50(B)": 0.4475185737255229,
+      "metrics/mAP50-95(B)": 0.29042215467837973,
+      "fitness": 0.29042215467837973
+    },
+    "checkpoint": "vision_refine/results/coco_detect/moe2/weights/last.pt"
+  },
+  "lanes2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "detect",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 3.2305041210001946,
+    "loss": [
+      3.14457368850708,
+      3.237764596939087
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.6230465608838318,
+      "metrics/recall(B)": 0.37582098605454434,
+      "metrics/mAP50(B)": 0.4474419772500379,
+      "metrics/mAP50-95(B)": 0.2900261670103189,
+      "fitness": 0.2900261670103189
+    },
+    "checkpoint": "vision_refine/results/coco_detect/lanes2/weights/last.pt"
+  },
+  "mixed2": {
+    "shape": 320,
+    "epochs": 2,
+    "seed": 0,
+    "task": "detect",
+    "frozen_backbone": true,
+    "batches_per_epoch": 16,
+    "train_images": 256,
+    "train_seconds": 3.28870973300036,
+    "loss": [
+      3.14776611328125,
+      3.239736557006836
+    ],
+    "metrics": {
+      "metrics/precision(B)": 0.6170675461435985,
+      "metrics/recall(B)": 0.37446190802399615,
+      "metrics/mAP50(B)": 0.4462297450900322,
+      "metrics/mAP50-95(B)": 0.2869127019158937,
+      "fitness": 0.2869127019158937
+    },
+    "checkpoint": "vision_refine/results/coco_detect/mixed2/weights/last.pt"
+  }
+}

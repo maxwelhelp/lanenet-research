@@ -1,0 +1,15 @@
+stack_small 0 400 loss=1.415 {'id_one': 0.125, 'id_chain': 0.135, 'held_chain': 0.145, 'id_branch': 0.555, 'held_branch': 0.502}
+stack_small 0 800 loss=1.491 {'id_one': 0.143, 'id_chain': 0.141, 'held_chain': 0.121, 'id_branch': 0.473, 'held_branch': 0.479}
+stack_small 0 1200 loss=1.417 {'id_one': 0.129, 'id_chain': 0.158, 'held_chain': 0.135, 'id_branch': 0.482, 'held_branch': 0.488}
+stack_deep 0 400 loss=1.410 {'id_one': 0.143, 'id_chain': 0.141, 'held_chain': 0.139, 'id_branch': 0.553, 'held_branch': 0.502}
+stack_deep 0 800 loss=1.490 {'id_one': 0.148, 'id_chain': 0.141, 'held_chain': 0.135, 'id_branch': 0.539, 'held_branch': 0.504}
+stack_deep 0 1200 loss=1.422 {'id_one': 0.127, 'id_chain': 0.141, 'held_chain': 0.123, 'id_branch': 0.467, 'held_branch': 0.514}
+loop 0 400 loss=1.416 {'id_one': 0.119, 'id_chain': 0.115, 'held_chain': 0.121, 'id_branch': 0.553, 'held_branch': 0.502}
+loop 0 800 loss=1.498 {'id_one': 0.146, 'id_chain': 0.148, 'held_chain': 0.127, 'id_branch': 0.449, 'held_branch': 0.508}
+loop 0 1200 loss=1.427 {'id_one': 0.139, 'id_chain': 0.135, 'held_chain': 0.145, 'id_branch': 0.48, 'held_branch': 0.479}
+bank_append 0 400 loss=1.413 {'id_one': 0.139, 'id_chain': 0.109, 'held_chain': 0.121, 'id_branch': 0.557, 'held_branch': 0.502}
+bank_append 0 800 loss=1.495 {'id_one': 0.15, 'id_chain': 0.148, 'held_chain': 0.127, 'id_branch': 0.449, 'held_branch': 0.486}
+bank_append 0 1200 loss=1.430 {'id_one': 0.139, 'id_chain': 0.137, 'held_chain': 0.139, 'id_branch': 0.535, 'held_branch': 0.469}
+bank_scatter 0 400 loss=1.414 {'id_one': 0.141, 'id_chain': 0.105, 'held_chain': 0.129, 'id_branch': 0.553, 'held_branch': 0.502}
+bank_scatter 0 800 loss=1.492 {'id_one': 0.143, 'id_chain': 0.133, 'held_chain': 0.131, 'id_branch': 0.543, 'held_branch': 0.518}
+bank_scatter 0 1200 loss=1.426 {'id_one': 0.139, 'id_chain': 0.156, 'held_chain': 0.133, 'id_branch': 0.479, 'held_branch': 0.494}

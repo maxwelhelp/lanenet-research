@@ -1,0 +1,551 @@
+{
+  "seed": 0,
+  "count": 512,
+  "routing": {
+    "write": 1.0,
+    "read": 1.0,
+    "shuffled": 0.24729567766189575
+  },
+  "rows": {
+    "full-2": {
+      "executor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pair": {
+        "oracle": {
+          "replace-field": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "correct-field": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "mixed-learned-correct": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "mixed-dual": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "replace-whole": {
+            "all": 0.53125,
+            "edited": 0.9999999403953552,
+            "protected": 0.0874524712562561
+          }
+        },
+        "learned": {
+          "replace-field": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "correct-field": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "mixed-learned-correct": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "mixed-dual": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "replace-whole": {
+            "all": 0.53125,
+            "edited": 0.9999999403953552,
+            "protected": 0.0874524712562561
+          }
+        },
+        "shuffled-description": {
+          "replace-field": {
+            "all": 0.205078125,
+            "edited": 0.293172687292099,
+            "protected": 0.12167300283908844
+          },
+          "correct-field": {
+            "all": 0.205078125,
+            "edited": 0.293172687292099,
+            "protected": 0.12167300283908844
+          },
+          "mixed-learned-correct": {
+            "all": 0.205078125,
+            "edited": 0.293172687292099,
+            "protected": 0.12167300283908844
+          },
+          "mixed-dual": {
+            "all": 0.205078125,
+            "edited": 0.293172687292099,
+            "protected": 0.12167300283908844
+          },
+          "replace-whole": {
+            "all": 0.181640625,
+            "edited": 0.2730923593044281,
+            "protected": 0.09505703300237656
+          }
+        }
+      }
+    },
+    "4-mixed": {
+      "executor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pair": {
+        "oracle": {
+          "replace-field": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "correct-field": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "mixed-learned-correct": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "mixed-dual": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "replace-whole": {
+            "all": 0.53125,
+            "edited": 0.9999999403953552,
+            "protected": 0.0874524712562561
+          }
+        },
+        "learned": {
+          "replace-field": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "correct-field": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "mixed-learned-correct": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "mixed-dual": {
+            "all": 1.0,
+            "edited": 0.9999999403953552,
+            "protected": 1.0
+          },
+          "replace-whole": {
+            "all": 0.53125,
+            "edited": 0.9999999403953552,
+            "protected": 0.0874524712562561
+          }
+        },
+        "shuffled-description": {
+          "replace-field": {
+            "all": 0.205078125,
+            "edited": 0.293172687292099,
+            "protected": 0.12167300283908844
+          },
+          "correct-field": {
+            "all": 0.205078125,
+            "edited": 0.293172687292099,
+            "protected": 0.12167300283908844
+          },
+          "mixed-learned-correct": {
+            "all": 0.205078125,
+            "edited": 0.293172687292099,
+            "protected": 0.12167300283908844
+          },
+          "mixed-dual": {
+            "all": 0.205078125,
+            "edited": 0.293172687292099,
+            "protected": 0.12167300283908844
+          },
+          "replace-whole": {
+            "all": 0.181640625,
+            "edited": 0.2730923593044281,
+            "protected": 0.09505703300237656
+          }
+        }
+      }
+    },
+    "6-mixed": {
+      "executor": [
+        0.755859375,
+        0.802734375,
+        0.787109375
+      ],
+      "pair": {
+        "oracle": {
+          "replace-field": {
+            "all": 0.69921875,
+            "edited": 0.5903614163398743,
+            "protected": 0.802281379699707
+          },
+          "correct-field": {
+            "all": 0.69921875,
+            "edited": 0.5903614163398743,
+            "protected": 0.802281379699707
+          },
+          "mixed-learned-correct": {
+            "all": 0.69921875,
+            "edited": 0.5903614163398743,
+            "protected": 0.802281379699707
+          },
+          "mixed-dual": {
+            "all": 0.69921875,
+            "edited": 0.5903614163398743,
+            "protected": 0.802281379699707
+          },
+          "replace-whole": {
+            "all": 0.33203125,
+            "edited": 0.5903614163398743,
+            "protected": 0.0874524712562561
+          }
+        },
+        "learned": {
+          "replace-field": {
+            "all": 0.69921875,
+            "edited": 0.5903614163398743,
+            "protected": 0.802281379699707
+          },
+          "correct-field": {
+            "all": 0.69921875,
+            "edited": 0.5903614163398743,
+            "protected": 0.802281379699707
+          },
+          "mixed-learned-correct": {
+            "all": 0.69921875,
+            "edited": 0.5903614163398743,
+            "protected": 0.802281379699707
+          },
+          "mixed-dual": {
+            "all": 0.69921875,
+            "edited": 0.5903614163398743,
+            "protected": 0.802281379699707
+          },
+          "replace-whole": {
+            "all": 0.33203125,
+            "edited": 0.5903614163398743,
+            "protected": 0.0874524712562561
+          }
+        },
+        "shuffled-description": {
+          "replace-field": {
+            "all": 0.126953125,
+            "edited": 0.16465863585472107,
+            "protected": 0.09125475585460663
+          },
+          "correct-field": {
+            "all": 0.126953125,
+            "edited": 0.16465863585472107,
+            "protected": 0.09125475585460663
+          },
+          "mixed-learned-correct": {
+            "all": 0.126953125,
+            "edited": 0.16465863585472107,
+            "protected": 0.09125475585460663
+          },
+          "mixed-dual": {
+            "all": 0.126953125,
+            "edited": 0.16465863585472107,
+            "protected": 0.09125475585460663
+          },
+          "replace-whole": {
+            "all": 0.111328125,
+            "edited": 0.14859437942504883,
+            "protected": 0.07604562491178513
+          }
+        }
+      }
+    },
+    "4-hybrid": {
+      "executor": [
+        0.978515625,
+        0.984375,
+        0.982421875
+      ],
+      "pair": {
+        "oracle": {
+          "replace-field": {
+            "all": 0.966796875,
+            "edited": 0.9518072009086609,
+            "protected": 0.9809885621070862
+          },
+          "correct-field": {
+            "all": 0.966796875,
+            "edited": 0.9518072009086609,
+            "protected": 0.9809885621070862
+          },
+          "mixed-learned-correct": {
+            "all": 0.966796875,
+            "edited": 0.9518072009086609,
+            "protected": 0.9809885621070862
+          },
+          "mixed-dual": {
+            "all": 0.966796875,
+            "edited": 0.9518072009086609,
+            "protected": 0.9809885621070862
+          },
+          "replace-whole": {
+            "all": 0.5078125,
+            "edited": 0.9518072009086609,
+            "protected": 0.0874524712562561
+          }
+        },
+        "learned": {
+          "replace-field": {
+            "all": 0.966796875,
+            "edited": 0.9518072009086609,
+            "protected": 0.9809885621070862
+          },
+          "correct-field": {
+            "all": 0.966796875,
+            "edited": 0.9518072009086609,
+            "protected": 0.9809885621070862
+          },
+          "mixed-learned-correct": {
+            "all": 0.966796875,
+            "edited": 0.9518072009086609,
+            "protected": 0.9809885621070862
+          },
+          "mixed-dual": {
+            "all": 0.966796875,
+            "edited": 0.9518072009086609,
+            "protected": 0.9809885621070862
+          },
+          "replace-whole": {
+            "all": 0.5078125,
+            "edited": 0.9518072009086609,
+            "protected": 0.0874524712562561
+          }
+        },
+        "shuffled-description": {
+          "replace-field": {
+            "all": 0.197265625,
+            "edited": 0.27710843086242676,
+            "protected": 0.12167300283908844
+          },
+          "correct-field": {
+            "all": 0.197265625,
+            "edited": 0.27710843086242676,
+            "protected": 0.12167300283908844
+          },
+          "mixed-learned-correct": {
+            "all": 0.197265625,
+            "edited": 0.27710843086242676,
+            "protected": 0.12167300283908844
+          },
+          "mixed-dual": {
+            "all": 0.197265625,
+            "edited": 0.27710843086242676,
+            "protected": 0.12167300283908844
+          },
+          "replace-whole": {
+            "all": 0.173828125,
+            "edited": 0.25702810287475586,
+            "protected": 0.09505703300237656
+          }
+        }
+      }
+    },
+    "4-guard": {
+      "executor": [
+        0.9765625,
+        0.97265625,
+        0.9765625
+      ],
+      "pair": {
+        "oracle": {
+          "replace-field": {
+            "all": 0.96484375,
+            "edited": 0.9477910995483398,
+            "protected": 0.9809885621070862
+          },
+          "correct-field": {
+            "all": 0.96484375,
+            "edited": 0.9477910995483398,
+            "protected": 0.9809885621070862
+          },
+          "mixed-learned-correct": {
+            "all": 0.96484375,
+            "edited": 0.9477910995483398,
+            "protected": 0.9809885621070862
+          },
+          "mixed-dual": {
+            "all": 0.96484375,
+            "edited": 0.9477910995483398,
+            "protected": 0.9809885621070862
+          },
+          "replace-whole": {
+            "all": 0.505859375,
+            "edited": 0.9477910995483398,
+            "protected": 0.0874524712562561
+          }
+        },
+        "learned": {
+          "replace-field": {
+            "all": 0.96484375,
+            "edited": 0.9477910995483398,
+            "protected": 0.9809885621070862
+          },
+          "correct-field": {
+            "all": 0.96484375,
+            "edited": 0.9477910995483398,
+            "protected": 0.9809885621070862
+          },
+          "mixed-learned-correct": {
+            "all": 0.96484375,
+            "edited": 0.9477910995483398,
+            "protected": 0.9809885621070862
+          },
+          "mixed-dual": {
+            "all": 0.96484375,
+            "edited": 0.9477910995483398,
+            "protected": 0.9809885621070862
+          },
+          "replace-whole": {
+            "all": 0.505859375,
+            "edited": 0.9477910995483398,
+            "protected": 0.0874524712562561
+          }
+        },
+        "shuffled-description": {
+          "replace-field": {
+            "all": 0.201171875,
+            "edited": 0.2851405441761017,
+            "protected": 0.12167300283908844
+          },
+          "correct-field": {
+            "all": 0.201171875,
+            "edited": 0.2851405441761017,
+            "protected": 0.12167300283908844
+          },
+          "mixed-learned-correct": {
+            "all": 0.201171875,
+            "edited": 0.2851405441761017,
+            "protected": 0.12167300283908844
+          },
+          "mixed-dual": {
+            "all": 0.201171875,
+            "edited": 0.2851405441761017,
+            "protected": 0.12167300283908844
+          },
+          "replace-whole": {
+            "all": 0.177734375,
+            "edited": 0.2650602459907532,
+            "protected": 0.09505703300237656
+          }
+        }
+      }
+    },
+    "4-mix": {
+      "executor": [
+        0.998046875,
+        1.0,
+        1.0
+      ],
+      "pair": {
+        "oracle": {
+          "replace-field": {
+            "all": 0.998046875,
+            "edited": 0.995983898639679,
+            "protected": 1.0
+          },
+          "correct-field": {
+            "all": 0.998046875,
+            "edited": 0.995983898639679,
+            "protected": 1.0
+          },
+          "mixed-learned-correct": {
+            "all": 0.998046875,
+            "edited": 0.995983898639679,
+            "protected": 1.0
+          },
+          "mixed-dual": {
+            "all": 0.998046875,
+            "edited": 0.995983898639679,
+            "protected": 1.0
+          },
+          "replace-whole": {
+            "all": 0.529296875,
+            "edited": 0.995983898639679,
+            "protected": 0.0874524712562561
+          }
+        },
+        "learned": {
+          "replace-field": {
+            "all": 0.998046875,
+            "edited": 0.995983898639679,
+            "protected": 1.0
+          },
+          "correct-field": {
+            "all": 0.998046875,
+            "edited": 0.995983898639679,
+            "protected": 1.0
+          },
+          "mixed-learned-correct": {
+            "all": 0.998046875,
+            "edited": 0.995983898639679,
+            "protected": 1.0
+          },
+          "mixed-dual": {
+            "all": 0.998046875,
+            "edited": 0.995983898639679,
+            "protected": 1.0
+          },
+          "replace-whole": {
+            "all": 0.529296875,
+            "edited": 0.995983898639679,
+            "protected": 0.0874524712562561
+          }
+        },
+        "shuffled-description": {
+          "replace-field": {
+            "all": 0.205078125,
+            "edited": 0.293172687292099,
+            "protected": 0.12167300283908844
+          },
+          "correct-field": {
+            "all": 0.205078125,
+            "edited": 0.293172687292099,
+            "protected": 0.12167300283908844
+          },
+          "mixed-learned-correct": {
+            "all": 0.205078125,
+            "edited": 0.293172687292099,
+            "protected": 0.12167300283908844
+          },
+          "mixed-dual": {
+            "all": 0.205078125,
+            "edited": 0.293172687292099,
+            "protected": 0.12167300283908844
+          },
+          "replace-whole": {
+            "all": 0.181640625,
+            "edited": 0.2730923593044281,
+            "protected": 0.09505703300237656
+          }
+        }
+      }
+    }
+  }
+}

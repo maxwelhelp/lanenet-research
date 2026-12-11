@@ -1,0 +1,182 @@
+{
+  "1": {
+    "optimizer_steps": 96,
+    "groups": {
+      "backbone": {
+        "trainable": 1365472,
+        "changed": 1365472,
+        "max_abs_change": 0.014314255677163601
+      },
+      "neck": {
+        "trainable": 897152,
+        "changed": 897151,
+        "max_abs_change": 0.014136139303445816
+      },
+      "head": {
+        "trainable": 863656,
+        "changed": 863654,
+        "max_abs_change": 0.03005792200565338
+      }
+    }
+  },
+  "2": {
+    "optimizer_steps": 192,
+    "groups": {
+      "backbone": {
+        "trainable": 1365472,
+        "changed": 1365472,
+        "max_abs_change": 0.018361389636993408
+      },
+      "neck": {
+        "trainable": 897152,
+        "changed": 897152,
+        "max_abs_change": 0.017049431800842285
+      },
+      "head": {
+        "trainable": 863656,
+        "changed": 863656,
+        "max_abs_change": 0.054663099348545074
+      }
+    }
+  },
+  "3": {
+    "optimizer_steps": 288,
+    "groups": {
+      "backbone": {
+        "trainable": 1365472,
+        "changed": 1365471,
+        "max_abs_change": 0.02329230308532715
+      },
+      "neck": {
+        "trainable": 897152,
+        "changed": 897150,
+        "max_abs_change": 0.01979660987854004
+      },
+      "head": {
+        "trainable": 863656,
+        "changed": 863655,
+        "max_abs_change": 0.06144079566001892
+      }
+    }
+  },
+  "4": {
+    "optimizer_steps": 384,
+    "groups": {
+      "backbone": {
+        "trainable": 1365472,
+        "changed": 1365472,
+        "max_abs_change": 0.025001972913742065
+      },
+      "neck": {
+        "trainable": 897152,
+        "changed": 897152,
+        "max_abs_change": 0.02201688289642334
+      },
+      "head": {
+        "trainable": 863656,
+        "changed": 863656,
+        "max_abs_change": 0.0655042827129364
+      }
+    }
+  },
+  "5": {
+    "optimizer_steps": 480,
+    "groups": {
+      "backbone": {
+        "trainable": 1365472,
+        "changed": 1365471,
+        "max_abs_change": 0.026774704456329346
+      },
+      "neck": {
+        "trainable": 897152,
+        "changed": 897152,
+        "max_abs_change": 0.023247361183166504
+      },
+      "head": {
+        "trainable": 863656,
+        "changed": 863656,
+        "max_abs_change": 0.0733313038945198
+      }
+    }
+  },
+  "6": {
+    "optimizer_steps": 576,
+    "groups": {
+      "backbone": {
+        "trainable": 1365472,
+        "changed": 1365472,
+        "max_abs_change": 0.027420639991760254
+      },
+      "neck": {
+        "trainable": 897152,
+        "changed": 897152,
+        "max_abs_change": 0.023610830307006836
+      },
+      "head": {
+        "trainable": 863656,
+        "changed": 863656,
+        "max_abs_change": 0.08116612583398819
+      }
+    }
+  },
+  "7": {
+    "optimizer_steps": 672,
+    "groups": {
+      "backbone": {
+        "trainable": 1365472,
+        "changed": 1365472,
+        "max_abs_change": 0.028073012828826904
+      },
+      "neck": {
+        "trainable": 897152,
+        "changed": 897152,
+        "max_abs_change": 0.023618698120117188
+      },
+      "head": {
+        "trainable": 863656,
+        "changed": 863656,
+        "max_abs_change": 0.08613379299640656
+      }
+    }
+  },
+  "8": {
+    "optimizer_steps": 768,
+    "groups": {
+      "backbone": {
+        "trainable": 1365472,
+        "changed": 1365472,
+        "max_abs_change": 0.028291523456573486
+      },
+      "neck": {
+        "trainable": 897152,
+        "changed": 897152,
+        "max_abs_change": 0.02343010902404785
+      },
+      "head": {
+        "trainable": 863656,
+        "changed": 863656,
+        "max_abs_change": 0.08651234209537506
+      }
+    }
+  },
+  "9": {
+    "optimizer_steps": 768,
+    "groups": {
+      "backbone": {
+        "trainable": 1365472,
+        "changed": 1365472,
+        "max_abs_change": 0.028291523456573486
+      },
+      "neck": {
+        "trainable": 897152,
+        "changed": 897152,
+        "max_abs_change": 0.02343010902404785
+      },
+      "head": {
+        "trainable": 863656,
+        "changed": 863656,
+        "max_abs_change": 0.08651234209537506
+      }
+    }
+  }
+}

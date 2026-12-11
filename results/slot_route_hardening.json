@@ -1,0 +1,702 @@
+{
+  "config": {
+    "mode": [
+      "learned-replace",
+      "learned-correct",
+      "learned-context-add"
+    ],
+    "width": [
+      32
+    ],
+    "steps": 240,
+    "eval_every": 60,
+    "eval_n": 1024,
+    "eval_writes": [
+      3,
+      12,
+      64
+    ],
+    "batch": 128,
+    "seed": 0,
+    "lr": 0.01,
+    "shuffle": false,
+    "packed": false,
+    "benchmark": false,
+    "device": "cuda",
+    "out": "results/slot_route_hardening.json"
+  },
+  "fact_steps": 20,
+  "facts_correct": 128,
+  "oracle": {
+    "3": {
+      "retained": {
+        "all": 0.603515625,
+        "edited": 0.9999999403953552,
+        "protected": 0.24253730475902557
+      },
+      "fifo_expected": {
+        "all": 0.6282958984375,
+        "edited": 0.9999999441206455,
+        "protected": 0.2898787232115865
+      },
+      "keyed_replace": 1.0
+    },
+    "12": {
+      "retained": {
+        "all": 0.478515625,
+        "edited": 0.942307710647583,
+        "protected": 0.0
+      },
+      "fifo_expected": {
+        "all": 0.5111083984375,
+        "edited": 0.9459134787321091,
+        "protected": 0.0625
+      },
+      "keyed_replace": 1.0
+    },
+    "64": {
+      "retained": {
+        "all": 0.48828125,
+        "edited": 0.9345794916152954,
+        "protected": 0.0
+      },
+      "fifo_expected": {
+        "all": 0.520263671875,
+        "edited": 0.9386682733893394,
+        "protected": 0.0625
+      },
+      "keyed_replace": 1.0
+    }
+  },
+  "rows": [
+    {
+      "mode": "learned-replace",
+      "width": 32,
+      "params": 1778,
+      "seed": 0,
+      "wall_seconds": 3.550035462998494,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 8.388100104639307e-05,
+          "scores": {
+            "3": {
+              "all": 0.0556640625,
+              "edited": 0.06147540733218193,
+              "protected": 0.0503731332719326
+            },
+            "12": {
+              "all": 0.0546875,
+              "edited": 0.04423077031970024,
+              "protected": 0.065476194024086
+            },
+            "64": {
+              "all": 0.064453125,
+              "edited": 0.0691588819026947,
+              "protected": 0.059304703027009964
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.7161878480001178,
+          "scores": {
+            "3": {
+              "all": 0.9912109375,
+              "edited": 0.985655665397644,
+              "protected": 0.996268630027771
+            },
+            "12": {
+              "all": 0.697265625,
+              "edited": 0.9788461327552795,
+              "protected": 0.4067460596561432
+            },
+            "64": {
+              "all": 0.5419921875,
+              "edited": 0.9831776022911072,
+              "protected": 0.059304703027009964
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 1.4454397369991057,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.9423828125,
+              "edited": 1.0,
+              "protected": 0.8829365372657776
+            },
+            "64": {
+              "all": 0.5458984375,
+              "edited": 0.9981308579444885,
+              "protected": 0.05112474411725998
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 2.130078116999357,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.9833984375,
+              "edited": 1.0,
+              "protected": 0.9662699103355408
+            },
+            "64": {
+              "all": 0.548828125,
+              "edited": 1.0,
+              "protected": 0.05521472170948982
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 2.7964744029995927,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "hard_write": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "hard_write_paired": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "hard_read": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 0.9970703125,
+              "edited": 1.0,
+              "protected": 0.9940477013587952,
+              "paired": {
+                "all": 0.9892578125,
+                "edited": 1.0,
+                "protected": 0.9781746864318848
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_write_paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_read": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "64": {
+              "all": 0.5537109375,
+              "edited": 1.0,
+              "protected": 0.06543967127799988,
+              "paired": {
+                "all": 0.5322265625,
+                "edited": 1.0,
+                "protected": 0.020449897274374962
+              },
+              "exact_read": {
+                "all": 0.5615234375,
+                "edited": 1.0,
+                "protected": 0.08179958909749985
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_write_paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_read": {
+                "all": 0.5615234375,
+                "edited": 1.0,
+                "protected": 0.08179958909749985
+              }
+            }
+          }
+        }
+      ],
+      "calibration": {
+        "matching_write_mass": 0.7856763005256653,
+        "top1_write_hit": 1.0
+      }
+    },
+    {
+      "mode": "learned-correct",
+      "width": 32,
+      "params": 2834,
+      "seed": 0,
+      "wall_seconds": 3.4515609500012943,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 4.658499892684631e-05,
+          "scores": {
+            "3": {
+              "all": 0.05078125,
+              "edited": 0.05327868461608887,
+              "protected": 0.048507463186979294
+            },
+            "12": {
+              "all": 0.0615234375,
+              "edited": 0.042307693511247635,
+              "protected": 0.0813492089509964
+            },
+            "64": {
+              "all": 0.0732421875,
+              "edited": 0.08411215245723724,
+              "protected": 0.061349689960479736
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.7553667009997298,
+          "scores": {
+            "3": {
+              "all": 0.9599609375,
+              "edited": 0.9159835577011108,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.8486328125,
+              "edited": 0.9653846025466919,
+              "protected": 0.72817462682724
+            },
+            "64": {
+              "all": 0.546875,
+              "edited": 0.9869159460067749,
+              "protected": 0.06543967127799988
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 1.4455634269979782,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.9921875,
+              "edited": 1.0,
+              "protected": 0.9841270446777344
+            },
+            "64": {
+              "all": 0.5498046875,
+              "edited": 1.0,
+              "protected": 0.05725971236824989
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 2.1565044249982748,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "64": {
+              "all": 0.560546875,
+              "edited": 1.0,
+              "protected": 0.07975459843873978
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 2.8921550049963116,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "hard_write": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "hard_write_paired": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "hard_read": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_write_paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_read": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "64": {
+              "all": 0.5654296875,
+              "edited": 1.0,
+              "protected": 0.08997954428195953,
+              "paired": {
+                "all": 0.5419921875,
+                "edited": 1.0,
+                "protected": 0.040899794548749924
+              },
+              "exact_read": {
+                "all": 0.5810546875,
+                "edited": 1.0,
+                "protected": 0.12269937992095947
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_write_paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_read": {
+                "all": 0.5810546875,
+                "edited": 1.0,
+                "protected": 0.12269937992095947
+              }
+            }
+          }
+        }
+      ],
+      "calibration": {
+        "update_gain_mean": 0.9010249376296997,
+        "matching_write_mass": 0.8129793405532837,
+        "top1_write_hit": 1.0
+      }
+    },
+    {
+      "mode": "learned-context-add",
+      "width": 32,
+      "params": 2866,
+      "seed": 0,
+      "wall_seconds": 3.5064109259983525,
+      "curve": [
+        {
+          "step": 0,
+          "train_seconds": 6.474399924627505e-05,
+          "scores": {
+            "3": {
+              "all": 0.048828125,
+              "edited": 0.05327868461608887,
+              "protected": 0.04477611929178238
+            },
+            "12": {
+              "all": 0.0693359375,
+              "edited": 0.05576923117041588,
+              "protected": 0.0833333358168602
+            },
+            "64": {
+              "all": 0.068359375,
+              "edited": 0.0579439252614975,
+              "protected": 0.07975459843873978
+            }
+          }
+        },
+        {
+          "step": 60,
+          "train_seconds": 0.719184020999819,
+          "scores": {
+            "3": {
+              "all": 0.7099609375,
+              "edited": 0.39139342308044434,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 0.74609375,
+              "edited": 0.5730769038200378,
+              "protected": 0.9246032238006592
+            },
+            "64": {
+              "all": 0.388671875,
+              "edited": 0.5981308817863464,
+              "protected": 0.15950919687747955
+            }
+          }
+        },
+        {
+          "step": 120,
+          "train_seconds": 1.4356281910004327,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "64": {
+              "all": 0.640625,
+              "edited": 1.0,
+              "protected": 0.24744375050067902
+            }
+          }
+        },
+        {
+          "step": 180,
+          "train_seconds": 2.19355915900087,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0
+            },
+            "64": {
+              "all": 0.671875,
+              "edited": 1.0,
+              "protected": 0.3128834366798401
+            }
+          }
+        },
+        {
+          "step": 240,
+          "train_seconds": 2.9382157210020523,
+          "scores": {
+            "3": {
+              "all": 1.0,
+              "edited": 0.9999999403953552,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "hard_write": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "hard_write_paired": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              },
+              "hard_read": {
+                "all": 1.0,
+                "edited": 0.9999999403953552,
+                "protected": 1.0
+              }
+            },
+            "12": {
+              "all": 1.0,
+              "edited": 1.0,
+              "protected": 1.0,
+              "paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_write_paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_read": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              }
+            },
+            "64": {
+              "all": 0.7041015625,
+              "edited": 1.0,
+              "protected": 0.38036808371543884,
+              "paired": {
+                "all": 0.640625,
+                "edited": 1.0,
+                "protected": 0.24744375050067902
+              },
+              "exact_read": {
+                "all": 0.8359375,
+                "edited": 1.0,
+                "protected": 0.6564416885375977
+              },
+              "exact_read_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_write": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_write_paired": {
+                "all": 1.0,
+                "edited": 1.0,
+                "protected": 1.0
+              },
+              "hard_read": {
+                "all": 0.8359375,
+                "edited": 1.0,
+                "protected": 0.6564416885375977
+              }
+            }
+          }
+        }
+      ],
+      "calibration": {
+        "update_gain_mean": 0.9018445014953613,
+        "old_coefficient_mean": -0.8594701290130615,
+        "old_coefficient_abs_error_from_minus_one": 0.1405298411846161,
+        "matching_write_mass": 0.8664265871047974,
+        "top1_write_hit": 1.0
+      }
+    }
+  ],
+  "speed": []
+}

@@ -1,0 +1,94 @@
+{
+  "address2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": false,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 3,
+    "parameters": 3068607,
+    "curve": [
+      {
+        "step": 3,
+        "seconds": 1.328420640000104,
+        "loss": 26.43688901265462,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/address2/last.pt",
+    "image_order_sha256": "521dc34f88c7e57de96b09c5a038753753d673c65ec486b1a7d224c091431f32",
+    "augmentation_sha256": "66adcc0b0ad6bd1bb34e5e758322ebce91e07ab694e7ec2641f593f30a98d3e6",
+    "max_refiner_grad": 0.00025778135750442743,
+    "max_refiner_weight_change": 0.00021573901176452637
+  },
+  "untied2": {
+    "config": {
+      "steps": 2,
+      "address": "fresh",
+      "write": "add",
+      "history": "none",
+      "context": "local",
+      "dynamic_gate": false,
+      "untied": true,
+      "operator": "dense",
+      "situ": false,
+      "balance": false,
+      "norm": true,
+      "router": "full",
+      "shared": true,
+      "dispatch": "dense"
+    },
+    "steps": 3,
+    "parameters": 3072767,
+    "curve": [
+      {
+        "step": 3,
+        "seconds": 0.8844818229999873,
+        "loss": 26.43694305419922,
+        "metrics/precision(B)": 0.0,
+        "metrics/recall(B)": 0.0,
+        "metrics/mAP50(B)": 0.0,
+        "metrics/mAP50-95(B)": 0.0,
+        "metrics/precision(M)": 0.0,
+        "metrics/recall(M)": 0.0,
+        "metrics/mAP50(M)": 0.0,
+        "metrics/mAP50-95(M)": 0.0,
+        "fitness": 0.0,
+        "mask_AP75": 0.0
+      }
+    ],
+    "first_batch": [
+      "00007.jpg",
+      "00001.jpg"
+    ],
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/untied2/last.pt",
+    "image_order_sha256": "521dc34f88c7e57de96b09c5a038753753d673c65ec486b1a7d224c091431f32",
+    "augmentation_sha256": "66adcc0b0ad6bd1bb34e5e758322ebce91e07ab694e7ec2641f593f30a98d3e6",
+    "max_refiner_grad": 0.00011703681957442313,
+    "max_refiner_weight_change": 0.0002152472734451294
+  }
+}

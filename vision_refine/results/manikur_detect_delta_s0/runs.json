@@ -1,0 +1,684 @@
+{
+  "base": {
+    "config": null,
+    "steps": 300,
+    "parameters": 2504190,
+    "adapter_macs": {},
+    "adapter_parameters": 0,
+    "criterion": "E2ELoss",
+    "end2end": true,
+    "common_sha256": "0d6e2c0f5a36f52066d2c757d2d343d59e62dcd4469916b7648e70bfc7010502",
+    "image_order_sha256": "b5c74c80788133713078ed998f6a6c546909e5d52dc79e262aa1379fbec5c9bd",
+    "augmentation_sha256": "32bc04ece519c5838b0c77f5db78868f0af7921f729b80fddee7fb28e7d8a3a3",
+    "first_batch": [
+      "00623.jpg",
+      "00312.jpg",
+      "00520.jpg",
+      "00213.jpg",
+      "00233.jpg",
+      "00487.jpg",
+      "00414.jpg",
+      "00353.jpg"
+    ],
+    "curve": [
+      {
+        "step": 150,
+        "seconds": 82.14211147399965,
+        "validation_seconds": 2.821043854999516,
+        "loss": 6.597213077545166,
+        "metrics/precision(B)": 0.09735349716446125,
+        "metrics/recall(B)": 0.5659340659340659,
+        "metrics/mAP50(B)": 0.10977153591348232,
+        "metrics/mAP50-95(B)": 0.027664228340304464,
+        "fitness": 0.027664228340304464,
+        "metrics/mAP75(B)": 0.0017269829963742845
+      },
+      {
+        "step": 300,
+        "seconds": 164.19142493799973,
+        "validation_seconds": 5.280594211999414,
+        "loss": 5.029817981719971,
+        "metrics/precision(B)": 0.42029984960560846,
+        "metrics/recall(B)": 0.3489010989010989,
+        "metrics/mAP50(B)": 0.3292719922730155,
+        "metrics/mAP50-95(B)": 0.11733944238039691,
+        "fitness": 0.11733944238039691,
+        "metrics/mAP75(B)": 0.03372535603692427
+      }
+    ],
+    "checkpoints": {
+      "150": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/base/middle.pt",
+      "300": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/base/last.pt"
+    },
+    "train_seconds": 164.19142493799973,
+    "validation_seconds": 5.280594211999414,
+    "max_adapter_grad": 0.0,
+    "max_adapter_update": 0.0,
+    "max_backbone_update": 0.07909545302391052,
+    "train_images": 640,
+    "batches_per_epoch": 80,
+    "cfg_epochs": 4,
+    "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/data/dataset.yaml"
+  },
+  "single": {
+    "config": "single",
+    "steps": 300,
+    "parameters": 2525728,
+    "adapter_macs": {
+      "active_operator_macs": 3456,
+      "all_operator_macs": 3456,
+      "actual_gemm_macs": 3456,
+      "projection_macs": 4096,
+      "local_macs": 288,
+      "passes": 1,
+      "actual_dispatch": "dense_swiglu"
+    },
+    "adapter_parameters": 21538,
+    "criterion": "E2ELoss",
+    "end2end": true,
+    "common_sha256": "0d6e2c0f5a36f52066d2c757d2d343d59e62dcd4469916b7648e70bfc7010502",
+    "image_order_sha256": "b5c74c80788133713078ed998f6a6c546909e5d52dc79e262aa1379fbec5c9bd",
+    "augmentation_sha256": "32bc04ece519c5838b0c77f5db78868f0af7921f729b80fddee7fb28e7d8a3a3",
+    "first_batch": [
+      "00623.jpg",
+      "00312.jpg",
+      "00520.jpg",
+      "00213.jpg",
+      "00233.jpg",
+      "00487.jpg",
+      "00414.jpg",
+      "00353.jpg"
+    ],
+    "curve": [
+      {
+        "step": 150,
+        "seconds": 91.96525487600047,
+        "validation_seconds": 2.2804733700004363,
+        "loss": 6.670847555796305,
+        "metrics/precision(B)": 0.08963414634146341,
+        "metrics/recall(B)": 0.40384615384615385,
+        "metrics/mAP50(B)": 0.09119703910797967,
+        "metrics/mAP50-95(B)": 0.02293792133530035,
+        "fitness": 0.02293792133530035,
+        "metrics/mAP75(B)": 0.001921610823092495
+      },
+      {
+        "step": 300,
+        "seconds": 184.7734347020005,
+        "validation_seconds": 4.872828442000355,
+        "loss": 5.3128715578715004,
+        "metrics/precision(B)": 0.33556885617014237,
+        "metrics/recall(B)": 0.31043956043956045,
+        "metrics/mAP50(B)": 0.24705224901398293,
+        "metrics/mAP50-95(B)": 0.07144487216706151,
+        "fitness": 0.07144487216706151,
+        "metrics/mAP75(B)": 0.017787086945432976
+      }
+    ],
+    "checkpoints": {
+      "150": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/single/middle.pt",
+      "300": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/single/last.pt"
+    },
+    "train_seconds": 184.7734347020005,
+    "validation_seconds": 4.872828442000355,
+    "max_adapter_grad": 1.190830945968628,
+    "max_adapter_update": 0.09065821766853333,
+    "max_backbone_update": 0.05219912528991699,
+    "train_images": 640,
+    "batches_per_epoch": 80,
+    "cfg_epochs": 4,
+    "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/data/dataset.yaml"
+  },
+  "fixed2": {
+    "config": "fixed2",
+    "steps": 300,
+    "parameters": 2525728,
+    "adapter_macs": {
+      "active_operator_macs": 3456,
+      "all_operator_macs": 3456,
+      "actual_gemm_macs": 3456,
+      "projection_macs": 4096,
+      "local_macs": 288,
+      "passes": 2,
+      "actual_dispatch": "dense_swiglu"
+    },
+    "adapter_parameters": 21538,
+    "criterion": "E2ELoss",
+    "end2end": true,
+    "common_sha256": "0d6e2c0f5a36f52066d2c757d2d343d59e62dcd4469916b7648e70bfc7010502",
+    "image_order_sha256": "b5c74c80788133713078ed998f6a6c546909e5d52dc79e262aa1379fbec5c9bd",
+    "augmentation_sha256": "32bc04ece519c5838b0c77f5db78868f0af7921f729b80fddee7fb28e7d8a3a3",
+    "first_batch": [
+      "00623.jpg",
+      "00312.jpg",
+      "00520.jpg",
+      "00213.jpg",
+      "00233.jpg",
+      "00487.jpg",
+      "00414.jpg",
+      "00353.jpg"
+    ],
+    "curve": [
+      {
+        "step": 150,
+        "seconds": 93.40424452499974,
+        "validation_seconds": 2.499737814000582,
+        "loss": 6.549300047556559,
+        "metrics/precision(B)": 0.2209659111961874,
+        "metrics/recall(B)": 0.13736263736263737,
+        "metrics/mAP50(B)": 0.09573466109695186,
+        "metrics/mAP50-95(B)": 0.021777792778914316,
+        "fitness": 0.021777792778914316,
+        "metrics/mAP75(B)": 0.0016448222104881354
+      },
+      {
+        "step": 300,
+        "seconds": 188.64644747900002,
+        "validation_seconds": 5.061089372000424,
+        "loss": 5.207063608169555,
+        "metrics/precision(B)": 0.3355646325225987,
+        "metrics/recall(B)": 0.2747181064219825,
+        "metrics/mAP50(B)": 0.22245645614552598,
+        "metrics/mAP50-95(B)": 0.06744488490184122,
+        "fitness": 0.06744488490184122,
+        "metrics/mAP75(B)": 0.017691927472780474
+      }
+    ],
+    "checkpoints": {
+      "150": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/fixed2/middle.pt",
+      "300": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/fixed2/last.pt"
+    },
+    "train_seconds": 188.64644747900002,
+    "validation_seconds": 5.061089372000424,
+    "max_adapter_grad": 1.8711634874343872,
+    "max_adapter_update": 0.10007228702306747,
+    "max_backbone_update": 0.045829206705093384,
+    "train_images": 640,
+    "batches_per_epoch": 80,
+    "cfg_epochs": 4,
+    "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/data/dataset.yaml"
+  },
+  "stale2": {
+    "config": "stale2",
+    "steps": 300,
+    "parameters": 2525728,
+    "adapter_macs": {
+      "active_operator_macs": 3456,
+      "all_operator_macs": 3456,
+      "actual_gemm_macs": 3456,
+      "projection_macs": 4096,
+      "local_macs": 288,
+      "passes": 2,
+      "actual_dispatch": "dense_swiglu"
+    },
+    "adapter_parameters": 21538,
+    "criterion": "E2ELoss",
+    "end2end": true,
+    "common_sha256": "0d6e2c0f5a36f52066d2c757d2d343d59e62dcd4469916b7648e70bfc7010502",
+    "image_order_sha256": "b5c74c80788133713078ed998f6a6c546909e5d52dc79e262aa1379fbec5c9bd",
+    "augmentation_sha256": "32bc04ece519c5838b0c77f5db78868f0af7921f729b80fddee7fb28e7d8a3a3",
+    "first_batch": [
+      "00623.jpg",
+      "00312.jpg",
+      "00520.jpg",
+      "00213.jpg",
+      "00233.jpg",
+      "00487.jpg",
+      "00414.jpg",
+      "00353.jpg"
+    ],
+    "curve": [
+      {
+        "step": 150,
+        "seconds": 97.15006061399981,
+        "validation_seconds": 2.5882853490002162,
+        "loss": 6.562118914922078,
+        "metrics/precision(B)": 0.18685829817719274,
+        "metrics/recall(B)": 0.14835164835164835,
+        "metrics/mAP50(B)": 0.08662624502499308,
+        "metrics/mAP50-95(B)": 0.018635503749584774,
+        "fitness": 0.018635503749584774,
+        "metrics/mAP75(B)": 0.002241503866858557
+      },
+      {
+        "step": 300,
+        "seconds": 191.4262171299997,
+        "validation_seconds": 5.161365212999954,
+        "loss": 5.290176607767741,
+        "metrics/precision(B)": 0.31854603562692335,
+        "metrics/recall(B)": 0.27197802197802196,
+        "metrics/mAP50(B)": 0.22071860605393728,
+        "metrics/mAP50-95(B)": 0.06645637897426106,
+        "fitness": 0.06645637897426106,
+        "metrics/mAP75(B)": 0.015984233503835352
+      }
+    ],
+    "checkpoints": {
+      "150": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/stale2/middle.pt",
+      "300": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/stale2/last.pt"
+    },
+    "train_seconds": 191.4262171299997,
+    "validation_seconds": 5.161365212999954,
+    "max_adapter_grad": 1.541467308998108,
+    "max_adapter_update": 0.10139396786689758,
+    "max_backbone_update": 0.04738089442253113,
+    "train_images": 640,
+    "batches_per_epoch": 80,
+    "cfg_epochs": 4,
+    "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/data/dataset.yaml"
+  },
+  "hybrid2": {
+    "config": "hybrid2",
+    "steps": 300,
+    "parameters": 2525728,
+    "adapter_macs": {
+      "active_operator_macs": 3456,
+      "all_operator_macs": 3456,
+      "actual_gemm_macs": 3456,
+      "projection_macs": 4096,
+      "local_macs": 288,
+      "passes": 2,
+      "actual_dispatch": "dense_swiglu"
+    },
+    "adapter_parameters": 21538,
+    "criterion": "E2ELoss",
+    "end2end": true,
+    "common_sha256": "0d6e2c0f5a36f52066d2c757d2d343d59e62dcd4469916b7648e70bfc7010502",
+    "image_order_sha256": "b5c74c80788133713078ed998f6a6c546909e5d52dc79e262aa1379fbec5c9bd",
+    "augmentation_sha256": "32bc04ece519c5838b0c77f5db78868f0af7921f729b80fddee7fb28e7d8a3a3",
+    "first_batch": [
+      "00623.jpg",
+      "00312.jpg",
+      "00520.jpg",
+      "00213.jpg",
+      "00233.jpg",
+      "00487.jpg",
+      "00414.jpg",
+      "00353.jpg"
+    ],
+    "curve": [
+      {
+        "step": 150,
+        "seconds": 97.45752013699985,
+        "validation_seconds": 2.4784359329996732,
+        "loss": 6.443801050186157,
+        "metrics/precision(B)": 0.08590308370044053,
+        "metrics/recall(B)": 0.42857142857142855,
+        "metrics/mAP50(B)": 0.07678142969536521,
+        "metrics/mAP50-95(B)": 0.020422865245351772,
+        "fitness": 0.020422865245351772,
+        "metrics/mAP75(B)": 0.0028236821622493902
+      },
+      {
+        "step": 300,
+        "seconds": 194.72265585999958,
+        "validation_seconds": 5.081563102999098,
+        "loss": 4.999283332824707,
+        "metrics/precision(B)": 0.3785484513523427,
+        "metrics/recall(B)": 0.3648134545901212,
+        "metrics/mAP50(B)": 0.3120900012875011,
+        "metrics/mAP50-95(B)": 0.10814217641825101,
+        "fitness": 0.10814217641825101,
+        "metrics/mAP75(B)": 0.040226200537711365
+      }
+    ],
+    "checkpoints": {
+      "150": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/hybrid2/middle.pt",
+      "300": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/hybrid2/last.pt"
+    },
+    "train_seconds": 194.72265585999958,
+    "validation_seconds": 5.081563102999098,
+    "max_adapter_grad": 1.4876224994659424,
+    "max_adapter_update": 0.0831897184252739,
+    "max_backbone_update": 0.04097408056259155,
+    "train_images": 640,
+    "batches_per_epoch": 80,
+    "cfg_epochs": 4,
+    "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/data/dataset.yaml"
+  },
+  "read2": {
+    "config": "read2",
+    "steps": 300,
+    "parameters": 2525728,
+    "adapter_macs": {
+      "active_operator_macs": 3456,
+      "all_operator_macs": 3456,
+      "actual_gemm_macs": 3456,
+      "projection_macs": 4096,
+      "local_macs": 288,
+      "passes": 2,
+      "actual_dispatch": "dense_swiglu"
+    },
+    "adapter_parameters": 21538,
+    "criterion": "E2ELoss",
+    "end2end": true,
+    "common_sha256": "0d6e2c0f5a36f52066d2c757d2d343d59e62dcd4469916b7648e70bfc7010502",
+    "image_order_sha256": "b5c74c80788133713078ed998f6a6c546909e5d52dc79e262aa1379fbec5c9bd",
+    "augmentation_sha256": "32bc04ece519c5838b0c77f5db78868f0af7921f729b80fddee7fb28e7d8a3a3",
+    "first_batch": [
+      "00623.jpg",
+      "00312.jpg",
+      "00520.jpg",
+      "00213.jpg",
+      "00233.jpg",
+      "00487.jpg",
+      "00414.jpg",
+      "00353.jpg"
+    ],
+    "curve": [
+      {
+        "step": 150,
+        "seconds": 99.75181153500034,
+        "validation_seconds": 2.633609448000243,
+        "loss": 6.477480087280274,
+        "metrics/precision(B)": 0.2229982715575777,
+        "metrics/recall(B)": 0.2445054945054945,
+        "metrics/mAP50(B)": 0.11695705225409869,
+        "metrics/mAP50-95(B)": 0.030744554113751526,
+        "fitness": 0.030744554113751526,
+        "metrics/mAP75(B)": 0.005649727950255977
+      },
+      {
+        "step": 300,
+        "seconds": 202.0212238920003,
+        "validation_seconds": 5.2844689490002565,
+        "loss": 4.997591910362243,
+        "metrics/precision(B)": 0.45287719730891507,
+        "metrics/recall(B)": 0.29120879120879123,
+        "metrics/mAP50(B)": 0.2916207105651878,
+        "metrics/mAP50-95(B)": 0.10198634360463577,
+        "fitness": 0.10198634360463577,
+        "metrics/mAP75(B)": 0.02279509432797521
+      }
+    ],
+    "checkpoints": {
+      "150": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/read2/middle.pt",
+      "300": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/read2/last.pt"
+    },
+    "train_seconds": 202.0212238920003,
+    "validation_seconds": 5.2844689490002565,
+    "max_adapter_grad": 1.4762060642242432,
+    "max_adapter_update": 0.09611578285694122,
+    "max_backbone_update": 0.0403842069208622,
+    "train_images": 640,
+    "batches_per_epoch": 80,
+    "cfg_epochs": 4,
+    "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/data/dataset.yaml"
+  },
+  "scatter2": {
+    "config": "scatter2",
+    "steps": 300,
+    "parameters": 2527904,
+    "adapter_macs": {
+      "active_operator_macs": 3456,
+      "all_operator_macs": 3456,
+      "actual_gemm_macs": 3456,
+      "projection_macs": 4096,
+      "local_macs": 288,
+      "passes": 2,
+      "actual_dispatch": "dense_swiglu"
+    },
+    "adapter_parameters": 23714,
+    "criterion": "E2ELoss",
+    "end2end": true,
+    "common_sha256": "0d6e2c0f5a36f52066d2c757d2d343d59e62dcd4469916b7648e70bfc7010502",
+    "image_order_sha256": "b5c74c80788133713078ed998f6a6c546909e5d52dc79e262aa1379fbec5c9bd",
+    "augmentation_sha256": "32bc04ece519c5838b0c77f5db78868f0af7921f729b80fddee7fb28e7d8a3a3",
+    "first_batch": [
+      "00623.jpg",
+      "00312.jpg",
+      "00520.jpg",
+      "00213.jpg",
+      "00233.jpg",
+      "00487.jpg",
+      "00414.jpg",
+      "00353.jpg"
+    ],
+    "curve": [
+      {
+        "step": 150,
+        "seconds": 105.87163760300064,
+        "validation_seconds": 2.7949448859999393,
+        "loss": 6.430774971644084,
+        "metrics/precision(B)": 0.16848382498116962,
+        "metrics/recall(B)": 0.29945054945054944,
+        "metrics/mAP50(B)": 0.10696028536508635,
+        "metrics/mAP50-95(B)": 0.02626743027943878,
+        "fitness": 0.02626743027943878,
+        "metrics/mAP75(B)": 0.002347811979530705
+      },
+      {
+        "step": 300,
+        "seconds": 215.01940901200032,
+        "validation_seconds": 5.504759126999488,
+        "loss": 5.026633960405985,
+        "metrics/precision(B)": 0.3799876418964054,
+        "metrics/recall(B)": 0.341795519396428,
+        "metrics/mAP50(B)": 0.2976887234503328,
+        "metrics/mAP50-95(B)": 0.09283858891364691,
+        "fitness": 0.09283858891364691,
+        "metrics/mAP75(B)": 0.020944234818937802
+      }
+    ],
+    "checkpoints": {
+      "150": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/scatter2/middle.pt",
+      "300": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/scatter2/last.pt"
+    },
+    "train_seconds": 215.01940901200032,
+    "validation_seconds": 5.504759126999488,
+    "max_adapter_grad": 1.0989664793014526,
+    "max_adapter_update": 0.09718340635299683,
+    "max_backbone_update": 0.05619882792234421,
+    "train_images": 640,
+    "batches_per_epoch": 80,
+    "cfg_epochs": 4,
+    "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/data/dataset.yaml"
+  },
+  "untied2": {
+    "config": "untied2",
+    "steps": 300,
+    "parameters": 2534496,
+    "adapter_macs": {
+      "active_operator_macs": 3456,
+      "all_operator_macs": 3456,
+      "actual_gemm_macs": 3456,
+      "projection_macs": 4096,
+      "local_macs": 288,
+      "passes": 2,
+      "actual_dispatch": "dense_swiglu"
+    },
+    "adapter_parameters": 30306,
+    "criterion": "E2ELoss",
+    "end2end": true,
+    "common_sha256": "0d6e2c0f5a36f52066d2c757d2d343d59e62dcd4469916b7648e70bfc7010502",
+    "image_order_sha256": "b5c74c80788133713078ed998f6a6c546909e5d52dc79e262aa1379fbec5c9bd",
+    "augmentation_sha256": "32bc04ece519c5838b0c77f5db78868f0af7921f729b80fddee7fb28e7d8a3a3",
+    "first_batch": [
+      "00623.jpg",
+      "00312.jpg",
+      "00520.jpg",
+      "00213.jpg",
+      "00233.jpg",
+      "00487.jpg",
+      "00414.jpg",
+      "00353.jpg"
+    ],
+    "curve": [
+      {
+        "step": 150,
+        "seconds": 97.50286331900043,
+        "validation_seconds": 2.4591323919994466,
+        "loss": 6.51492911974589,
+        "metrics/precision(B)": 0.243762569644199,
+        "metrics/recall(B)": 0.1813186813186813,
+        "metrics/mAP50(B)": 0.10609746170964199,
+        "metrics/mAP50-95(B)": 0.026818650195095106,
+        "fitness": 0.026818650195095106,
+        "metrics/mAP75(B)": 0.0019201960580137636
+      },
+      {
+        "step": 300,
+        "seconds": 195.36523298200063,
+        "validation_seconds": 5.247999915999571,
+        "loss": 5.089071343739827,
+        "metrics/precision(B)": 0.3474622200870608,
+        "metrics/recall(B)": 0.3379189524563642,
+        "metrics/mAP50(B)": 0.2579865473885731,
+        "metrics/mAP50-95(B)": 0.08356157915725784,
+        "fitness": 0.08356157915725784,
+        "metrics/mAP75(B)": 0.0187661695870016
+      }
+    ],
+    "checkpoints": {
+      "150": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/untied2/middle.pt",
+      "300": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/untied2/last.pt"
+    },
+    "train_seconds": 195.36523298200063,
+    "validation_seconds": 5.247999915999571,
+    "max_adapter_grad": 1.2330667972564697,
+    "max_adapter_update": 0.08437733352184296,
+    "max_backbone_update": 0.06120222806930542,
+    "train_images": 640,
+    "batches_per_epoch": 80,
+    "cfg_epochs": 4,
+    "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/data/dataset.yaml"
+  },
+  "moe2": {
+    "config": "moe2",
+    "steps": 300,
+    "parameters": 2531368,
+    "adapter_macs": {
+      "active_operator_macs": 3456,
+      "all_operator_macs": 6912,
+      "actual_gemm_macs": 3456,
+      "projection_macs": 4096,
+      "local_macs": 288,
+      "passes": 2,
+      "actual_dispatch": "sparse_top2"
+    },
+    "adapter_parameters": 27178,
+    "criterion": "E2ELoss",
+    "end2end": true,
+    "common_sha256": "0d6e2c0f5a36f52066d2c757d2d343d59e62dcd4469916b7648e70bfc7010502",
+    "image_order_sha256": "b5c74c80788133713078ed998f6a6c546909e5d52dc79e262aa1379fbec5c9bd",
+    "augmentation_sha256": "32bc04ece519c5838b0c77f5db78868f0af7921f729b80fddee7fb28e7d8a3a3",
+    "first_batch": [
+      "00623.jpg",
+      "00312.jpg",
+      "00520.jpg",
+      "00213.jpg",
+      "00233.jpg",
+      "00487.jpg",
+      "00414.jpg",
+      "00353.jpg"
+    ],
+    "curve": [
+      {
+        "step": 150,
+        "seconds": 124.31679869999971,
+        "validation_seconds": 2.9661508199997115,
+        "loss": 6.6037227789560955,
+        "metrics/precision(B)": 0.27017961774045096,
+        "metrics/recall(B)": 0.17857142857142858,
+        "metrics/mAP50(B)": 0.14857474189109104,
+        "metrics/mAP50-95(B)": 0.038650242262246684,
+        "fitness": 0.038650242262246684,
+        "metrics/mAP75(B)": 0.0038293269319933237
+      },
+      {
+        "step": 300,
+        "seconds": 249.18846185799976,
+        "validation_seconds": 6.069584498999575,
+        "loss": 5.2612340450286865,
+        "metrics/precision(B)": 0.335092936953052,
+        "metrics/recall(B)": 0.3159340659340659,
+        "metrics/mAP50(B)": 0.24599799358326924,
+        "metrics/mAP50-95(B)": 0.07526880794100288,
+        "fitness": 0.07526880794100288,
+        "metrics/mAP75(B)": 0.011266419505753758
+      }
+    ],
+    "checkpoints": {
+      "150": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/moe2/middle.pt",
+      "300": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/moe2/last.pt"
+    },
+    "train_seconds": 249.18846185799976,
+    "validation_seconds": 6.069584498999575,
+    "max_adapter_grad": 1.9380335807800293,
+    "max_adapter_update": 0.08640791475772858,
+    "max_backbone_update": 0.038305819034576416,
+    "train_images": 640,
+    "batches_per_epoch": 80,
+    "cfg_epochs": 4,
+    "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/data/dataset.yaml"
+  },
+  "p4scatter2": {
+    "config": "p4scatter2",
+    "steps": 300,
+    "parameters": 2538144,
+    "adapter_macs": {
+      "active_operator_macs": 3456,
+      "all_operator_macs": 3456,
+      "actual_gemm_macs": 3456,
+      "projection_macs": 4096,
+      "local_macs": 288,
+      "passes": 2,
+      "actual_dispatch": "dense_swiglu"
+    },
+    "adapter_parameters": 33954,
+    "criterion": "E2ELoss",
+    "end2end": true,
+    "common_sha256": "0d6e2c0f5a36f52066d2c757d2d343d59e62dcd4469916b7648e70bfc7010502",
+    "image_order_sha256": "b5c74c80788133713078ed998f6a6c546909e5d52dc79e262aa1379fbec5c9bd",
+    "augmentation_sha256": "32bc04ece519c5838b0c77f5db78868f0af7921f729b80fddee7fb28e7d8a3a3",
+    "first_batch": [
+      "00623.jpg",
+      "00312.jpg",
+      "00520.jpg",
+      "00213.jpg",
+      "00233.jpg",
+      "00487.jpg",
+      "00414.jpg",
+      "00353.jpg"
+    ],
+    "curve": [
+      {
+        "step": 150,
+        "seconds": 97.6551689580001,
+        "validation_seconds": 2.593672620999314,
+        "loss": 6.4113930892944335,
+        "metrics/precision(B)": 0.26929601635951667,
+        "metrics/recall(B)": 0.24175824175824176,
+        "metrics/mAP50(B)": 0.1627241963295064,
+        "metrics/mAP50-95(B)": 0.04815595250828626,
+        "fitness": 0.04815595250828626,
+        "metrics/mAP75(B)": 0.00976471999188439
+      },
+      {
+        "step": 300,
+        "seconds": 190.32743516500068,
+        "validation_seconds": 5.046149420998518,
+        "loss": 4.917169675827027,
+        "metrics/precision(B)": 0.40229363935894297,
+        "metrics/recall(B)": 0.3269230769230769,
+        "metrics/mAP50(B)": 0.3030355423372692,
+        "metrics/mAP50-95(B)": 0.10713534540668575,
+        "fitness": 0.10713534540668575,
+        "metrics/mAP75(B)": 0.042054987687504056
+      }
+    ],
+    "checkpoints": {
+      "150": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/p4scatter2/middle.pt",
+      "300": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/p4scatter2/last.pt"
+    },
+    "train_seconds": 190.32743516500068,
+    "validation_seconds": 5.046149420998518,
+    "max_adapter_grad": 0.12763789296150208,
+    "max_adapter_update": 0.08859661966562271,
+    "max_backbone_update": 0.06461212038993835,
+    "train_images": 640,
+    "batches_per_epoch": 80,
+    "cfg_epochs": 4,
+    "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/data/dataset.yaml"
+  }
+}

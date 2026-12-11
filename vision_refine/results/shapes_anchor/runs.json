@@ -1,0 +1,31 @@
+{
+  "base": {
+    "options": {
+      "epochs": 24,
+      "seed": 0,
+      "batch": 16,
+      "imgsz": 128,
+      "task": "segment",
+      "data": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/data/shapes/dataset.yaml",
+      "cudnn": true,
+      "cudnn_version": 90100,
+      "lr": 0.003,
+      "warm": null
+    },
+    "ultralytics": "8.4.114",
+    "refinement": null,
+    "metrics": {
+      "metrics/precision(B)": 0.6811340809451782,
+      "metrics/recall(B)": 0.6229024650528647,
+      "metrics/mAP50(B)": 0.7039217879714919,
+      "metrics/mAP50-95(B)": 0.4514979076547788,
+      "metrics/precision(M)": 0.7064820655141608,
+      "metrics/recall(M)": 0.6467694965909395,
+      "metrics/mAP50(M)": 0.7180292377425275,
+      "metrics/mAP50-95(M)": 0.4726344669094309
+    },
+    "seconds": 278.5282440199999,
+    "params": 3053510,
+    "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/shapes_anchor/base/weights/best.pt"
+  }
+}

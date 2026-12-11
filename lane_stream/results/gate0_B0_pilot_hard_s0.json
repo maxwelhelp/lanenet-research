@@ -1,0 +1,95 @@
+{
+ "task": "gate0",
+ "variant": "B0",
+ "seed": 0,
+ "params": 900288,
+ "hidden": 165,
+ "steps": 700,
+ "batch": 64,
+ "lr": 0.001,
+ "seconds": 60.6,
+ "acc_at": {},
+ "first90": {
+  "local": 100,
+  "register": 100,
+  "recall": 100
+ },
+ "eq_step": 300,
+ "eq_acc": {
+  "local": 1.0,
+  "register": 1.0,
+  "recall": 1.0,
+  "mean": 1.0
+ },
+ "final": {
+  "local": 1.0,
+  "register": 1.0,
+  "recall": 1.0
+ },
+ "curve": [
+  {
+   "step": 1,
+   "ema": 4.205405235290527,
+   "local": 0.20896166563034058,
+   "register": 0.059506531804800034,
+   "recall": 0.065673828125,
+   "mean": 0.11138067518671353
+  },
+  {
+   "step": 100,
+   "ema": 0.8565559849254879,
+   "local": 1.0,
+   "register": 1.0,
+   "recall": 1.0,
+   "mean": 1.0
+  },
+  {
+   "step": 200,
+   "ema": 0.11439491749611067,
+   "local": 1.0,
+   "register": 1.0,
+   "recall": 1.0,
+   "mean": 1.0
+  },
+  {
+   "step": 300,
+   "ema": 0.015239112953021381,
+   "local": 1.0,
+   "register": 1.0,
+   "recall": 1.0,
+   "mean": 1.0
+  },
+  {
+   "step": 400,
+   "ema": 0.002027168811024097,
+   "local": 1.0,
+   "register": 1.0,
+   "recall": 1.0,
+   "mean": 1.0
+  },
+  {
+   "step": 500,
+   "ema": 0.000269556864029861,
+   "local": 1.0,
+   "register": 1.0,
+   "recall": 1.0,
+   "mean": 1.0
+  },
+  {
+   "step": 600,
+   "ema": 3.586641151361464e-05,
+   "local": 1.0,
+   "register": 1.0,
+   "recall": 1.0,
+   "mean": 1.0
+  },
+  {
+   "step": 700,
+   "ema": 4.790363294879171e-06,
+   "local": 1.0,
+   "register": 1.0,
+   "recall": 1.0,
+   "mean": 1.0
+  }
+ ]
+}

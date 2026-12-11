@@ -1,0 +1,132 @@
+{
+  "none": {
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00000.jpg:0": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00000.jpg:1": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00000.jpg:2": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00000.jpg:3": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00001.jpg:0": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00001.jpg:1": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00001.jpg:2": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00001.jpg:3": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00001.jpg:4": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00002.jpg:0": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00002.jpg:1": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00002.jpg:2": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00002.jpg:3": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00003.jpg:0": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00003.jpg:1": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    },
+    "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_untied_smoke_20261211_232118/data/images/val/00003.jpg:2": {
+      "iou": 0.0,
+      "boundary_f1": 0.0,
+      "target": false,
+      "destination": false,
+      "address_shift_px": -1,
+      "candidate_covered": null
+    }
+  }
+}

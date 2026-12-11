@@ -1,0 +1,43 @@
+{
+  "variant": "p4scatter2",
+  "checkpoint": "/home/maxwelhelp/qwen_experements/composition_experiments/LaneNet-new/vision_refine/results/manikur_detect_delta_s0/p4scatter2/last.pt",
+  "modes": [
+    "no-write"
+  ],
+  "rows": {
+    "none": {
+      "metrics": {
+        "metrics/precision(B)": 0.40229356531879357,
+        "metrics/recall(B)": 0.3269230769230769,
+        "metrics/mAP50(B)": 0.30303779262493485,
+        "metrics/mAP50-95(B)": 0.10713599802537807,
+        "fitness": 0.10713599802537807,
+        "metrics/mAP75(B)": 0.042054987687504056
+      },
+      "validation_seconds": 3.982207945000482,
+      "gate_load": {
+        "DetectDelta[0]": {
+          "last_expert_ids": null
+        }
+      }
+    },
+    "no-write": {
+      "metrics": {
+        "metrics/precision(B)": 0.40229356531879357,
+        "metrics/recall(B)": 0.3269230769230769,
+        "metrics/mAP50(B)": 0.30303365066702986,
+        "metrics/mAP50-95(B)": 0.10713449466185103,
+        "fitness": 0.10713449466185103,
+        "metrics/mAP75(B)": 0.042059125503988236
+      },
+      "validation_seconds": 3.881604043000152,
+      "gate_load": {
+        "DetectDelta[0]": {
+          "last_expert_ids": null
+        }
+      },
+      "delta_mAP50-95": -1.5033635270417234e-06
+    }
+  },
+  "status": "ok"
+}

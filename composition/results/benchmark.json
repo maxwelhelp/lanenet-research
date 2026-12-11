@@ -1,0 +1,670 @@
+{
+  "config": {
+    "modes": [
+      "stack_small",
+      "stack_deep",
+      "loop",
+      "bank_append",
+      "bank_scatter"
+    ],
+    "seeds": [
+      0
+    ],
+    "entities": 8,
+    "relations": 4,
+    "width": 48,
+    "heads": 4,
+    "cycles": 3,
+    "batch": 64,
+    "steps": 1200,
+    "report_every": 400,
+    "eval_batches": 8,
+    "lr": 0.002,
+    "device": "cuda",
+    "output": "composition_experiments/results/benchmark.json"
+  },
+  "rows": [
+    {
+      "mode": "stack_small",
+      "seed": 0,
+      "step": 400,
+      "loss": 1.4145309925079346,
+      "seconds": 5.903389246000188,
+      "parameters": 33946,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.125,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.134765625,
+          "examples": 512
+        },
+        "held_chain": {
+          "accuracy": 0.14453125,
+          "examples": 512
+        },
+        "id_branch": {
+          "accuracy": 0.5546875,
+          "examples": 512
+        },
+        "held_branch": {
+          "accuracy": 0.501953125,
+          "examples": 512
+        }
+      }
+    },
+    {
+      "mode": "stack_small",
+      "seed": 0,
+      "step": 800,
+      "loss": 1.4907821416854858,
+      "seconds": 11.388220490000094,
+      "parameters": 33946,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.142578125,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.140625,
+          "examples": 512
+        },
+        "held_chain": {
+          "accuracy": 0.12109375,
+          "examples": 512
+        },
+        "id_branch": {
+          "accuracy": 0.47265625,
+          "examples": 512
+        },
+        "held_branch": {
+          "accuracy": 0.478515625,
+          "examples": 512
+        }
+      }
+    },
+    {
+      "mode": "stack_small",
+      "seed": 0,
+      "step": 1200,
+      "loss": 1.4171148538589478,
+      "seconds": 16.874393966000298,
+      "parameters": 33946,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.12890625,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.158203125,
+          "examples": 512
+        },
+        "held_chain": {
+          "accuracy": 0.134765625,
+          "examples": 512
+        },
+        "id_branch": {
+          "accuracy": 0.482421875,
+          "examples": 512
+        },
+        "held_branch": {
+          "accuracy": 0.48828125,
+          "examples": 512
+        }
+      }
+    },
+    {
+      "mode": "stack_deep",
+      "seed": 0,
+      "step": 400,
+      "loss": 1.4097416400909424,
+      "seconds": 8.864023703000385,
+      "parameters": 89434,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.142578125,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.140625,
+          "examples": 512,
+          "donor_accuracy": 0.15625,
+          "patch_accuracy": 0.15625,
+          "patch_eligible_count": 8,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "held_chain": {
+          "accuracy": 0.138671875,
+          "examples": 512,
+          "donor_accuracy": 0.12109375,
+          "patch_accuracy": 0.12109375,
+          "patch_eligible_count": 5,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "id_branch": {
+          "accuracy": 0.552734375,
+          "examples": 512,
+          "donor_accuracy": 0.4453125,
+          "patch_accuracy": 0.4453125,
+          "patch_eligible_count": 0,
+          "patch_agreement_if_both_inputs_correct": null
+        },
+        "held_branch": {
+          "accuracy": 0.501953125,
+          "examples": 512,
+          "donor_accuracy": 0.498046875,
+          "patch_accuracy": 0.498046875,
+          "patch_eligible_count": 0,
+          "patch_agreement_if_both_inputs_correct": null
+        }
+      }
+    },
+    {
+      "mode": "stack_deep",
+      "seed": 0,
+      "step": 800,
+      "loss": 1.489861249923706,
+      "seconds": 17.670755912000004,
+      "parameters": 89434,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.1484375,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.140625,
+          "examples": 512,
+          "donor_accuracy": 0.12890625,
+          "patch_accuracy": 0.12890625,
+          "patch_eligible_count": 4,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "held_chain": {
+          "accuracy": 0.134765625,
+          "examples": 512,
+          "donor_accuracy": 0.1171875,
+          "patch_accuracy": 0.1171875,
+          "patch_eligible_count": 3,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "id_branch": {
+          "accuracy": 0.5390625,
+          "examples": 512,
+          "donor_accuracy": 0.439453125,
+          "patch_accuracy": 0.4375,
+          "patch_eligible_count": 33,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "held_branch": {
+          "accuracy": 0.50390625,
+          "examples": 512,
+          "donor_accuracy": 0.482421875,
+          "patch_accuracy": 0.482421875,
+          "patch_eligible_count": 23,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        }
+      }
+    },
+    {
+      "mode": "stack_deep",
+      "seed": 0,
+      "step": 1200,
+      "loss": 1.4215056896209717,
+      "seconds": 26.93737400300006,
+      "parameters": 89434,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.126953125,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.140625,
+          "examples": 512,
+          "donor_accuracy": 0.1640625,
+          "patch_accuracy": 0.1640625,
+          "patch_eligible_count": 10,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "held_chain": {
+          "accuracy": 0.123046875,
+          "examples": 512,
+          "donor_accuracy": 0.1171875,
+          "patch_accuracy": 0.1171875,
+          "patch_eligible_count": 4,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "id_branch": {
+          "accuracy": 0.466796875,
+          "examples": 512,
+          "donor_accuracy": 0.552734375,
+          "patch_accuracy": 0.552734375,
+          "patch_eligible_count": 28,
+          "patch_agreement_if_both_inputs_correct": 0.9642857142857143
+        },
+        "held_branch": {
+          "accuracy": 0.513671875,
+          "examples": 512,
+          "donor_accuracy": 0.49609375,
+          "patch_accuracy": 0.49609375,
+          "patch_eligible_count": 27,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        }
+      }
+    },
+    {
+      "mode": "loop",
+      "seed": 0,
+      "step": 400,
+      "loss": 1.4155218601226807,
+      "seconds": 9.301727479999954,
+      "parameters": 33946,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.119140625,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.115234375,
+          "examples": 512,
+          "donor_accuracy": 0.140625,
+          "patch_accuracy": 0.140625,
+          "patch_eligible_count": 5,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "held_chain": {
+          "accuracy": 0.12109375,
+          "examples": 512,
+          "donor_accuracy": 0.14453125,
+          "patch_accuracy": 0.14453125,
+          "patch_eligible_count": 2,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "id_branch": {
+          "accuracy": 0.552734375,
+          "examples": 512,
+          "donor_accuracy": 0.447265625,
+          "patch_accuracy": 0.447265625,
+          "patch_eligible_count": 0,
+          "patch_agreement_if_both_inputs_correct": null
+        },
+        "held_branch": {
+          "accuracy": 0.501953125,
+          "examples": 512,
+          "donor_accuracy": 0.498046875,
+          "patch_accuracy": 0.498046875,
+          "patch_eligible_count": 0,
+          "patch_agreement_if_both_inputs_correct": null
+        }
+      }
+    },
+    {
+      "mode": "loop",
+      "seed": 0,
+      "step": 800,
+      "loss": 1.4978727102279663,
+      "seconds": 18.825483178000013,
+      "parameters": 33946,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.146484375,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.1484375,
+          "examples": 512,
+          "donor_accuracy": 0.126953125,
+          "patch_accuracy": 0.126953125,
+          "patch_eligible_count": 5,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "held_chain": {
+          "accuracy": 0.126953125,
+          "examples": 512,
+          "donor_accuracy": 0.130859375,
+          "patch_accuracy": 0.130859375,
+          "patch_eligible_count": 2,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "id_branch": {
+          "accuracy": 0.44921875,
+          "examples": 512,
+          "donor_accuracy": 0.552734375,
+          "patch_accuracy": 0.552734375,
+          "patch_eligible_count": 3,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "held_branch": {
+          "accuracy": 0.5078125,
+          "examples": 512,
+          "donor_accuracy": 0.5,
+          "patch_accuracy": 0.5,
+          "patch_eligible_count": 4,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        }
+      }
+    },
+    {
+      "mode": "loop",
+      "seed": 0,
+      "step": 1200,
+      "loss": 1.4270648956298828,
+      "seconds": 28.55298988200002,
+      "parameters": 33946,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.138671875,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.134765625,
+          "examples": 512,
+          "donor_accuracy": 0.12890625,
+          "patch_accuracy": 0.12890625,
+          "patch_eligible_count": 2,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "held_chain": {
+          "accuracy": 0.14453125,
+          "examples": 512,
+          "donor_accuracy": 0.12890625,
+          "patch_accuracy": 0.12890625,
+          "patch_eligible_count": 1,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "id_branch": {
+          "accuracy": 0.48046875,
+          "examples": 512,
+          "donor_accuracy": 0.5078125,
+          "patch_accuracy": 0.5078125,
+          "patch_eligible_count": 38,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "held_branch": {
+          "accuracy": 0.478515625,
+          "examples": 512,
+          "donor_accuracy": 0.5546875,
+          "patch_accuracy": 0.5546875,
+          "patch_eligible_count": 42,
+          "patch_agreement_if_both_inputs_correct": 0.9761904761904762
+        }
+      }
+    },
+    {
+      "mode": "bank_append",
+      "seed": 0,
+      "step": 400,
+      "loss": 1.413116693496704,
+      "seconds": 16.2209269089999,
+      "parameters": 34186,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.138671875,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.109375,
+          "examples": 512,
+          "donor_accuracy": 0.1484375,
+          "patch_accuracy": 0.142578125,
+          "patch_eligible_count": 5,
+          "patch_agreement_if_both_inputs_correct": 0.4
+        },
+        "held_chain": {
+          "accuracy": 0.12109375,
+          "examples": 512,
+          "donor_accuracy": 0.158203125,
+          "patch_accuracy": 0.126953125,
+          "patch_eligible_count": 4,
+          "patch_agreement_if_both_inputs_correct": 0.0
+        },
+        "id_branch": {
+          "accuracy": 0.556640625,
+          "examples": 512,
+          "donor_accuracy": 0.4453125,
+          "patch_accuracy": 0.447265625,
+          "patch_eligible_count": 1,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "held_branch": {
+          "accuracy": 0.501953125,
+          "examples": 512,
+          "donor_accuracy": 0.498046875,
+          "patch_accuracy": 0.498046875,
+          "patch_eligible_count": 0,
+          "patch_agreement_if_both_inputs_correct": null
+        }
+      }
+    },
+    {
+      "mode": "bank_append",
+      "seed": 0,
+      "step": 800,
+      "loss": 1.4950162172317505,
+      "seconds": 31.846915307000017,
+      "parameters": 34186,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.150390625,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.1484375,
+          "examples": 512,
+          "donor_accuracy": 0.140625,
+          "patch_accuracy": 0.123046875,
+          "patch_eligible_count": 8,
+          "patch_agreement_if_both_inputs_correct": 0.5
+        },
+        "held_chain": {
+          "accuracy": 0.126953125,
+          "examples": 512,
+          "donor_accuracy": 0.138671875,
+          "patch_accuracy": 0.12890625,
+          "patch_eligible_count": 4,
+          "patch_agreement_if_both_inputs_correct": 0.5
+        },
+        "id_branch": {
+          "accuracy": 0.44921875,
+          "examples": 512,
+          "donor_accuracy": 0.546875,
+          "patch_accuracy": 0.54296875,
+          "patch_eligible_count": 20,
+          "patch_agreement_if_both_inputs_correct": 0.3
+        },
+        "held_branch": {
+          "accuracy": 0.486328125,
+          "examples": 512,
+          "donor_accuracy": 0.517578125,
+          "patch_accuracy": 0.517578125,
+          "patch_eligible_count": 24,
+          "patch_agreement_if_both_inputs_correct": 0.2916666666666667
+        }
+      }
+    },
+    {
+      "mode": "bank_append",
+      "seed": 0,
+      "step": 1200,
+      "loss": 1.4300761222839355,
+      "seconds": 47.86330310999983,
+      "parameters": 34186,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.138671875,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.13671875,
+          "examples": 512,
+          "donor_accuracy": 0.142578125,
+          "patch_accuracy": 0.126953125,
+          "patch_eligible_count": 4,
+          "patch_agreement_if_both_inputs_correct": 0.25
+        },
+        "held_chain": {
+          "accuracy": 0.138671875,
+          "examples": 512,
+          "donor_accuracy": 0.12890625,
+          "patch_accuracy": 0.134765625,
+          "patch_eligible_count": 3,
+          "patch_agreement_if_both_inputs_correct": 0.3333333333333333
+        },
+        "id_branch": {
+          "accuracy": 0.53515625,
+          "examples": 512,
+          "donor_accuracy": 0.478515625,
+          "patch_accuracy": 0.484375,
+          "patch_eligible_count": 26,
+          "patch_agreement_if_both_inputs_correct": 0.23076923076923078
+        },
+        "held_branch": {
+          "accuracy": 0.46875,
+          "examples": 512,
+          "donor_accuracy": 0.52734375,
+          "patch_accuracy": 0.541015625,
+          "patch_eligible_count": 23,
+          "patch_agreement_if_both_inputs_correct": 0.21739130434782608
+        }
+      }
+    },
+    {
+      "mode": "bank_scatter",
+      "seed": 0,
+      "step": 400,
+      "loss": 1.4139384031295776,
+      "seconds": 20.648132657000133,
+      "parameters": 36538,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.140625,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.10546875,
+          "examples": 512,
+          "donor_accuracy": 0.140625,
+          "patch_accuracy": 0.13671875,
+          "patch_eligible_count": 1,
+          "patch_agreement_if_both_inputs_correct": 0.0
+        },
+        "held_chain": {
+          "accuracy": 0.12890625,
+          "examples": 512,
+          "donor_accuracy": 0.140625,
+          "patch_accuracy": 0.140625,
+          "patch_eligible_count": 0,
+          "patch_agreement_if_both_inputs_correct": null
+        },
+        "id_branch": {
+          "accuracy": 0.552734375,
+          "examples": 512,
+          "donor_accuracy": 0.447265625,
+          "patch_accuracy": 0.447265625,
+          "patch_eligible_count": 0,
+          "patch_agreement_if_both_inputs_correct": null
+        },
+        "held_branch": {
+          "accuracy": 0.501953125,
+          "examples": 512,
+          "donor_accuracy": 0.498046875,
+          "patch_accuracy": 0.498046875,
+          "patch_eligible_count": 0,
+          "patch_agreement_if_both_inputs_correct": null
+        }
+      }
+    },
+    {
+      "mode": "bank_scatter",
+      "seed": 0,
+      "step": 800,
+      "loss": 1.4920098781585693,
+      "seconds": 42.33028803900015,
+      "parameters": 36538,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.142578125,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.1328125,
+          "examples": 512,
+          "donor_accuracy": 0.125,
+          "patch_accuracy": 0.103515625,
+          "patch_eligible_count": 3,
+          "patch_agreement_if_both_inputs_correct": 1.0
+        },
+        "held_chain": {
+          "accuracy": 0.130859375,
+          "examples": 512,
+          "donor_accuracy": 0.119140625,
+          "patch_accuracy": 0.130859375,
+          "patch_eligible_count": 1,
+          "patch_agreement_if_both_inputs_correct": 0.0
+        },
+        "id_branch": {
+          "accuracy": 0.54296875,
+          "examples": 512,
+          "donor_accuracy": 0.43359375,
+          "patch_accuracy": 0.447265625,
+          "patch_eligible_count": 27,
+          "patch_agreement_if_both_inputs_correct": 0.2222222222222222
+        },
+        "held_branch": {
+          "accuracy": 0.517578125,
+          "examples": 512,
+          "donor_accuracy": 0.4921875,
+          "patch_accuracy": 0.482421875,
+          "patch_eligible_count": 47,
+          "patch_agreement_if_both_inputs_correct": 0.2553191489361702
+        }
+      }
+    },
+    {
+      "mode": "bank_scatter",
+      "seed": 0,
+      "step": 1200,
+      "loss": 1.4263063669204712,
+      "seconds": 62.62656720699988,
+      "parameters": 36538,
+      "scores": {
+        "id_one": {
+          "accuracy": 0.138671875,
+          "examples": 512
+        },
+        "id_chain": {
+          "accuracy": 0.15625,
+          "examples": 512,
+          "donor_accuracy": 0.15625,
+          "patch_accuracy": 0.119140625,
+          "patch_eligible_count": 11,
+          "patch_agreement_if_both_inputs_correct": 0.45454545454545453
+        },
+        "held_chain": {
+          "accuracy": 0.1328125,
+          "examples": 512,
+          "donor_accuracy": 0.12109375,
+          "patch_accuracy": 0.1328125,
+          "patch_eligible_count": 6,
+          "patch_agreement_if_both_inputs_correct": 0.6666666666666666
+        },
+        "id_branch": {
+          "accuracy": 0.478515625,
+          "examples": 512,
+          "donor_accuracy": 0.515625,
+          "patch_accuracy": 0.53125,
+          "patch_eligible_count": 16,
+          "patch_agreement_if_both_inputs_correct": 0.5625
+        },
+        "held_branch": {
+          "accuracy": 0.494140625,
+          "examples": 512,
+          "donor_accuracy": 0.5078125,
+          "patch_accuracy": 0.505859375,
+          "patch_eligible_count": 15,
+          "patch_agreement_if_both_inputs_correct": 0.4
+        }
+      }
+    }
+  ]
+}

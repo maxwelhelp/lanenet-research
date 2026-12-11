@@ -1,0 +1,326 @@
+{
+  "seed": 0,
+  "eval_n": 2048,
+  "device": "cuda",
+  "facts_correct": 128,
+  "fact_steps": 20,
+  "thresholds": {
+    "guard": 0.8444898128509521,
+    "guard-conservative": 0.7556553900241851
+  },
+  "seconds": 5.968196395002451,
+  "rows": [
+    {
+      "policy": "reuse",
+      "k": 2,
+      "shift_rate": 0.0,
+      "keys": 26624,
+      "coverage": 1.0,
+      "write_address_accuracy": 1.0,
+      "read_address_accuracy": 1.0,
+      "second_scans": 0.0,
+      "writers": {
+        "replace-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        },
+        "correct-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        }
+      }
+    },
+    {
+      "policy": "refresh",
+      "k": 2,
+      "shift_rate": 0.0,
+      "keys": 26624,
+      "coverage": 1.0,
+      "write_address_accuracy": 1.0,
+      "read_address_accuracy": 1.0,
+      "second_scans": 1.0,
+      "writers": {
+        "replace-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        },
+        "correct-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        }
+      }
+    },
+    {
+      "policy": "guard",
+      "k": 2,
+      "shift_rate": 0.0,
+      "keys": 26624,
+      "coverage": 1.0,
+      "write_address_accuracy": 1.0,
+      "read_address_accuracy": 1.0,
+      "second_scans": 0.0,
+      "writers": {
+        "replace-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        },
+        "correct-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        }
+      }
+    },
+    {
+      "policy": "guard-conservative",
+      "k": 2,
+      "shift_rate": 0.0,
+      "keys": 26624,
+      "coverage": 1.0,
+      "write_address_accuracy": 1.0,
+      "read_address_accuracy": 1.0,
+      "second_scans": 0.05513822287321091,
+      "writers": {
+        "replace-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        },
+        "correct-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        }
+      }
+    },
+    {
+      "policy": "reuse",
+      "k": 2,
+      "shift_rate": 0.25,
+      "keys": 26624,
+      "coverage": 0.752704381942749,
+      "write_address_accuracy": 0.7515055537223816,
+      "read_address_accuracy": 0.76708984375,
+      "second_scans": 0.0,
+      "writers": {
+        "replace-field": {
+          "all": 0.65234375,
+          "edited": 0.6197866201400757,
+          "protected": 0.6853491067886353,
+          "paired": 0.646484375
+        },
+        "correct-field": {
+          "all": 0.65234375,
+          "edited": 0.6197866201400757,
+          "protected": 0.6853491067886353,
+          "paired": 0.646484375
+        }
+      }
+    },
+    {
+      "policy": "refresh",
+      "k": 2,
+      "shift_rate": 0.25,
+      "keys": 26624,
+      "coverage": 1.0,
+      "write_address_accuracy": 1.0,
+      "read_address_accuracy": 1.0,
+      "second_scans": 1.0,
+      "writers": {
+        "replace-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        },
+        "correct-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        }
+      }
+    },
+    {
+      "policy": "guard",
+      "k": 2,
+      "shift_rate": 0.25,
+      "keys": 26624,
+      "coverage": 0.9951547980308533,
+      "write_address_accuracy": 0.9951986074447632,
+      "read_address_accuracy": 0.99462890625,
+      "second_scans": 0.24245043098926544,
+      "writers": {
+        "replace-field": {
+          "all": 0.9892578125,
+          "edited": 0.9854510426521301,
+          "protected": 0.9931170344352722,
+          "paired": 0.9892578125
+        },
+        "correct-field": {
+          "all": 0.9892578125,
+          "edited": 0.9854510426521301,
+          "protected": 0.9931170344352722,
+          "paired": 0.9892578125
+        }
+      }
+    },
+    {
+      "policy": "guard-conservative",
+      "k": 2,
+      "shift_rate": 0.25,
+      "keys": 26624,
+      "coverage": 1.0,
+      "write_address_accuracy": 1.0,
+      "read_address_accuracy": 1.0,
+      "second_scans": 0.28928786516189575,
+      "writers": {
+        "replace-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        },
+        "correct-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        }
+      }
+    },
+    {
+      "policy": "reuse",
+      "k": 2,
+      "shift_rate": 1.0,
+      "keys": 26624,
+      "coverage": 0.0,
+      "write_address_accuracy": 0.0,
+      "read_address_accuracy": 0.0,
+      "second_scans": 0.0,
+      "writers": {
+        "replace-field": {
+          "all": 0.53466796875,
+          "edited": 1.0,
+          "protected": 0.06293018907308578,
+          "paired": 0.53466796875
+        },
+        "correct-field": {
+          "all": 0.53466796875,
+          "edited": 1.0,
+          "protected": 0.06293018907308578,
+          "paired": 0.53466796875
+        }
+      }
+    },
+    {
+      "policy": "refresh",
+      "k": 2,
+      "shift_rate": 1.0,
+      "keys": 26624,
+      "coverage": 1.0,
+      "write_address_accuracy": 1.0,
+      "read_address_accuracy": 1.0,
+      "second_scans": 1.0,
+      "writers": {
+        "replace-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        },
+        "correct-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        }
+      }
+    },
+    {
+      "policy": "guard",
+      "k": 2,
+      "shift_rate": 1.0,
+      "keys": 26624,
+      "coverage": 0.9804311990737915,
+      "write_address_accuracy": 0.9806315302848816,
+      "read_address_accuracy": 0.97802734375,
+      "second_scans": 0.9804311990737915,
+      "writers": {
+        "replace-field": {
+          "all": 0.9619140625,
+          "edited": 0.9553831219673157,
+          "protected": 0.9685349464416504,
+          "paired": 0.96142578125
+        },
+        "correct-field": {
+          "all": 0.9619140625,
+          "edited": 0.9553831219673157,
+          "protected": 0.9685349464416504,
+          "paired": 0.96142578125
+        }
+      }
+    },
+    {
+      "policy": "guard-conservative",
+      "k": 2,
+      "shift_rate": 1.0,
+      "keys": 26624,
+      "coverage": 1.0,
+      "write_address_accuracy": 1.0,
+      "read_address_accuracy": 1.0,
+      "second_scans": 1.0,
+      "writers": {
+        "replace-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        },
+        "correct-field": {
+          "all": 1.0,
+          "edited": 1.0,
+          "protected": 1.0,
+          "paired": 1.0
+        }
+      }
+    },
+    {
+      "policy": "reuse",
+      "k": 1,
+      "shift_rate": 0.0,
+      "keys": 26624,
+      "coverage": 0.49440357089042664,
+      "write_address_accuracy": 0.4953206479549408,
+      "read_address_accuracy": 0.4833984375,
+      "second_scans": 0.0,
+      "writers": {
+        "replace-field": {
+          "all": 0.6728515625,
+          "edited": 0.9146459698677063,
+          "protected": 0.4277286231517792,
+          "paired": 0.669921875
+        },
+        "correct-field": {
+          "all": 0.6728515625,
+          "edited": 0.9146459698677063,
+          "protected": 0.4277286231517792,
+          "paired": 0.669921875
+        }
+      }
+    }
+  ]
+}

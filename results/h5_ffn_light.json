@@ -1,0 +1,93 @@
+[
+  {
+    "variant": "ffn-none",
+    "seed": 0,
+    "params": 21422,
+    "hidden": 16,
+    "peak_mib": 38.0888671875,
+    "batch": 24,
+    "length": 48,
+    "steps": 180,
+    "eval_n": 512,
+    "lr": 0.002,
+    "shuffle": false,
+    "device": "cuda",
+    "macs_per_token": 24256.0,
+    "budget_step": 180,
+    "interventions": {
+      "pair_both_correct": 0.818359375,
+      "pair_ignores_unselected": 0.78515625,
+      "rc_consistent": 0.9765625,
+      "rc_both_correct": 0.822265625
+    },
+    "diagnostics": {
+      "accuracy_by_exit": [
+        [
+          1.0,
+          0.8984375,
+          0.833984375,
+          0.998046875
+        ]
+      ],
+      "overshoot_fraction_all": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lane_similarity": 0.054946184682194144,
+      "active_lanes": 5
+    },
+    "wall_seconds": 18.243,
+    "control_pass": null,
+    "curve": [
+      {
+        "step": 0,
+        "train_seconds": 0.0,
+        "forward_macs": 0,
+        "local": 0.505859375,
+        "pair": 0.46484375,
+        "rc": 0.5234375,
+        "count": 0.384765625
+      },
+      {
+        "step": 45,
+        "train_seconds": 3.835,
+        "forward_macs": 1257431040,
+        "local": 0.732421875,
+        "pair": 0.619140625,
+        "rc": 0.4921875,
+        "count": 0.9765625
+      },
+      {
+        "step": 90,
+        "train_seconds": 7.615,
+        "forward_macs": 2514862080,
+        "local": 0.970703125,
+        "pair": 0.744140625,
+        "rc": 0.70703125,
+        "count": 0.998046875
+      },
+      {
+        "step": 135,
+        "train_seconds": 11.357,
+        "forward_macs": 3772293120,
+        "local": 1.0,
+        "pair": 0.802734375,
+        "rc": 0.82421875,
+        "count": 0.998046875
+      },
+      {
+        "step": 180,
+        "train_seconds": 15.113,
+        "forward_macs": 5029724160,
+        "local": 1.0,
+        "pair": 0.8984375,
+        "rc": 0.833984375,
+        "count": 0.998046875
+      }
+    ]
+  }
+]

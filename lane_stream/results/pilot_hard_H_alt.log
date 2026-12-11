@@ -1,0 +1,7 @@
+H_alt seed=0 params=899848 hidden=410
+[H_alt s0] 1 ema 4.2098 mean 0.089 l 0.122 r 0.075 q 0.070
+[H_alt s0] 100 ema 0.8507 mean 1.000 l 1.000 r 1.000 q 1.000
+[H_alt s0] 200 ema 0.1136 mean 1.000 l 1.000 r 1.000 q 1.000
+[H_alt s0] 300 ema 0.0151 mean 1.000 l 1.000 r 1.000 q 1.000
+[H_alt s0] 400 ema 0.0020 mean 1.000 l 1.000 r 1.000 q 1.000
+[H_alt s0] 500 ema 0.0003 mean 1.000 l 1.000 r 1.000 q 1.000

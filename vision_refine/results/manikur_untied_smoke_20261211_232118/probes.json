@@ -1,0 +1,356 @@
+{
+  "address2": {
+    "latency": {
+      "normal": {
+        "p50_ms": 26.734983444213867,
+        "p95_ms": 27.033336639404297,
+        "peak_extra_mib": 5.078125
+      }
+    },
+    "interventions": {
+      "none": {
+        "metrics": {
+          "metrics/precision(B)": 0.0,
+          "metrics/recall(B)": 0.0,
+          "metrics/mAP50(B)": 0.0,
+          "metrics/mAP50-95(B)": 0.0,
+          "metrics/precision(M)": 0.0,
+          "metrics/recall(M)": 0.0,
+          "metrics/mAP50(M)": 0.0,
+          "metrics/mAP50-95(M)": 0.0,
+          "fitness": 0.0,
+          "mask_AP75": 0.0
+        },
+        "boundary_f1": 0.0,
+        "candidate_box_coverage": 0.0
+      },
+      "one-pass": {
+        "metrics": {
+          "metrics/precision(B)": 0.0,
+          "metrics/recall(B)": 0.0,
+          "metrics/mAP50(B)": 0.0,
+          "metrics/mAP50-95(B)": 0.0,
+          "metrics/precision(M)": 0.0,
+          "metrics/recall(M)": 0.0,
+          "metrics/mAP50(M)": 0.0,
+          "metrics/mAP50-95(M)": 0.0,
+          "fitness": 0.0,
+          "mask_AP75": 0.0
+        },
+        "boundary_f1": 0.0,
+        "candidate_box_coverage": 0.0,
+        "paired": {
+          "all": {
+            "count": 16,
+            "mean_iou_delta": 0.0,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "destination": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "other": {
+            "count": 16,
+            "mean_iou_delta": 0.0,
+            "improved": 0,
+            "worsened": 0
+          },
+          "address_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_stable": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          }
+        }
+      },
+      "fixed-address": {
+        "metrics": {
+          "metrics/precision(B)": 0.0,
+          "metrics/recall(B)": 0.0,
+          "metrics/mAP50(B)": 0.0,
+          "metrics/mAP50-95(B)": 0.0,
+          "metrics/precision(M)": 0.0,
+          "metrics/recall(M)": 0.0,
+          "metrics/mAP50(M)": 0.0,
+          "metrics/mAP50-95(M)": 0.0,
+          "fitness": 0.0,
+          "mask_AP75": 0.0
+        },
+        "boundary_f1": 0.0,
+        "candidate_box_coverage": 0.0,
+        "paired": {
+          "all": {
+            "count": 16,
+            "mean_iou_delta": 0.0,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "destination": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "other": {
+            "count": 16,
+            "mean_iou_delta": 0.0,
+            "improved": 0,
+            "worsened": 0
+          },
+          "address_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_stable": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          }
+        }
+      },
+      "swap-read": {
+        "metrics": {
+          "metrics/precision(B)": 0.0,
+          "metrics/recall(B)": 0.0,
+          "metrics/mAP50(B)": 0.0,
+          "metrics/mAP50-95(B)": 0.0,
+          "metrics/precision(M)": 0.0,
+          "metrics/recall(M)": 0.0,
+          "metrics/mAP50(M)": 0.0,
+          "metrics/mAP50-95(M)": 0.0,
+          "fitness": 0.0,
+          "mask_AP75": 0.0
+        },
+        "boundary_f1": 0.0,
+        "candidate_box_coverage": 0.0,
+        "paired": {
+          "all": {
+            "count": 16,
+            "mean_iou_delta": 0.0,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "destination": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "other": {
+            "count": 16,
+            "mean_iou_delta": 0.0,
+            "improved": 0,
+            "worsened": 0
+          },
+          "address_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_stable": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          }
+        }
+      },
+      "target-first": {
+        "metrics": {
+          "metrics/precision(B)": 0.0,
+          "metrics/recall(B)": 0.0,
+          "metrics/mAP50(B)": 0.0,
+          "metrics/mAP50-95(B)": 0.0,
+          "metrics/precision(M)": 0.0,
+          "metrics/recall(M)": 0.0,
+          "metrics/mAP50(M)": 0.0,
+          "metrics/mAP50-95(M)": 0.0,
+          "fitness": 0.0,
+          "mask_AP75": 0.0
+        },
+        "boundary_f1": 0.0,
+        "candidate_box_coverage": 0.0,
+        "paired": {
+          "all": {
+            "count": 16,
+            "mean_iou_delta": 0.0,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "destination": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "other": {
+            "count": 16,
+            "mean_iou_delta": 0.0,
+            "improved": 0,
+            "worsened": 0
+          },
+          "address_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_stable": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          }
+        }
+      },
+      "target-neighbor": {
+        "metrics": {
+          "metrics/precision(B)": 0.0,
+          "metrics/recall(B)": 0.0,
+          "metrics/mAP50(B)": 0.0,
+          "metrics/mAP50-95(B)": 0.0,
+          "metrics/precision(M)": 0.0,
+          "metrics/recall(M)": 0.0,
+          "metrics/mAP50(M)": 0.0,
+          "metrics/mAP50-95(M)": 0.0,
+          "fitness": 0.0,
+          "mask_AP75": 0.0
+        },
+        "boundary_f1": 0.0,
+        "candidate_box_coverage": 0.0,
+        "paired": {
+          "all": {
+            "count": 16,
+            "mean_iou_delta": 0.0,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "destination": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "other": {
+            "count": 16,
+            "mean_iou_delta": 0.0,
+            "improved": 0,
+            "worsened": 0
+          },
+          "address_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_moved": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          },
+          "target_stable": {
+            "count": 0,
+            "mean_iou_delta": null,
+            "improved": 0,
+            "worsened": 0
+          }
+        }
+      }
+    }
+  },
+  "untied2": {
+    "latency": {
+      "normal": {
+        "p50_ms": 27.782062530517578,
+        "p95_ms": 28.333858489990234,
+        "peak_extra_mib": 5.078125
+      }
+    },
+    "interventions": {
+      "none": {
+        "metrics": {
+          "metrics/precision(B)": 0.0,
+          "metrics/recall(B)": 0.0,
+          "metrics/mAP50(B)": 0.0,
+          "metrics/mAP50-95(B)": 0.0,
+          "metrics/precision(M)": 0.0,
+          "metrics/recall(M)": 0.0,
+          "metrics/mAP50(M)": 0.0,
+          "metrics/mAP50-95(M)": 0.0,
+          "fitness": 0.0,
+          "mask_AP75": 0.0
+        },
+        "boundary_f1": 0.0,
+        "candidate_box_coverage": null
+      }
+    }
+  }
+}

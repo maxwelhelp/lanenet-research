@@ -1,0 +1,5 @@
+L1 seed=0 params=899696 hidden=351
+[L1 s0] 1 ema 4.2154 mean 0.121 l 0.230 r 0.064 q 0.069
+[L1 s0] 25 ema 3.2680 mean 0.356 l 0.932 r 0.069 q 0.067
+[L1 s0] 50 ema 2.3008 mean 0.355 l 0.933 r 0.077 q 0.056
+saved /home/maxwelhelp/qwen_experements/composition_experiments/lane_stream/results/gate0_L1_fix_easy_s0.json final={'local': 0.9329, 'register': 0.069, 'recall': 0.0641}

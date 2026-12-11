@@ -1,0 +1,10 @@
+B0 seed=0 params=900288 hidden=165
+[B0 s0] 1 ema 4.2054 mean 0.111 l 0.209 r 0.060 q 0.066
+[B0 s0] 100 ema 0.8566 mean 1.000 l 1.000 r 1.000 q 1.000
+[B0 s0] 200 ema 0.1144 mean 1.000 l 1.000 r 1.000 q 1.000
+[B0 s0] 300 ema 0.0152 mean 1.000 l 1.000 r 1.000 q 1.000
+[B0 s0] 400 ema 0.0020 mean 1.000 l 1.000 r 1.000 q 1.000
+[B0 s0] 500 ema 0.0003 mean 1.000 l 1.000 r 1.000 q 1.000
+[B0 s0] 600 ema 0.0000 mean 1.000 l 1.000 r 1.000 q 1.000
+[B0 s0] 700 ema 0.0000 mean 1.000 l 1.000 r 1.000 q 1.000
+saved /home/maxwelhelp/qwen_experements/composition_experiments/lane_stream/results/gate0_B0_pilot_hard_s0.json final={'local': 1.0, 'register': 1.0, 'recall': 1.0}

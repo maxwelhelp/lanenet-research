@@ -1,0 +1,50 @@
+{
+  "seed": 0,
+  "count": 512,
+  "rows": {
+    "tied": {
+      "first": 1.0,
+      "edited": 1.0,
+      "other": 1.0,
+      "outputs": {
+        "replace-field": {
+          "paired": 1.0,
+          "changed_branch": 0.9999999403953552,
+          "protected_branch": 1.0
+        },
+        "correct-field": {
+          "paired": 1.0,
+          "changed_branch": 0.9999999403953552,
+          "protected_branch": 1.0
+        },
+        "replace-whole": {
+          "paired": 0.53125,
+          "changed_branch": 0.9999999403953552,
+          "protected_branch": 0.0874524712562561
+        }
+      }
+    },
+    "fusion-refresh": {
+      "first": 0.990234375,
+      "edited": 0.990234375,
+      "other": 0.982421875,
+      "outputs": {
+        "replace-field": {
+          "paired": 0.98046875,
+          "changed_branch": 0.9799196720123291,
+          "protected_branch": 0.9809885621070862
+        },
+        "correct-field": {
+          "paired": 0.98046875,
+          "changed_branch": 0.9799196720123291,
+          "protected_branch": 0.9809885621070862
+        },
+        "replace-whole": {
+          "paired": 0.521484375,
+          "changed_branch": 0.9799196720123291,
+          "protected_branch": 0.0874524712562561
+        }
+      }
+    }
+  }
+}

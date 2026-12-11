@@ -1,0 +1,4 @@
+[B3 fk s0] step 1/120 loss 3.6943 lr 5.00e-04 2.182s/step
+[B3 fk s0] step 60/120 loss 2.1629 lr 8.46e-04 2.115s/step
+[B3 fk s0] step 120/120 loss 1.7422 lr 7.50e-05 1.853s/step
+saved /home/maxwelhelp/qwen_experements/composition_experiments/laneloop/results/fk_B3_quick_s0.json: params=1499734 hidden=1673 eval={'k1': 0.6445, 'k2': 0.5156, 'k3': 0.0, 'k4': 0.0, 'k5': 0.0176, 'k6': 0.0273, 'k7': 0.0352, 'k8': 0.0352, 'k2held': 0.4609}
