@@ -9,20 +9,20 @@ from ultralytics.utils.torch_utils import fuse_conv_and_bn
 from vision_refine.compact_proto import CompactConv, compact_macs, compact_proto, dense_macs
 
 
-def rank_one_weight(channels=64, seed=7):
+def rank_one_weight(channels=64, seed=7, dtype=torch.float32):
     generator = torch.Generator().manual_seed(seed)
-    weight = torch.empty(channels, channels, 3, 3)
+    weight = torch.empty(channels, channels, 3, 3, dtype=dtype)
     for index in range(channels):
-        kernel = torch.randn(9, generator=generator)
-        factor = torch.randn(channels, generator=generator)
+        kernel = torch.randn(9, generator=generator, dtype=dtype)
+        factor = torch.randn(channels, generator=generator, dtype=dtype)
         weight[:, index] = torch.outer(factor, kernel).reshape(channels, 3, 3)
     return weight
 
 
-def stock_proto(fused):
-    proto = Proto(64, 64, 32)
+def stock_proto(fused, dtype=torch.float32):
+    proto = Proto(64, 64, 32).to(dtype=dtype)
     with torch.no_grad():
-        proto.cv2.conv.weight.copy_(rank_one_weight())
+        proto.cv2.conv.weight.copy_(rank_one_weight(dtype=dtype))
         proto.cv2.bn.weight.uniform_(0.5, 1.5)
         proto.cv2.bn.bias.uniform_(-0.2, 0.2)
         proto.cv2.bn.running_mean.uniform_(-0.2, 0.2)
@@ -36,16 +36,17 @@ def stock_proto(fused):
 
 
 def test_exact_rank_one_fixture_matches_fused_and_unfused_eval():
-    data = torch.randn(2, 64, 8, 8)
+    # Compare the factorization independently of FP32 accumulation order.
+    data = torch.randn(2, 64, 8, 8, dtype=torch.float64)
     for fused in (False, True):
-        proto = stock_proto(fused)
+        proto = stock_proto(fused, dtype=data.dtype)
         expected = proto.cv2(data)
         before = {name: value.clone() for name, value in proto.state_dict().items()}
         compact = compact_proto(proto)
         for name, value in proto.state_dict().items():
             assert torch.equal(value, before[name])
         actual = compact.cv2(data)
-        torch.testing.assert_close(actual, expected, atol=1e-5, rtol=1e-5)
+        torch.testing.assert_close(actual, expected, atol=1e-10, rtol=1e-10)
         stock = proto.cv2.conv
         assert isinstance(stock, nn.Conv2d) and stock.kernel_size == (3, 3)
 
